@@ -2,10 +2,9 @@ package io.github.kdroidfilter.buildsrc
 
 import org.gradle.api.Project
 import java.net.HttpURLConnection
-import java.net.URL
+import java.net.URI
 
 object Versioning {
-    @Suppress("UNUSED_PARAMETER")
     fun resolveVersion(project: Project): String {
         val fromEnv = resolveFromGitHubRef()
         if (!fromEnv.isNullOrBlank()) {
@@ -15,6 +14,12 @@ object Versioning {
         val fromGitHub = resolveFromGitHubApi()
         if (!fromGitHub.isNullOrBlank()) {
             return fromGitHub
+        }
+
+        // A local build: the latest tag of the checkout, as the release it would be
+        val fromGitTag = resolveFromGitTag(project)
+        if (!fromGitTag.isNullOrBlank()) {
+            return fromGitTag
         }
 
         return "1.0.0"
@@ -29,11 +34,23 @@ object Versioning {
         return tag.removePrefix("v")
     }
 
+    private fun resolveFromGitTag(project: Project): String? =
+        project.providers
+            .exec {
+                commandLine("git", "describe", "--tags", "--abbrev=0")
+                workingDir = project.rootDir
+                isIgnoreExitValue = true
+            }.standardOutput.asText
+            .get()
+            .trim()
+            .removePrefix("v")
+            .takeIf { it.isNotEmpty() }
+
     private fun resolveFromGitHubApi(): String? {
         val repository = System.getenv("GITHUB_REPOSITORY") ?: return null
 
         return try {
-            val url = URL("https://api.github.com/repos/$repository/tags?per_page=1")
+            val url = URI("https://api.github.com/repos/$repository/tags?per_page=1").toURL()
             val connection = (url.openConnection() as HttpURLConnection).apply {
                 requestMethod = "GET"
                 connectTimeout = 5000

@@ -73,9 +73,17 @@ class BookContentStateManager(
                     showCommentaries = persisted.showCommentaries,
                     showTargum = persisted.showTargum,
                     showSources = persisted.showSources,
+                    showReferences = persisted.showReferences,
+                    shnayimMikra = persisted.shnayimMikra,
                     scrollIndex = persisted.contentScrollIndex,
                     scrollOffset = persisted.contentScrollOffset,
-                    anchorId = persisted.contentAnchorLineId,
+                    // A restored tab with no saved position opens on its selected line: its pager is
+                    // centred there, and the text lays out on it, the lines above loading as it scrolls up.
+                    anchorId =
+                        persisted.contentAnchorLineId.takeIf { it > 0 }
+                            ?: persisted.primarySelectedLineId.takeIf {
+                                it > 0 && persisted.contentScrollIndex == 0 && persisted.contentScrollOffset == 0
+                            } ?: persisted.contentAnchorLineId,
                     anchorIndex = persisted.contentAnchorIndex,
                     paragraphScrollPosition = persisted.paragraphScrollPosition,
                     chapterScrollPosition = persisted.chapterScrollPosition,
@@ -93,8 +101,6 @@ class BookContentStateManager(
                     selectedCommentatorsByBook = persisted.selectedCommentatorsByBook,
                     selectedLinkSourcesByLine = persisted.selectedTargumSourcesByLine,
                     selectedLinkSourcesByBook = persisted.selectedTargumSourcesByBook,
-                    selectedSourcesByLine = persisted.selectedSourcesByLine,
-                    selectedSourcesByBook = persisted.selectedSourcesByBook,
                 ),
             layout =
                 LayoutState(
@@ -143,7 +149,7 @@ class BookContentStateManager(
         save: Boolean = true,
         transform: BookContentState.() -> BookContentState,
     ) {
-        _state.update { it.transform() }
+        _state.update { it.transform().withPassageOfItsSelection(previous = it) }
         if (save) {
             saveAllStates()
         }
@@ -208,15 +214,14 @@ class BookContentStateManager(
             copy(
                 selectedCommentatorsByLine = emptyMap(),
                 selectedLinkSourcesByLine = emptyMap(),
-                selectedSourcesByLine = emptyMap(),
                 selectedTargumSourceIds = emptySet(),
-                selectedSourceIds = emptySet(),
                 selectedLines = emptySet(),
                 primarySelectedLineId = null,
                 anchorId = -1L,
                 scrollIndex = 0,
                 scrollOffset = 0,
                 showSources = false,
+                showReferences = false,
                 topAnchorLineId = -1L,
                 topAnchorRequestTimestamp = 0L,
             )
@@ -270,6 +275,8 @@ class BookContentStateManager(
                 showCommentaries = currentState.content.showCommentaries,
                 showTargum = currentState.content.showTargum,
                 showSources = currentState.content.showSources,
+                showReferences = currentState.content.showReferences,
+                shnayimMikra = currentState.content.shnayimMikra,
                 paragraphScrollPosition = currentState.content.paragraphScrollPosition,
                 chapterScrollPosition = currentState.content.chapterScrollPosition,
                 selectedChapter = currentState.content.selectedChapter,
@@ -290,8 +297,6 @@ class BookContentStateManager(
                 selectedCommentatorsByBook = currentState.content.selectedCommentatorsByBook,
                 selectedTargumSourcesByLine = currentState.content.selectedLinkSourcesByLine,
                 selectedTargumSourcesByBook = currentState.content.selectedLinkSourcesByBook,
-                selectedSourcesByLine = currentState.content.selectedSourcesByLine,
-                selectedSourcesByBook = currentState.content.selectedSourcesByBook,
                 mainSplitPosition = currentState.layout.mainSplitState.positionPercentage,
                 tocSplitPosition = currentState.layout.tocSplitState.positionPercentage,
                 notesSplitPosition = currentState.layout.notesSplitState.positionPercentage,
@@ -309,4 +314,20 @@ class BookContentStateManager(
             current.copy(bookContent = persisted)
         }
     }
+}
+
+/**
+ * The selected passage belongs to the line selection: it stands only on the primary line, and a selection that changes
+ * without setting it again lets it go. Every state write goes through here, so no path can leave a stale passage.
+ */
+internal fun BookContentState.withPassageOfItsSelection(previous: BookContentState): BookContentState {
+    val passage = content.selectedPassage ?: return this
+    // By identity first, then by ids: most writes (scrolling…) carry the same set, and lines never need comparing whole
+    val lines = content.selectedLines
+    val previousLines = previous.content.selectedLines
+    val selectionChanged =
+        content.primarySelectedLineId != previous.content.primarySelectedLineId ||
+            (lines !== previousLines && lines.mapTo(HashSet()) { it.id } != previousLines.mapTo(HashSet()) { it.id })
+    val isStale = passage.lineId != content.primarySelectedLineId || (selectionChanged && passage == previous.content.selectedPassage)
+    return if (isStale) copy(content = content.copy(selectedPassage = null)) else this
 }

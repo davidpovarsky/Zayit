@@ -35,6 +35,7 @@ import io.github.kdroidfilter.seforimapp.features.settings.general.GeneralSettin
 import io.github.kdroidfilter.seforimapp.features.settings.general.GeneralSettingsState
 import io.github.kdroidfilter.seforimapp.features.settings.general.GeneralSettingsViewModel
 import io.github.kdroidfilter.seforimapp.framework.di.LocalAppGraph
+import io.github.kdroidfilter.seforimapp.framework.update.InstallInfo
 import io.github.kdroidfilter.seforimapp.framework.update.UpdateMode
 import io.github.kdroidfilter.seforimapp.framework.update.UpdateUiState
 import io.github.kdroidfilter.seforimapp.theme.PreviewContainer
@@ -42,10 +43,11 @@ import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.jetbrains.jewel.foundation.theme.JewelTheme
+import org.jetbrains.jewel.ui.component.CheckboxRow
+import org.jetbrains.jewel.ui.component.CircularProgressIndicator
 import org.jetbrains.jewel.ui.component.Icon
 import org.jetbrains.jewel.ui.component.IconButton
 import org.jetbrains.jewel.ui.component.InlineInformationBanner
-import org.jetbrains.jewel.ui.component.InlineSuccessBanner
 import org.jetbrains.jewel.ui.component.InlineWarningBanner
 import org.jetbrains.jewel.ui.component.Link
 import org.jetbrains.jewel.ui.component.Text
@@ -55,6 +57,7 @@ import seforimapp.seforimapp.generated.resources.AppIcon
 import seforimapp.seforimapp.generated.resources.Res
 import seforimapp.seforimapp.generated.resources.close_book_tree_on_new_book
 import seforimapp.seforimapp.generated.resources.close_book_tree_on_new_book_description
+import seforimapp.seforimapp.generated.resources.settings_auto_update_check
 import seforimapp.seforimapp.generated.resources.settings_info_app_version
 import seforimapp.seforimapp.generated.resources.settings_info_created_by
 import seforimapp.seforimapp.generated.resources.settings_info_license
@@ -113,6 +116,8 @@ private fun GeneralSettingsView(
             AppHeader(
                 version = version,
                 updateState = updateState,
+                autoUpdateCheck = state.autoUpdateCheck,
+                onAutoUpdateCheckChange = { onEvent(GeneralSettingsEvents.SetAutoUpdateCheck(it)) },
                 onDownloadUpdate = onDownloadUpdate,
                 onInstallUpdate = onInstallUpdate,
                 onCheckForUpdate = onCheckForUpdate,
@@ -146,6 +151,8 @@ private fun GeneralSettingsView(
 private fun AppHeader(
     version: String,
     updateState: UpdateUiState,
+    autoUpdateCheck: Boolean,
+    onAutoUpdateCheckChange: (Boolean) -> Unit,
     onDownloadUpdate: () -> Unit,
     onInstallUpdate: () -> Unit,
     onCheckForUpdate: () -> Unit,
@@ -162,7 +169,7 @@ private fun AppHeader(
                 .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        // Update status banner, reflecting the full check/download state.
+        // Banner only for states that call for an action; quiet states sit under the version.
         UpdateStatusBanner(
             updateState = updateState,
             onDownloadUpdate = onDownloadUpdate,
@@ -196,11 +203,25 @@ private fun AppHeader(
                     fontSize = 13.sp,
                     color = JewelTheme.globalColors.text.info,
                 )
+                UpdateStatusLine(
+                    updateState = updateState,
+                    autoUpdateCheck = autoUpdateCheck,
+                    onCheckForUpdate = onCheckForUpdate,
+                )
                 Link(
                     text = stringResource(Res.string.settings_info_created_by),
                     onClick = { UrlOpener.open("https://eliegambache.kdroidfilter.com/") },
                 )
             }
+        }
+
+        // The Store updates its package itself: nothing for the user to turn off there
+        if (InstallInfo.selfUpdates) {
+            CheckboxRow(
+                text = stringResource(Res.string.settings_auto_update_check),
+                checked = autoUpdateCheck,
+                onCheckedChange = onAutoUpdateCheckChange,
+            )
         }
 
         Row(
@@ -240,17 +261,71 @@ private fun AppHeader(
 }
 
 @Composable
+private fun UpdateStatusLine(
+    updateState: UpdateUiState,
+    autoUpdateCheck: Boolean,
+    onCheckForUpdate: () -> Unit,
+) {
+    when (updateState) {
+        // Without the startup check nothing ever leaves Idle: offer the manual check instead of a spinner
+        UpdateUiState.Idle if !autoUpdateCheck ->
+            Link(
+                text = stringResource(Res.string.update_check_action),
+                onClick = onCheckForUpdate,
+            )
+
+        UpdateUiState.UpToDate ->
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                Icon(
+                    key = AllIconsKeys.General.GreenCheckmark,
+                    contentDescription = null,
+                    modifier = Modifier.size(14.dp),
+                )
+                Text(
+                    text = stringResource(Res.string.update_up_to_date),
+                    fontSize = 13.sp,
+                    color = JewelTheme.globalColors.text.info,
+                )
+                Link(
+                    text = stringResource(Res.string.update_check_action),
+                    onClick = onCheckForUpdate,
+                )
+            }
+
+        UpdateUiState.Idle, UpdateUiState.Checking ->
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                CircularProgressIndicator(modifier = Modifier.size(14.dp))
+                Text(
+                    text = stringResource(Res.string.update_checking),
+                    fontSize = 13.sp,
+                    color = JewelTheme.globalColors.text.info,
+                )
+            }
+
+        else -> Unit
+    }
+}
+
+@Composable
 private fun UpdateStatusBanner(
     updateState: UpdateUiState,
     onDownloadUpdate: () -> Unit,
     onInstallUpdate: () -> Unit,
     onCheckForUpdate: () -> Unit,
 ) {
+    val modifier = Modifier.fillMaxWidth()
     when (updateState) {
         is UpdateUiState.Available -> {
             val downloadLabel = stringResource(Res.string.update_download_action)
             InlineInformationBanner(
                 text = stringResource(Res.string.update_available_banner, updateState.version),
+                modifier = modifier,
                 linkActions = {
                     action(downloadLabel, onClick = onDownloadUpdate)
                 },
@@ -258,9 +333,10 @@ private fun UpdateStatusBanner(
         }
 
         is UpdateUiState.Downloading -> {
-            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 InlineInformationBanner(
                     text = "${stringResource(Res.string.update_downloading)} ${updateState.percent}%",
+                    modifier = modifier,
                 )
                 AnimatedHorizontalProgressBar(
                     value = updateState.percent / 100f,
@@ -273,18 +349,9 @@ private fun UpdateStatusBanner(
             val installLabel = stringResource(Res.string.update_install_restart)
             InlineInformationBanner(
                 text = stringResource(Res.string.update_available_banner, updateState.version),
+                modifier = modifier,
                 linkActions = {
                     action(installLabel, onClick = onInstallUpdate)
-                },
-            )
-        }
-
-        UpdateUiState.UpToDate -> {
-            val checkLabel = stringResource(Res.string.update_check_action)
-            InlineSuccessBanner(
-                text = stringResource(Res.string.update_up_to_date),
-                linkActions = {
-                    action(checkLabel, onClick = onCheckForUpdate)
                 },
             )
         }
@@ -293,14 +360,14 @@ private fun UpdateStatusBanner(
             val checkLabel = stringResource(Res.string.update_check_action)
             InlineWarningBanner(
                 text = stringResource(Res.string.update_check_failed),
+                modifier = modifier,
                 linkActions = {
                     action(checkLabel, onClick = onCheckForUpdate)
                 },
             )
         }
 
-        UpdateUiState.Idle, UpdateUiState.Checking ->
-            InlineInformationBanner(text = stringResource(Res.string.update_checking))
+        UpdateUiState.UpToDate, UpdateUiState.Idle, UpdateUiState.Checking -> Unit
     }
 }
 
