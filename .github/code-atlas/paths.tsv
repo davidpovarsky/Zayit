@@ -1,0 +1,744 @@
+path	category	comparison	object	mode	bytes
+.editorconfig	אחר	זהה למקור	7e8498801a35e95d1b8189a812c6b3bcf3df3418	100644	1538
+.github/FUNDING.yml	בנייה וכלים	זהה למקור	b3936b9595a91f87c722ed37547eb1ed94dfd63c	100644	39
+.github/dependabot.yml	בנייה וכלים	נתיב משותף שהשתנה	3a792e7ecbb47ddffffc35b988dbad1627c7255c	100644	560
+.github/workflows/ci.yaml	בנייה וכלים	נתיב משותף שהשתנה	9a80d34afd0e081519bf1ea58a637304dbe10486	100644	12879
+.github/workflows/dco.yaml	בנייה וכלים	נתיב משותף שהשתנה	92b0ccd3c215235181da2457ecace920c81ef4a9	100644	1670
+.github/workflows/deploy.yaml	בנייה וכלים	נתיב משותף שהשתנה	224dcb9d86d72d0af488c550e17fcf88b82d7d54	100644	17769
+.github/workflows/live-activity-bridge.yml	בנייה וכלים	ללא התאמה במקור	522b62cd817482f36ac47be927bfa57ef3c29e49	100644	1358
+.github/workflows/pages.yaml	בנייה וכלים	נתיב משותף שהשתנה	91edfcf363f87791c9478bd38708aad4923ba363	100644	3503
+.github/workflows/update-download-count.yaml	בנייה וכלים	ללא התאמה במקור	deb145955a7ede324b9f1fbaba94694ac2ccd899	100644	3245
+.gitignore	אחר	זהה למקור	aba81386dfbbd0f43713bd96ea02feefc13b26c3	100644	155
+.gitmodules	אחר	זהה למקור	3bee8d2a9de95e12de3a4aa95fc141d7a907e497	100644	233
+.run/SeforimApp [run].run.xml	אחר	זהה למקור	91d7c84e79fc91583a604a3c4b715b5bddc2daa1	100644	1556
+AGENTS.md	תיעוד וראיות	נתיב משותף שהשתנה	b4671bc4dd91aabf0e85d83a27a50d0a3392c7c7	100644	3950
+CLAUDE.md	תיעוד וראיות	נתיב משותף שהשתנה	865012dfc07a8b4caaf216b3eab9e758eb7d74ba	100644	9954
+CONTRIBUTING.md	תיעוד וראיות	נתיב משותף שהשתנה	c63bf853281b87471b1102dc3256fefd1ce506e1	100644	3093
+LICENSE	אחר	נתיב משותף שהשתנה	ae11b39765389f80c835c3ac85b1a9cc967cd857	100644	36318
+LINE_SELECTION_README.md	תיעוד וראיות	זהה למקור	c60d64568faa44b0b2f594ce44014699bb112d04	100644	33170
+PROJECT_BOARD.md	תיעוד וראיות	ללא התאמה במקור	720b9a33fd3eb2ee8ccf466e98ef8ce4af8f9e08	100644	1330
+README.MD	תיעוד וראיות	נתיב משותף שהשתנה	9d965b7e83e3f9c1eff04f4f7f508e6b8611f0d7	100644	10525
+README_HE.md	תיעוד וראיות	נתיב משותף שהשתנה	b8973c7bee4b6f52185a803db60977fb87beaad3	100644	11393
+SeforimAcronymizer	תת־מאגר	תת־מאגר	dea83b3ded9cd75648f3fc7c400b7ffce88dfaea	160000	
+SeforimApp/build.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	fb19cb950d7cfe1082e5a4f56ba05bdffe171345	100644	14470
+SeforimApp/desktopAppIcons/LinuxIcon.png	משאבים ותרגום	זהה למקור	2ee29b00adca77b33ac52bed4b39641d04951467	100644	640004
+SeforimApp/desktopAppIcons/MacosIcon.icns	אחר	זהה למקור	12806f8ad58a3730e2b7dc4eac587775738a8821	100644	724760
+SeforimApp/desktopAppIcons/WindowsIcon.ico	משאבים ותרגום	זהה למקור	63c5beb62b7b1b25978f2e4d985d76ccd5de56c1	100644	65157
+SeforimApp/detekt-baseline-commonMainSourceSet.xml	אחר	זהה למקור	3c3178cd50ef0bf57d899a5dc12f79d18e06c9b4	100644	1957
+SeforimApp/detekt-baseline-jvmMainSourceSet.xml	אחר	זהה למקור	ab3e64d1123c103c66b1721c2fb18e526e97ea4b	100644	30558
+SeforimApp/detekt-baseline-jvmTestSourceSet.xml	אחר	זהה למקור	98c427056fcfad0c689a51cb145039d5e10a9868	100644	673
+SeforimApp/proguard-rules.pro	אחר	נתיב משותף שהשתנה	15f51510d2d55ceafb9414eeab12f93725c22331	100644	13090
+SeforimApp/src/androidMain/AndroidManifest.xml	אחר	זהה למקור	bc47a030d9a6a35841ca6316742cac6be60fad9c	100644	808
+SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/App.android.kt	מימוש נוסף	זהה למקור	58ea632be7be7272ab8a7ff4f877ef7d70c8a67a	100644	404
+SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/theme/Theme.android.kt	רכיבי ממשק	זהה למקור	f1499848554a831721eb13bdea6148265782b5e4	100644	644
+SeforimApp/src/androidMain/res/mipmap-anydpi-v26/ic_launcher.xml	אחר	זהה למקור	345888d26e662baa7c5ae78589829dca8cf5b4f0	100644	328
+SeforimApp/src/androidMain/res/mipmap-hdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	fe557d6f20e08bf16bd04284278e7036899c1dd9	100644	6030
+SeforimApp/src/androidMain/res/mipmap-hdpi/ic_launcher_background.png	משאבים ותרגום	זהה למקור	1b4e1e47ed7559cf5e452a8044062fd4466d6975	100644	841
+SeforimApp/src/androidMain/res/mipmap-hdpi/ic_launcher_foreground.png	משאבים ותרגום	זהה למקור	9b602b9f22b4994ac201cf3b655c80e23c73102e	100644	4920
+SeforimApp/src/androidMain/res/mipmap-hdpi/ic_launcher_monochrome.png	משאבים ותרגום	זהה למקור	d8491850868e9ff27c1df8bded7426521cb7fa7a	100644	4641
+SeforimApp/src/androidMain/res/mipmap-mdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	c079af28a3ee3c155398ef3f399ea69666a47854	100644	3862
+SeforimApp/src/androidMain/res/mipmap-mdpi/ic_launcher_background.png	משאבים ותרגום	זהה למקור	fac44bde7fdfd30435cba1f23d658973261bdf72	100644	449
+SeforimApp/src/androidMain/res/mipmap-mdpi/ic_launcher_foreground.png	משאבים ותרגום	זהה למקור	6823e999a388b36bbb992c48a44b1b1141f4cdc7	100644	2610
+SeforimApp/src/androidMain/res/mipmap-mdpi/ic_launcher_monochrome.png	משאבים ותרגום	זהה למקור	5b63c843ff261271d5b25720678b7005c6b5873e	100644	2419
+SeforimApp/src/androidMain/res/mipmap-xhdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	3ef239653fd50d80d7caad960d331b14ee939806	100644	8694
+SeforimApp/src/androidMain/res/mipmap-xhdpi/ic_launcher_background.png	משאבים ותרגום	זהה למקור	efe105a11356432b94146099bffa403b22c7d4b2	100644	1306
+SeforimApp/src/androidMain/res/mipmap-xhdpi/ic_launcher_foreground.png	משאבים ותרגום	זהה למקור	98f4eeb50525d767ac6c558c6966075ff8f5900d	100644	6026
+SeforimApp/src/androidMain/res/mipmap-xhdpi/ic_launcher_monochrome.png	משאבים ותרגום	זהה למקור	ee450d82b97bb4b7ad2dfac29b5e55dede36e250	100644	5623
+SeforimApp/src/androidMain/res/mipmap-xxhdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	883db5191be7c80d05331c5959e491e521a19b18	100644	13628
+SeforimApp/src/androidMain/res/mipmap-xxhdpi/ic_launcher_background.png	משאבים ותרגום	זהה למקור	c42d5da0998875063119e7ca5d762fd6f94ccf2f	100644	2938
+SeforimApp/src/androidMain/res/mipmap-xxhdpi/ic_launcher_foreground.png	משאבים ותרגום	זהה למקור	791b76044df2598add7bb037b625e92f88ec0a11	100644	12019
+SeforimApp/src/androidMain/res/mipmap-xxhdpi/ic_launcher_monochrome.png	משאבים ותרגום	זהה למקור	7bf2180526c88ed6b2be07de4d7f796471540c5d	100644	11272
+SeforimApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	857d804665c924fb7c2df1976c73745048d28ea7	100644	19599
+SeforimApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher_background.png	משאבים ותרגום	זהה למקור	f542a43b65dfac856fbe0ea9c8fe2ecdc3f59171	100644	4221
+SeforimApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher_foreground.png	משאבים ותרגום	זהה למקור	7a102af32d8b117bcee0910b3db2a267458949f6	100644	14838
+SeforimApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher_monochrome.png	משאבים ותרגום	זהה למקור	76fbc419c6dfe6e041d40d4d6f36c0af87e5fc7f	100644	13863
+SeforimApp/src/commonMain/composeResources/drawable/AppIcon.png	משאבים ותרגום	זהה למקור	2ee29b00adca77b33ac52bed4b39641d04951467	100644	640004
+SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_dark_large.jpg	משאבים ותרגום	זהה למקור	a29b25f8a895379c8c4d616c5715752228c7a560	100644	736724
+SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_dark_medium.jpg	משאבים ותרגום	זהה למקור	de82ae4227198bc65db1e0331e19ff02b280885f	100644	255312
+SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_dark_small.jpg	משאבים ותרגום	זהה למקור	6a5ab992fa27519961ee543a5c26da6a491828d9	100644	119516
+SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_large.jpg	משאבים ותרגום	זהה למקור	a035b09d6ec4904606a94023e7c80d0d334f2000	100644	999128
+SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_medium.jpg	משאבים ותרגום	זהה למקור	48589d5e948bf66d115673403e16cd6dcca65283	100644	281719
+SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_small.jpg	משאבים ותרגום	זהה למקור	759317f68c2c2770e6b7820cf697296fa4f78b08	100644	127112
+SeforimApp/src/commonMain/composeResources/drawable/temple_jerusalem_in_fire_large.jpg	משאבים ותרגום	ללא התאמה במקור	56946dc5365945758f40df1a8fe9341cb9eeae6d	100644	170228
+SeforimApp/src/commonMain/composeResources/drawable/temple_jerusalem_in_fire_medium.jpg	משאבים ותרגום	ללא התאמה במקור	7cbc3383da675cc7e7154dd1970331a7c4224787	100644	71591
+SeforimApp/src/commonMain/composeResources/drawable/temple_jerusalem_in_fire_small.jpg	משאבים ותרגום	ללא התאמה במקור	616bcc8a618e50ca57c75d3ba364fefa8a5a83c7	100644	38460
+SeforimApp/src/commonMain/composeResources/drawable/zayit_new_logo.png	משאבים ותרגום	זהה למקור	19aec7a511abb8cfa04cc943576f1a11caf9936b	100644	686892
+SeforimApp/src/commonMain/composeResources/drawable/zayit_new_logo_text.png	משאבים ותרגום	זהה למקור	1c304ae9d03eaa2b1509ce2c3e0d8d175e76d323	100644	42639
+SeforimApp/src/commonMain/composeResources/drawable/zayit_transparent.png	משאבים ותרגום	זהה למקור	a658d32a9e7c214589f72419ad1ad079e13cf0ea	100644	409604
+SeforimApp/src/commonMain/composeResources/files/ABOUT.md	תיעוד וראיות	נתיב משותף שהשתנה	ca04068347ca7bc13134e2b234ab9ddd29bbae77	100644	3949
+SeforimApp/src/commonMain/composeResources/files/CONDITIONS.md	תיעוד וראיות	נתיב משותף שהשתנה	ff0ae192509173fd2ddb4b7d1ceb9059ad320e08	100644	2008
+SeforimApp/src/commonMain/composeResources/font/AharoniCLM-Bold.otf	משאבים ותרגום	זהה למקור	b4c119c160546399f4dde0f636e5dec99e32561f	100644	24724
+SeforimApp/src/commonMain/composeResources/font/AharoniCLM-BoldOblique.otf	משאבים ותרגום	זהה למקור	c87a5fdcc71f052e812a3920ee66c943106df084	100644	30592
+SeforimApp/src/commonMain/composeResources/font/AharoniCLM-Book.otf	משאבים ותרגום	זהה למקור	9b458512c0f9be42764d0cad3140c9d6d0eb3fc3	100644	26324
+SeforimApp/src/commonMain/composeResources/font/AharoniCLM-BookOblique.otf	משאבים ותרגום	זהה למקור	a5db2851a68bb87bb8a473ca42541c354f3f767e	100644	31212
+SeforimApp/src/commonMain/composeResources/font/BonaNovaSC-Bold.ttf	משאבים ותרגום	זהה למקור	f2aaea732918d2c24406864bd02920eb0947ace1	100644	386260
+SeforimApp/src/commonMain/composeResources/font/BonaNovaSC-Italic.ttf	משאבים ותרגום	זהה למקור	b3e82dbe32ffc9d3511005f7911ead4346b9d955	100644	425276
+SeforimApp/src/commonMain/composeResources/font/BonaNovaSC-Regular.ttf	משאבים ותרגום	זהה למקור	9bb7ab50907d1d8b5a0b38db082e4446cf82a787	100644	392304
+SeforimApp/src/commonMain/composeResources/font/CaladingsCLM.otf	משאבים ותרגום	זהה למקור	9c56ff5e1cb7e10fc7044839996d16a435c85df3	100644	28468
+SeforimApp/src/commonMain/composeResources/font/Cardo-Bold.ttf	משאבים ותרגום	זהה למקור	bbc41e6952d8f508b9cc56f94dc238889063de25	100644	340804
+SeforimApp/src/commonMain/composeResources/font/Cardo-Italic.ttf	משאבים ותרגום	זהה למקור	79593eb838e9d81ec293e6701ce992d6602b85fe	100644	254968
+SeforimApp/src/commonMain/composeResources/font/Cardo-Regular.ttf	משאבים ותרגום	זהה למקור	3dc6319b54057e98322075fd84c7d6506a8a59e9	100644	391336
+SeforimApp/src/commonMain/composeResources/font/DavidCLM-Bold.otf	משאבים ותרגום	זהה למקור	6059428c19fed5cc40860e601987ce5d4a232e79	100644	57568
+SeforimApp/src/commonMain/composeResources/font/DavidCLM-BoldItalic.otf	משאבים ותרגום	זהה למקור	dcae86998934508875b2fd0c78bca5b90d3a00cd	100644	64964
+SeforimApp/src/commonMain/composeResources/font/DavidCLM-Medium.otf	משאבים ותרגום	זהה למקור	5f9a369e961328dd935ff91884f329488b3d32b0	100644	55080
+SeforimApp/src/commonMain/composeResources/font/DavidCLM-MediumItalic.otf	משאבים ותרגום	זהה למקור	180aab7634de7509df6fde81eb2bbd75c961919d	100644	74892
+SeforimApp/src/commonMain/composeResources/font/DrugulinCLM-Bold.otf	משאבים ותרגום	זהה למקור	327c71978addc07d1141a6f08de80ebb8237eb86	100644	91552
+SeforimApp/src/commonMain/composeResources/font/ElliniaCLM-Bold.otf	משאבים ותרגום	זהה למקור	74da0f2fee2f3d53155f0920128c62963817c52a	100644	12124
+SeforimApp/src/commonMain/composeResources/font/ElliniaCLM-BoldItalic.otf	משאבים ותרגום	זהה למקור	206837e07d87b28f453bf58e2126ecf546739494	100644	16052
+SeforimApp/src/commonMain/composeResources/font/ElliniaCLM-Light.otf	משאבים ותרגום	זהה למקור	7e75785674793c026d2cf5814f55223d95515e39	100644	13720
+SeforimApp/src/commonMain/composeResources/font/ElliniaCLM-LightItalic.otf	משאבים ותרגום	זהה למקור	1a6f589dae3e92cafb31e1a90b64d56663d4910f	100644	15828
+SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-Bold.otf	משאבים ותרגום	זהה למקור	30771c0efb846b705bcd8b39db89ea1620fb9889	100644	95596
+SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-BoldOblique.otf	משאבים ותרגום	זהה למקור	12d93a0dce548ac8f0b182ec9f900ae1e80660e9	100644	108376
+SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-Medium.otf	משאבים ותרגום	זהה למקור	7003a5e96f2ac0b17ac7209752cd284bc6e8de73	100644	151340
+SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-MediumOblique.otf	משאבים ותרגום	זהה למקור	e78c133ac233281192f5d190832f9adb6627d140	100644	108680
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-Bold.otf	משאבים ותרגום	נתיב משותף שהשתנה	25269663ca62d94c02a7fc71a158c105cdd431c2	100644	51664
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-BoldOblique.otf	משאבים ותרגום	נתיב משותף שהשתנה	6337dc12cc8eab21952ab7c361e929dbb98bdb8a	100644	54640
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-Regular.otf	משאבים ותרגום	נתיב משותף שהשתנה	ddee35b7b962afd2254a7757d57dc87ac992118f	100644	47724
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-RegularOblique.otf	משאבים ותרגום	נתיב משותף שהשתנה	223ec3dc599ffb4b7f1df7c824e767d14f702556	100644	50996
+SeforimApp/src/commonMain/composeResources/font/KeterAramTsova.ttf	משאבים ותרגום	זהה למקור	f995c04a5dac238a534903e058508783d922a702	100644	83648
+SeforimApp/src/commonMain/composeResources/font/KeterYG-Bold.ttf	משאבים ותרגום	זהה למקור	551f5583f150858b770992a739df17c0e6a3eaa6	100644	48364
+SeforimApp/src/commonMain/composeResources/font/KeterYG-BoldOblique.ttf	משאבים ותרגום	זהה למקור	dbbf83e5ac4ab805cb3898826967a0603ee8ca92	100644	49176
+SeforimApp/src/commonMain/composeResources/font/KeterYG-Medium.ttf	משאבים ותרגום	זהה למקור	33a3eba088123d58f8c6969f7fa4b2bc08cfd149	100644	107084
+SeforimApp/src/commonMain/composeResources/font/KeterYG-MediumOblique.ttf	משאבים ותרגום	זהה למקור	d0e61f33395f03a0d5dd4fed15dfcdf6cf7efb4a	100644	113100
+SeforimApp/src/commonMain/composeResources/font/LibertinusSerif-Bold.ttf	משאבים ותרגום	זהה למקור	18276806cb250175f238eb37d45b2028362555b5	100644	451520
+SeforimApp/src/commonMain/composeResources/font/LibertinusSerif-BoldItalic.ttf	משאבים ותרגום	זהה למקור	2ad9c5ea960540bfd6a9542d42aef63b164d7815	100644	441032
+SeforimApp/src/commonMain/composeResources/font/LibertinusSerif-Italic.ttf	משאבים ותרגום	זהה למקור	3174df7b56e6bc9ee4595e7d9a953e30190f5434	100644	542140
+SeforimApp/src/commonMain/composeResources/font/LibertinusSerif-Regular.ttf	משאבים ותרגום	זהה למקור	dbdcb44ec218c84b45882c7c671f1d6aff6cac76	100644	498436
+SeforimApp/src/commonMain/composeResources/font/LibertinusSerif-SemiBold.ttf	משאבים ותרגום	זהה למקור	23925eebcca413fc4027aec5e0de62944d778036	100644	439752
+SeforimApp/src/commonMain/composeResources/font/LibertinusSerif-SemiBoldItalic.ttf	משאבים ותרגום	זהה למקור	db51f2d1dfda1ca25415d8600239e8a1931216d9	100644	550960
+SeforimApp/src/commonMain/composeResources/font/MiriamCLM-Bold.otf	משאבים ותרגום	זהה למקור	2624b40688b0eb9c1793ca3b03b1230a1ecc31c9	100644	80632
+SeforimApp/src/commonMain/composeResources/font/MiriamCLM-Book.otf	משאבים ותרגום	זהה למקור	753670e0c9c0ba85c4d7332d89fbb05343171702	100644	57700
+SeforimApp/src/commonMain/composeResources/font/MiriamLibre-VariableFont_wght.ttf	משאבים ותרגום	זהה למקור	4c6b5fd2bccd395afea99ef54d5acd1feba2c81e	100644	125788
+SeforimApp/src/commonMain/composeResources/font/MiriamMonoCLM-Bold.ttf	משאבים ותרגום	זהה למקור	6b75cb61064b783a48cceb33b14bb0864e189f61	100644	53748
+SeforimApp/src/commonMain/composeResources/font/MiriamMonoCLM-BoldOblique.ttf	משאבים ותרגום	זהה למקור	3d28f4c655d8d727448d191c56c477d212f1ba13	100644	57088
+SeforimApp/src/commonMain/composeResources/font/MiriamMonoCLM-Book.ttf	משאבים ותרגום	זהה למקור	ccdff90d69986b542307584abb655980e298efad	100644	50956
+SeforimApp/src/commonMain/composeResources/font/MiriamMonoCLM-BookOblique.ttf	משאבים ותרגום	זהה למקור	135d632a785271981ce85bc11eb7c61200d6645f	100644	54176
+SeforimApp/src/commonMain/composeResources/font/NachlieliCLM-Bold.otf	משאבים ותרגום	זהה למקור	5b7956aac0a20d496b442fef113770e3666ce2be	100644	59764
+SeforimApp/src/commonMain/composeResources/font/NachlieliCLM-BoldOblique.otf	משאבים ותרגום	זהה למקור	86e3e99526a5cf80ddb283a07ad56fbe1353598f	100644	79092
+SeforimApp/src/commonMain/composeResources/font/NachlieliCLM-Light.otf	משאבים ותרגום	זהה למקור	2b6fd2724b1c57dbfd15e186991d3ec22f2e6c42	100644	49572
+SeforimApp/src/commonMain/composeResources/font/NachlieliCLM-LightOblique.otf	משאבים ותרגום	זהה למקור	590d25a9b7bdf1db42c3cf7d6ac5148cc6afc58f	100644	74484
+SeforimApp/src/commonMain/composeResources/font/OpenSans-Italic-VariableFont_wdth,wght.ttf	משאבים ותרגום	זהה למקור	8a2c9d9aedfbbcfd30c002b3bd5d9ffc7a454428	100644	580280
+SeforimApp/src/commonMain/composeResources/font/OpenSans-VariableFont_wdth,wght.ttf	משאבים ותרגום	זהה למקור	9c57fbdb0556a73fc3d7b34b44101a005f4772d0	100644	529700
+SeforimApp/src/commonMain/composeResources/font/RashiAmiti.ttf	משאבים ותרגום	זהה למקור	dcc7a2433cb984ebfa39badae1e64a5b1bcdb8ce	100644	34884
+SeforimApp/src/commonMain/composeResources/font/ShofarDemi-Bold.ttf	משאבים ותרגום	נתיב משותף שהשתנה	ef2a7c673e2e6ff8122b4d1994812e446cf33139	100644	42432
+SeforimApp/src/commonMain/composeResources/font/ShofarDemi-BoldOblique.ttf	משאבים ותרגום	נתיב משותף שהשתנה	b20ae13ae87139de0004518ec65d9391f0b90be5	100644	44028
+SeforimApp/src/commonMain/composeResources/font/ShofarRegular.ttf	משאבים ותרגום	זהה למקור	8232b9ff7b4db00a6904919908d90fb6764c0c95	100644	80464
+SeforimApp/src/commonMain/composeResources/font/ShofarRegularOblique.ttf	משאבים ותרגום	זהה למקור	14e4e36777724ad403100b0d0fa163106b7961a0	100644	83348
+SeforimApp/src/commonMain/composeResources/font/SimpleCLM-Bold.ttf	משאבים ותרגום	זהה למקור	7b7e67d7978ae181ea7472389f1a30babed50033	100644	367816
+SeforimApp/src/commonMain/composeResources/font/SimpleCLM-BoldOblique.ttf	משאבים ותרגום	זהה למקור	46b31b2a0bc40487c6a751aea8e83ec1218c9995	100644	387768
+SeforimApp/src/commonMain/composeResources/font/SimpleCLM-Medium.ttf	משאבים ותרגום	זהה למקור	a7aa26be080b4b3cce0bdb65ae88186e37bc601d	100644	301300
+SeforimApp/src/commonMain/composeResources/font/SimpleCLM-MediumOblique.ttf	משאבים ותרגום	זהה למקור	2289cdbbcdec0d8d160237c06110871ee195af8f	100644	318552
+SeforimApp/src/commonMain/composeResources/font/StamAshkenazCLM.ttf	משאבים ותרגום	זהה למקור	453eacc8a1da449d53032a8f3ec9fb7145e45251	100755	14968
+SeforimApp/src/commonMain/composeResources/font/StamSefaradCLM.ttf	משאבים ותרגום	זהה למקור	019fe85483191ba20b36eeaffc303f487eb6c64e	100755	15728
+SeforimApp/src/commonMain/composeResources/font/TaameyAshkenaz-Bold.ttf	משאבים ותרגום	זהה למקור	13e2c6cc7cc5fc67be99cf52e98fad29437de31d	100644	101000
+SeforimApp/src/commonMain/composeResources/font/TaameyAshkenaz-BoldOblique.ttf	משאבים ותרגום	זהה למקור	6663866574fa9aed82bf4ddab80ee68a52f42a10	100644	103216
+SeforimApp/src/commonMain/composeResources/font/TaameyAshkenaz-Medium.ttf	משאבים ותרגום	זהה למקור	c0b2ce39de737105ddae369932e54ae0880d961c	100644	101216
+SeforimApp/src/commonMain/composeResources/font/TaameyAshkenaz-MediumOblique.ttf	משאבים ותרגום	זהה למקור	13383ef219c0472d139f02821930a4c33bb05eba	100644	102876
+SeforimApp/src/commonMain/composeResources/font/TaameyDavidCLM-Bold.ttf	משאבים ותרגום	זהה למקור	829107ebbf0614e099712f08f422bbb02a3e513b	100644	44436
+SeforimApp/src/commonMain/composeResources/font/TaameyDavidCLM-BoldOblique.ttf	משאבים ותרגום	זהה למקור	b26d00e2702af82ab91e8832728684c6d18d4093	100644	48192
+SeforimApp/src/commonMain/composeResources/font/TaameyDavidCLM-Medium.ttf	משאבים ותרגום	זהה למקור	2aed6f85e2395c837ab20a4768fb1e2f6d8f2b51	100644	96284
+SeforimApp/src/commonMain/composeResources/font/TaameyDavidCLM-MediumOblique.ttf	משאבים ותרגום	זהה למקור	1f6933131a72d354ee76363dd18ece00cb5d9026	100644	98648
+SeforimApp/src/commonMain/composeResources/font/TaameyFrankCLM-Bold.ttf	משאבים ותרגום	זהה למקור	b7428e0517fa43259016b3892dfd53ddbf80c909	100644	52416
+SeforimApp/src/commonMain/composeResources/font/TaameyFrankCLM-BoldOblique.ttf	משאבים ותרגום	זהה למקור	8bed8d63016c2146dcd3958ca52b69549f8cfed9	100644	53284
+SeforimApp/src/commonMain/composeResources/font/TaameyFrankCLM-Medium.ttf	משאבים ותרגום	זהה למקור	06927f9220e204dbef83cc81ae6b707da975e84c	100644	105076
+SeforimApp/src/commonMain/composeResources/font/TaameyFrankCLM-MediumOblique.ttf	משאבים ותרגום	זהה למקור	5d1f006de7a448b430fdf5bf4787858ed1874ff0	100644	107812
+SeforimApp/src/commonMain/composeResources/font/Tinos-Bold.ttf	משאבים ותרגום	זהה למקור	d6cbae0b35245de00b5b3e0b0fd65eb547b512be	100644	431568
+SeforimApp/src/commonMain/composeResources/font/Tinos-BoldItalic.ttf	משאבים ותרגום	זהה למקור	085a859ea5a28817a280c679d5035719af8f0a92	100644	436248
+SeforimApp/src/commonMain/composeResources/font/Tinos-Italic.ttf	משאבים ותרגום	זהה למקור	136f704397a05046e8d97d5a097bbcae6137196a	100644	435784
+SeforimApp/src/commonMain/composeResources/font/Tinos-Regular.ttf	משאבים ותרגום	זהה למקור	ac28a190652ddbfcff811ffe6b2446b71e2e47d4	100644	454852
+SeforimApp/src/commonMain/composeResources/font/YehudaCLM-Bold.otf	משאבים ותרגום	זהה למקור	cfdd7fd8c4e2ac266147e027a1b2c7bd7cf08b2d	100644	28888
+SeforimApp/src/commonMain/composeResources/font/YehudaCLM-Light.otf	משאבים ותרגום	זהה למקור	a94d40047ab218bbd6347dac543545d50333355f	100644	30160
+SeforimApp/src/commonMain/composeResources/font/frankruhllibre.ttf	משאבים ותרגום	זהה למקור	fda446d95518a3690e75e223f467b31336f6cb06	100644	177244
+SeforimApp/src/commonMain/composeResources/font/notorashihebrew.ttf	משאבים ותרגום	נתיב משותף שהשתנה	03bf17b4ead6906830bd96f7ab114dd03f8f1f79	100644	108692
+SeforimApp/src/commonMain/composeResources/font/notoserifhebrew.ttf	משאבים ותרגום	נתיב משותף שהשתנה	d11c7179baab9f5dc62b5b6bccf92cb326feed85	100644	183232
+SeforimApp/src/commonMain/composeResources/values/strings.xml	אחר	נתיב משותף שהשתנה	ffc05e54971fb674629a530545e1d6ce59aed97c	100644	45344
+SeforimApp/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/catalog/CatalogPresets.kt	מימוש נוסף	זהה למקור	2a56a14143eb92063142e0568fe2e3ca8cb1e29d	100644	5910
+SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/CategoryDisplaySettings.sq	אחר	זהה למקור	f17ac0643ec0e8502440b9b59b3f0e4eb0454d82	100644	362
+SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/UserHighlights.sq	אחר	זהה למקור	7e00b4e9439b41935c408ff3e3ab1e47579bd295	100644	1172
+SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/UserNotes.sq	אחר	נתיב משותף שהשתנה	07d982eeebee008c950727b3b1a52aee1cf24715	100644	1468
+SeforimApp/src/graalvm/reachability-metadata.json	אחר	נתיב משותף שהשתנה	6ec1858c23dd5becc3e4910fd329f97c35f73a26	100644	8567
+SeforimApp/src/jvmMain/assets/common/splash.png	משאבים ותרגום	זהה למקור	dae2fb1ffb384b3d2aaa2407d0a917907ccc2787	100644	500507
+SeforimApp/src/jvmMain/java/io/github/kdroidfilter/seforimapp/graalvm/AttributeFactorySubstitution.java	מימוש נוסף	זהה למקור	688a10bb1bce0e7f6362c05ff0e5d834a76381ef	100644	3550
+SeforimApp/src/jvmMain/java/io/github/kdroidfilter/seforimapp/graalvm/HotspotVMOptionsSubstitution.java	מימוש נוסף	זהה למקור	e5e4da851686e5850d71a0cfe1f5d08cec8e56dc	100644	1814
+SeforimApp/src/jvmMain/java/io/github/kdroidfilter/seforimapp/graalvm/MMapDirectorySubstitution.java	מימוש נוסף	נתיב משותף שהשתנה	db95be71f0d2123051e640167b89b62df1eb9fe1	100644	2691
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSource.kt	מימוש נוסף	נתיב משותף שהשתנה	3d2baacac375ac73d39a7989314c2c3c59a692b8	100644	4641
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/MainAppState.kt	מצב ובקרים	נתיב משותף שהשתנה	3613b582dcc2b8625a25b92b8d24102c9bcf88db	100644	1693
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightSelectionResolver.kt	מימוש נוסף	נתיב משותף שהשתנה	2157c2feb34d8f9da6a09c2169ce84faba3976ab	100644	4572
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightStore.kt	מצב ובקרים	זהה למקור	83d1d3690eac815bda4b6bf50af8de7ee142be9e	100644	5273
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/NoteStore.kt	מצב ובקרים	נתיב משותף שהשתנה	ecdec028ad7cd42254286b0a78c81a47cb05c102	100644	5023
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/catalog/CatalogAccess.kt	מימוש נוסף	נתיב משותף שהשתנה	85fd0a3f38481d825f7b8d64d7a14ca2998d3f24	100644	6961
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/coroutines/CoroutineUtils.kt	מימוש נוסף	זהה למקור	17d5c19606bd92d8251c4f25d01679ca02c626cd	100644	884
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/coroutines/EfficiencyCoreDispatcher.kt	מימוש נוסף	זהה למקור	1f493516ae990e69d82d6b1c587e5c473e03268a	100644	1337
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/deeplink/ContentDeepLinkHandler.kt	שירותים וגישור	נתיב משותף שהשתנה	1c27f3614833dbc71c3073508348aa251b2d55a1	100644	1921
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/deeplink/ZayitDeepLink.kt	ניווט ופעולות	נתיב משותף שהשתנה	b2f41208a3af0bfee344fde81358adbb2cd452e5	100644	3156
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AccentMarkdownView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	0642f19e91a272e0e7b5a27352d12c17f87ad4bd	100644	8294
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AnimatedHorizontalProgressBar.kt	רכיבי ממשק	זהה למקור	1e656baee55b14348c14ef1c81a87833c1315fcf	100644	3065
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppDockMenu.kt	רכיבי ממשק	זהה למקור	6fd2d97d6093ee55dc5279659623f3b4bec92749	100644	5758
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppJumpList.kt	רכיבי ממשק	נתיב משותף שהשתנה	3bfcc335e0c5ad12926461e051ae40c34eb2c933	100644	6372
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppLinuxQuicklist.kt	רכיבי ממשק	זהה למקור	51dd610c550a568219218e0fd65ec92110bd71c6	100644	6414
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppNativeMenuBar.kt	רכיבי ממשק	נתיב משותף שהשתנה	343ff9915446e4785df36715d563a17048f483e6	100644	11161
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/CatalogDropdown.kt	רכיבי ממשק	זהה למקור	93a8c88e7c1a7a389ec1fe13e09ae15d30201d7d	100644	11753
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ChevronIcon.kt	רכיבי ממשק	זהה למקור	03f36f63b5f29f5f97bc348682469972c8a4252f	100644	1248
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/CountBadge.kt	רכיבי ממשק	זהה למקור	1b58784237a0cb7d8011ce0d54bf74564f547170	100644	1233
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/DesktopSwitcher.kt	רכיבי ממשק	נתיב משותף שהשתנה	9b01147330179f99f13ca1c45b8e35fba36ff159	100644	16901
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/Dividers.kt	רכיבי ממשק	נתיב משותף שהשתנה	bed841c5d2c345d6102c3c2bdc75d0bc02aa63ec	100644	1583
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/DropdownButton.kt	רכיבי ממשק	זהה למקור	01cadce2308ead52eecd158db9a31e14a778fe67	100644	6155
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ExpandCollapseIcon.kt	רכיבי ממשק	זהה למקור	8ec194413117ed358bcb0a5c397467bc84776919	100644	1303
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/FindInPageBar.kt	רכיבי ממשק	נתיב משותף שהשתנה	4ab7c970b11f5830773fc66531c82acbfba4a289	100644	4907
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/HardDriveUpload.kt	רכיבי ממשק	זהה למקור	176fa78ed65baf82a2fbd394372b3de60bf83eab	100644	2760
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/InstallerWindow.kt	רכיבי ממשק	נתיב משותף שהשתנה	8f53c52b8b6b8d8c3c8871e8463d6d9710a84cd7	100644	7514
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/MainTitleBar.kt	רכיבי ממשק	נתיב משותף שהשתנה	4630ac762c76a2509280c0bc5086e964f16ff3f9	100644	4216
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ProgressBarController.kt	מצב ובקרים	נתיב משותף שהשתנה	eb4ef08de83082d14e42bd54a546dabd4713330b	100644	841
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SearchToggleChip.kt	רכיבי ממשק	זהה למקור	0fbd1fbcdbdd3fc549b9fd7457ba66bda3532ce6	100644	4234
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SelectableActionButtonWithTooltip.kt	רכיבי ממשק	נתיב משותף שהשתנה	31ca7604e6e4c552fc746d4950bc18339636b184	100644	9421
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SelectableRow.kt	רכיבי ממשק	זהה למקור	7176499bc41f2dc6d157e2e286dc469985817a22	100644	1849
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TextWithLink.kt	רכיבי ממשק	זהה למקור	f09c89aca04a611e122f5083737b2a7d36b636e8	100644	773
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TitleBarActionButton.kt	רכיבי ממשק	נתיב משותף שהשתנה	70ca23c9b0b6abc6fbdb50346a2aa6955291fbb5	100644	5550
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TitleBarActionsButtonsView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	9ed0d2f1fef2923271149b27ae2348e743bf41eb	100644	7851
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TocJumpDropdown.kt	רכיבי ממשק	זהה למקור	8fc0ff6cddac766b76e74b4d47be30eb40e8a1e0	100644	5744
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/VerticalLateralBar.kt	רכיבי ממשק	נתיב משותף שהשתנה	5b28e26d1162dae94719e817d90e6c291f6c07bc	100644	6418
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/navigation/NoAnimatedComposable.kt	ניווט ופעולות	זהה למקור	b7462cd4a2ba8b3da4d91ee80ed5f2747b55b404	100644	959
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabsContent.kt	מסכים ותצוגה	נתיב משותף שהשתנה	f8a751330fd486d91beab938eb0f7135b8f9d0da	100644	23176
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabsView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	67d81e3a3fc8ce6cea3c01a4f9bc084d898debb6	100644	46073
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/HebrewSearch.kt	מסכים ותצוגה	נתיב משותף שהשתנה	cdb32c10f8291468c56ee02d7ab2e47c927fcf03	100644	5908
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/Highlighting.kt	מסכים ותצוגה	נתיב משותף שהשתנה	1f4f97fae133be53b209b38b5180776c29596469	100644	5418
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/Notes.kt	מסכים ותצוגה	נתיב משותף שהשתנה	4e986f4fd9a41465a0354866107d19078eaacbbc	100644	3110
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/AccentButtonColors.kt	מסכים ותצוגה	זהה למקור	803ad8b9b707c3ea8cba84ee76f831e923d058d2	100644	3903
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/AccentColor.kt	מסכים ותצוגה	זהה למקור	7bdfb7774408e41cb817c8707d4fa8b8c9ff97fb	100644	1889
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/ClassicComponentStyling.kt	מסכים ותצוגה	ללא התאמה במקור	d9d0dd3cb331dc76933695a2e759e76dbf8088c2	100644	3874
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/IntUiThemes.kt	מסכים ותצוגה	זהה למקור	553fe6e48950184b6ba41d25710b62f6503ba96b	100644	127
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/IslandsComponentStyling.kt	מסכים ותצוגה	זהה למקור	c209c5e0519b5a49190ffc3ac36c1ff8eb43301f	100644	11293
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/ThemeStyle.kt	רכיבי ממשק	ללא התאמה במקור	83f42ee204f0c5bc226fbd684ae39dbf318a3ed7	100644	119
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/ThemeUtils.kt	מסכים ותצוגה	נתיב משותף שהשתנה	9d8cb132181b65a208091344e90234337ce4a759	100644	10436
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/typography/FontCatalog.kt	מסכים ותצוגה	נתיב משותף שהשתנה	aaff108744d55440188b14d0bb2b4bb4cc0f8a09	100644	21688
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/CliTerminalLauncher.kt	מסכים ותצוגה	נתיב משותף שהשתנה	b126f652611370787e74c90f8caf3b3b72a0916f	100644	7433
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/FormatUtils.kt	מסכים ותצוגה	זהה למקור	076333764ca4ebba7184967c552d4dd5a091eef7	100644	3105
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/PointerTools.kt	מסכים ותצוגה	זהה למקור	63c3e15021b3896335d9ddeefd9d32a67f443f4a	100644	467
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/TouchMode.kt	מסכים ותצוגה	זהה למקור	f63650bebe305c46efacfec6002121c2b733ea66	100644	1743
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/UrlOpener.kt	מסכים ותצוגה	נתיב משותף שהשתנה	d94b53ae5df7d0f79487e4eb405a05e74b9c3bce	100644	1626
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/WindowUtils.kt	מסכים ותצוגה	נתיב משותף שהשתנה	dfc8104e753335f675c5b9007dc4079df9c3508c	100644	2952
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/WindowViewModelOwner.kt	מסכים ותצוגה	זהה למקור	94d97e1de2a38496f554ec8be4c1108582340567	100644	997
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/selection/SelectionContext.kt	מימוש נוסף	נתיב משותף שהשתנה	738f193b9c4d7253897f2d4ea2f35286399fb51b	100644	5280
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/settings/AppSettings.kt	מימוש נוסף	נתיב משותף שהשתנה	b1eb7d88c4b0f29aad324929fa4eb5e556f54c3b	100644	21767
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/settings/CategoryDisplaySettingsStore.kt	מצב ובקרים	נתיב משותף שהשתנה	f47783eb82d6b9a7eb9a4e90d5b9a0753f248a3e	100644	1828
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentEvent.kt	מימוש נוסף	נתיב משותף שהשתנה	9ab8be96a7123729fdfd7d1d34c2e0663ebb8384	100644	5499
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	ddf7631835fbfe1245b5ac03defe1ecfeb8032ef	100644	44064
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	0ff4f241e64c139b1675af1a83f5d070488db4b2	100644	49406
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentState.kt	מצב ובקרים	נתיב משותף שהשתנה	95ba1f6604a341f4899d73857e96c7c0efdfeece	100644	9230
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateManager.kt	מצב ובקרים	נתיב משותף שהשתנה	ec0c40daba62b36b035fe40c83aca1a6f5a5bfd6	100644	14811
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookOpenSource.kt	מצב ובקרים	זהה למקור	65624fdfb6a67850e1d0d1dbb47f63af600566b5	100644	339
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/CommentatorGroup.kt	מצב ובקרים	זהה למקור	ac035f89b4c4ce1ae9fd1f4648f3fba70d9935f8	100644	309
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/LineConnectionsSnapshot.kt	מצב ובקרים	נתיב משותף שהשתנה	8130932a3865ccaaaaab47244b80e30e5abc98ca	100644	331
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/SplitDefaults.kt	מצב ובקרים	זהה למקור	a9c22184e4520ce3ae99f39ece6f3b4cefe4b84a	100644	922
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/StateKeys.kt	מצב ובקרים	נתיב משותף שהשתנה	a00421a3202dc389383316094816c34a5e746502	100644	3456
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/PaneHeader.kt	רכיבי ממשק	נתיב משותף שהשתנה	09ac843d28da7f08fe3744fdb2b86658ed708809	100644	4492
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/SelectionWorkarounds.kt	רכיבי ממשק	ללא התאמה במקור	183aab64781a2c4223b5978524c1c234d5efe6f0	100644	1807
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/SplitPanes.kt	רכיבי ממשק	נתיב משותף שהשתנה	c13c283de7fa027c0dfa4804238dab7d0ea0e9d9	100644	6881
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/VerticalBars.kt	רכיבי ממשק	נתיב משותף שהשתנה	c37e3dfb1c55bde12ade4933dbc57f31450a8d50	100644	13554
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/BookContentPanel.kt	מסכים ותצוגה	נתיב משותף שהשתנה	cc8d74fe5e2804910b6a36022eee3521e7c1f70e	100644	18182
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/components/CatalogRow.kt	רכיבי ממשק	נתיב משותף שהשתנה	7a371db7da7d1dd5a11cdee4dbe9b37363028ecc	100644	3340
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/AsyncHtmlAnnotation.kt	מסכים ותצוגה	נתיב משותף שהשתנה	e2412008a002c9f8cc8b279542adb8c2491ea768	100644	4531
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BookContentView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	c1bb947e18819c6069be8cc028e1e4bd4c86bc2a	100644	70103
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BookContentZoomInteraction.kt	מסכים ותצוגה	זהה למקור	42e5d7050dc7924ef20a7bcada60ae7c87fa2cf5	100644	219
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	d1ebe36bbf72fa1776850d5e9df58eccdb9920fa	100644	8696
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/CommentariesScrollbar.kt	מסכים ותצוגה	נתיב משותף שהשתנה	3983c0a90934a7b320b9272e03db62faa81e0ce7	100644	7960
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/CommentatorsGrid.kt	מסכים ותצוגה	נתיב משותף שהשתנה	4befdf76dea5cc6c0b3c8d6857c821e4de47cbcf	100644	19237
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ContentAwareScrollbarShell.kt	מסכים ותצוגה	זהה למקור	3cf62c1113e76048fabd269ffd5eed810c6e2c53	100644	14077
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ContentScrollbar.kt	מסכים ותצוגה	נתיב משותף שהשתנה	d32ebd1c0fadc92cc9944547cc0b448f4619b343	100644	11542
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeCelestialWidgets.kt	רכיבי ממשק	ללא התאמה במקור	6e60049fde23e100c61e31983cdfd3d2ebe31f23	100644	82990
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeCelestialWidgetsViewModel.kt	מצב ובקרים	ללא התאמה במקור	9f4b1b49f1f07f82f0e5c63d2ec648914fa7e1b6	100644	1978
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeTempleCountdownWidget.kt	רכיבי ממשק	ללא התאמה במקור	2effc108ed5958743e40283d9ff2eec7555dc561	100644	10899
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	1a38e2b1597a9420b60be871a832ee88cdd37094	100644	86305
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineCommentsView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	b05655479b57f0f776e33debb1cfb5db9cd3a8da	100644	52744
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineTargumView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	73f4eed7ffe6bf7c31f2b0dae80827c650cd71ed	100644	44272
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ScrollbarMetrics.kt	מסכים ותצוגה	נתיב משותף שהשתנה	e960dffde5bacd13de66e3029f219fc2f33ee225	100644	3655
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/SelectionBarLogic.kt	מסכים ותצוגה	זהה למקור	0ffdfc5ca6c61d6a354ab858beb99a3e077e720a	100644	3434
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/TargumScrollbar.kt	מסכים ותצוגה	זהה למקור	d8d99e343d8c56bcecff34efb2e8a1c1afd38101	100644	6543
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/booktoc/BookTocPanel.kt	מסכים ותצוגה	נתיב משותף שהשתנה	55c4294ba1a84ed7c0185d1c9d727d73ef69719d	100644	11860
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/booktoc/BookTocView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	b4191cbc90757633d0a756542619267cb1a1302c	100644	12265
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/categorytree/CategoryBookTreeView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	eda80b2ff02dfe709432a8074bebd710a5c9e193	100644	22116
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/categorytree/CategoryTreePanel.kt	מסכים ותצוגה	נתיב משותף שהשתנה	efab13f41f4032126f2958786b9f466f141dc598	100644	5446
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/notes/NotesPanel.kt	מסכים ותצוגה	נתיב משותף שהשתנה	a25bdfbde3e5424119cce51129e552ef721f4eda	100644	23555
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/AltTocUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	0d3c91dd0f059b3108e84629dc0535de3cb8646c	100644	8374
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookContentUseCaseFactory.kt	מימוש נוסף	נתיב משותף שהשתנה	3399bd58889dec1e1b2bb8bd81066e4723aed803	100644	2716
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CategoryDisplaySettingsUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	44da13011501a8651afd3e8682e9ffe25bb54d11	100644	3017
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentariesUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	d206a8f04fa30ad10bf0b6f3157d47934f19a507	100644	63822
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/ContentUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	f097444f8a7c6088ecc7afc558a26eedf58fe5de	100644	17420
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/NavigationUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	60a80fa5359c38ef0f8078b775467003fa2bcf78	100644	6690
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/NotesUseCase.kt	מימוש נוסף	זהה למקור	f725a227f1630d87bd745e5abb9018cbf5b84d0b	100644	1988
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/TocUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	05244b2d1da020517b0c93b8c879043fea8bae79	100644	6687
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabaseCleanupUseCase.kt	אחסון ונתונים	נתיב משותף שהשתנה	959b490429c8121eead434643145a84dc9bbc978	100644	6311
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabasePreparationUseCase.kt	אחסון ונתונים	זהה למקור	b0840e7c29d28a8a32021ed39440440e1e8afb8e	100644	2023
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabaseUpdateWindow.kt	אחסון ונתונים	נתיב משותף שהשתנה	eca496db4a4c1fd40b3718d55a225363b42534f9	100644	1272
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateDestination.kt	אחסון ונתונים	זהה למקור	228d7a739c017d27629b83bfb866d7d5efeb1b36	100644	592
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateNavHost.kt	שירותים וגישור	נתיב משותף שהשתנה	aa8ce8683a2e83ea77528c88e486447bcbb1407e	100644	3069
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateProgressBarState.kt	מצב ובקרים	נתיב משותף שהשתנה	2b25d97d148fc2132219e565d1b864449ee9f5db	100644	1353
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/CompletionScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	6934d1ff28e93c617503192a6349a726c5dac66b	100644	5733
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/OfflineUpdateScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	633c5c0b39653a5002ee5c2bd9f78aa75d216983	100644	10127
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/OnlineUpdateScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	39213b4033dd0fc6e4734f103093563fecfcb9b2	100644	10655
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/UpdateOptionsScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	30035c26eb98dba13982f00b1363cfc5f18e8067	100644	3537
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/VersionCheckScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	4aa083df4276909461b360b8e83c7de955e88e03	100644	4023
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/OnBoardingWindow.kt	מימוש נוסף	נתיב משותף שהשתנה	a709b5a9f7145542e46e6f233c34397e337f3f90	100644	1006
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/data/DatabaseFetcher.kt	מימוש נוסף	ללא התאמה במקור	3c57e01f8da88fe0572cbef388b678ea40f40cb2	100644	384
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/data/OnboardingProcessRepository.kt	אחסון ונתונים	זהה למקור	da38f4fa9dcebb4da7933c2a5d3001031c08146b	100644	657
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceEvents.kt	מימוש נוסף	זהה למקור	367430d54528123589cb2acffcd5b80b7438505b	100644	170
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	f27e63de07f4d4c9a62bffd7155d6a37749671e1	100644	8185
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceState.kt	מצב ובקרים	זהה למקור	5061b474b1bc1e4abe31cfaa78abb077b6d5cddc	100644	363
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	118753ecfdd5948da2d904bd98acb0f08a5dfe1a	100644	1705
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceViewModel.kt	מצב ובקרים	זהה למקור	e8c55272c9586fe493356d7640f7418ec25e0800	100644	1560
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadEvents.kt	מימוש נוסף	זהה למקור	d80f4924dc7ff2a5323cf8b9f5382edd8584ae60	100644	147
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadProgressDetails.kt	מימוש נוסף	זהה למקור	ce6858765c957bfa719768a980eb63100da9a3f9	100644	3404
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	0f62e7a2d1f9f32903cdc233b414220af95dd15c	100644	7812
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadState.kt	מצב ובקרים	נתיב משותף שהשתנה	44f669fc9f40bb35457c9dbe4101155bd1ff5301	100644	686
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	f1bd3afdaa35eb5db8657d03ae881f10c3b9beb4	100644	7987
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	9c48ea29c00bdcea1c53a0e41d25d6d3d12e3ce5	100644	5765
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractEvents.kt	מימוש נוסף	זהה למקור	c38b74a26c80ef8fcd8e09dd67eb58253c0963a3	100644	223
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	bff747220ecf18507806d09f0f18c511db4a2976	100644	5684
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractState.kt	מצב ובקרים	זהה למקור	28ec6390cb432c682b361754fcdb55daa8b7c770	100644	226
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractUseCase.kt	מימוש נוסף	נתיב משותף שהשתנה	c73e39ecc491e107a22e0b7d1094a611ed63c36a	100644	12395
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	645ede1a3250330f869d74421d27b1f28623490b	100644	3258
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/finish/FinishScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	5608233e306ceb762640b0d330c3ab9499816c04	100644	3488
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/init/InitScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	5d3d52ec00ba321633484d19a567b3fea89f660d	100644	2305
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/licence/LicenceScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	16ca57ce5090ec64bd37bf365f4f97b551c87e3a	100644	4341
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/OnBoardingDestination.kt	ניווט ופעולות	זהה למקור	f32faffb77410ebd0997ec28a45c66c29f733ce3	100644	1043
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/OnBoardingNavHost.kt	שירותים וגישור	נתיב משותף שהשתנה	cc928f0d6f2b0cba796505a89a98931f60fc8516	100644	3809
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/ProgressBarState.kt	מצב ובקרים	נתיב משותף שהשתנה	4660535ab292994150b414096d5ee53fa4cf445a	100644	217
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/offline/DatabasePartsPicker.kt	מימוש נוסף	נתיב משותף שהשתנה	87050e1d38446d6b48aac50c44a8a88aaad9505f	100644	2034
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/offline/OfflineFileSelectionScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	a8310c2c3fd0bfe404d2f5f2db47b5233c2db2e6	100644	5999
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigEvents.kt	מימוש נוסף	זהה למקור	95d26f478d66e54cbf5083de0e4ee8ade3c67924	100644	270
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	9de8650e44515046b51dc6c760a3efa7e4f98b1c	100644	6638
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigState.kt	מצב ובקרים	זהה למקור	a7f017b441a0b580f706752c2b4aaf1c9f4f6f17	100644	796
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigUseCase.kt	מימוש נוסף	זהה למקור	753cee6e3af0f8c347fe5e4e28ecd977539dab4e	100644	514
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	ea9c5f87e839036b6d432191a9623faa1a3ba7b4	100644	2496
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationEvents.kt	מימוש נוסף	זהה למקור	2918c9f8e271c11a5ebd31772d77d6c2dfde5b6d	100644	216
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	3930b95cd00177aad30839d7492e198b04450ac8	100644	4636
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationState.kt	מצב ובקרים	זהה למקור	f01a171b358af2e6fd7fe0a74d5bfa3c0de13f7d	100644	151
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationViewModel.kt	מצב ובקרים	זהה למקור	0274c153618424cf4fb6373b2bcc28475f48bd0b	100644	1158
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/ui/components/OnBoardingScaffold.kt	רכיבי ממשק	זהה למקור	6db06dd42b114556df3ee81235f52d9420b77fec	100644	2437
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/Community.kt	מימוש נוסף	זהה למקור	c255b4f63a57a316b07ceb188eb8a54f8cfb0af1	100644	142
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileEvents.kt	מימוש נוסף	זהה למקור	7ba1846b773cdaec7e6301ac20eac312c3926d37	100644	369
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	b61392cef82f15cc9b04891443e210b611a25f03	100644	9795
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileState.kt	מצב ובקרים	זהה למקור	4de37009ff153eec3f78739cddef79404b62d110	100644	317
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileUseCase.kt	מימוש נוסף	זהה למקור	57bc64156c15a24c37f064036f9d0c00d3948afc	100644	270
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	f60b2a17096c9e69e02d781f78698cbb7f6efb05	100644	2088
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/version/VersionVerificationScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	b8175147ddb23ef6ddd0caf2adfde89dfacda148	100644	5701
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchFilter.kt	מימוש נוסף	ללא התאמה במקור	eab33f3b1981754c5481a1c1be995a1e4634e517	100644	162
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	4faa90dfec2d75986a78f655fa7489f2b36b8290	100644	31898
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchResultScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	af31289b5c19d756579dffebe9459253a3bf2400	100644	33781
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchResultViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	b75d3d74a6a8edb23cc1915ba57b2b8e6d0ab8b1	100644	79927
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchTabCache.kt	אחסון ונתונים	נתיב משותף שהשתנה	90c974aa2fea233589a9acb07652235a728a2c91	100644	2037
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/BuildSearchTreeUseCase.kt	מודלים וחוזים	זהה למקור	818edbedabb8156873e0d93965dde947dde65689	100644	6008
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/CategoryNavigationUseCase.kt	מודלים וחוזים	זהה למקור	943ab1ae338cc9f1fff80496032212b2636bad75	100644	3146
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ExecuteSearchUseCase.kt	מודלים וחוזים	זהה למקור	cc38455a083ac10385e3c42d62ad20793bb30445	100644	2444
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/GetBreadcrumbPiecesUseCase.kt	מודלים וחוזים	זהה למקור	74601ac91b58d4fae50b397cc29764fd0d04c0f5	100644	3046
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ResultsIndexingUseCase.kt	מודלים וחוזים	נתיב משותף שהשתנה	47d36686de3614ced07749086ea201e34f16fce7	100644	10464
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchStatePersistenceUseCase.kt	מודלים וחוזים	זהה למקור	0d5dc090ca84f1c4028c4059e51c1bbd5edf0d08	100644	3285
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchTocUseCase.kt	מודלים וחוזים	זהה למקור	ae75f8ca464db4393c2000507e6aea24c11cb635	100644	8134
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindow.kt	מימוש נוסף	נתיב משותף שהשתנה	1a2103486b74acfda619f29c71b280984c612fcd	100644	7502
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowEvents.kt	מימוש נוסף	זהה למקור	77fbfbc14b101b9dd335a78746525802c83d3487	100644	459
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowState.kt	מצב ובקרים	נתיב משותף שהשתנה	efc550ce69d48a5b1faf6470215dafb3f80d2a99	100644	360
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	8317bb24e09dbcf5969d66cd1e4b2c9e4adf92d1	100644	1224
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/data/DataSettingsState.kt	מצב ובקרים	זהה למקור	01476549a9a3bb0fb452a43b33cca3b5244b4e30	100644	500
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/data/DataSettingsViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	be02d1fe0059bd554225b611f2e0f0042b314de0	100644	5805
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateEvents.kt	מימוש נוסף	זהה למקור	86d98a7f5fe4d04e3736b4fb027a5f6dee9c141e	100644	361
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateSection.kt	רכיבי ממשק	זהה למקור	cd2c57a012f9520b7c675ef0c5fb0728f9f540f9	100644	3555
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateState.kt	מצב ובקרים	זהה למקור	2239b738824385365dc9fb8eb671c5112415cbed	100644	933
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateViewModel.kt	מצב ובקרים	זהה למקור	f10eb137a9123ac1ad8efaa84a5ba0ff3d7818e8	100644	4621
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsEvents.kt	מימוש נוסף	נתיב משותף שהשתנה	d2bd3a840cf039d22ca64baaf029b72b80af09c1	100644	490
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsState.kt	מצב ובקרים	נתיב משותף שהשתנה	cff86907a0ea15ab700ba7ec972a3190431dc151	100644	591
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	802af3a39962e7be9f4120c7da155567cb365ff5	100644	2720
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsEvents.kt	משאבים ותרגום	זהה למקור	b087df7edf19b9fcb385a8689d23a90dc0a28431	100644	504
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsState.kt	משאבים ותרגום	זהה למקור	7b1f391fcce22aa21303ec4726eab29b5c670fcc	100644	669
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsViewModel.kt	משאבים ותרגום	נתיב משותף שהשתנה	8cb63403a858973b653ce99e501ac52ceeef96b8	100644	3159
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsEvents.kt	מימוש נוסף	נתיב משותף שהשתנה	e4d6d8ea36db9dcd2ad082a5f9098ce3c771c155	100644	401
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsState.kt	מצב ובקרים	נתיב משותף שהשתנה	f42e0740f8afb39b55b1400b8347d9630a3a59e0	100644	622
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsViewModel.kt	מצב ובקרים	נתיב משותף שהשתנה	76c12d09185ef34b04904f641d65042a0c990b04	100644	2355
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/navigation/SettingsDestination.kt	ניווט ופעולות	זהה למקור	b76e9af4498dd3948bd99f8142eccca42e95747f	100644	620
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/navigation/SettingsNavHost.kt	שירותים וגישור	זהה למקור	2301dc6771d73ae271e2d893ae02abd751103049	100644	2672
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/AboutSettingsScreen.kt	מסכים ותצוגה	זהה למקור	b22f9fc141d3d71fa5e6b78e55fa1e5439b569c8	100644	522
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/ConditionsSettingsScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	8e2cd8d40fb9b6d5d7c4c3dfee2224283a67dc09	100644	542
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/DataSettingsScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	084412e98a29b364134ed544142b50b4bcc5a4d8	100644	10582
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/DisplaySettingsScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	17a9c53c1f1957b30afdeedc1c6fca86a8b65741	100644	14268
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/FontsSettingsScreen.kt	מסכים ותצוגה	זהה למקור	cfdf61e874f1a5d68c4880a59c5ebf6153edace2	100644	7750
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/GeneralSettingsScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	41fc3ecfc6383b145241664e38ee86cc1dd29a5c	100644	12953
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/ProfileSettingsScreen.kt	מסכים ותצוגה	נתיב משותף שהשתנה	ab91fa22ee78aca69fa64cd16b0bfcd714cb1d49	100644	11968
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/SettingsComponents.kt	רכיבי ממשק	זהה למקור	e117802ae710e824a9d71454a9c1b8831d06be73	100644	3080
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/SettingsSidebar.kt	מסכים ותצוגה	זהה למקור	db917decb0de1631c42f3d9ebc0294c2fcc06f10	100644	7088
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/update/UpdateDialog.kt	מסכים ותצוגה	נתיב משותף שהשתנה	a1c1214c3e0801caea801e577922a79be9b16422	100644	8959
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/zmanim/data/Cities.kt	מימוש נוסף	נתיב משותף שהשתנה	05eae0b0ddf11be6faeaabd8e7a86d896d5fb8a6	100644	11346
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabaseUtils.kt	אחסון ונתונים	ללא התאמה במקור	65e9f90d80f0d8a27aa1e2d55b7ccca683da3134	100644	9158
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabaseVersionManager.kt	אחסון ונתונים	נתיב משותף שהשתנה	7dd1ec87aec5bff2d705052318e63b2ccfa95182	100644	3671
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/PendingDbCleanup.kt	אחסון ונתונים	זהה למקור	f0a38c4ea7cd76fcdfa8da57dc7694783517da83	100644	3383
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/PersistentSqliteDriver.kt	אחסון ונתונים	נתיב משותף שהשתנה	17379c812d6b5057685d8d0494de047b201ef9de	100644	5605
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/UserSettingsDatabase.kt	אחסון ונתונים	נתיב משותף שהשתנה	24c95869729fb146f9e9e16a3eaff2b4f5ad7708	100644	497
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/desktop/DesktopManager.kt	מימוש נוסף	נתיב משותף שהשתנה	4287ab1decc60a4ea5464a067c7741acb51fa0c7	100644	8975
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/AppGraph.kt	מימוש נוסף	נתיב משותף שהשתנה	07d4876a5cf0769c41d7455d0e80f6768c283fbe	100644	2974
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/AppMetroViewModelFactory.kt	מימוש נוסף	זהה למקור	762ceb33384061a047c0ccc9607a6e6cdc0a5e36	100644	883
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/AppScope.kt	מימוש נוסף	זהה למקור	6832c76422364a2cf39ad3b5823ce4aec9bc30d2	100644	190
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/LocalAppGraph.kt	מימוש נוסף	זהה למקור	cc4be0710ea9c9253e38ebb4679cf9249f43a1d7	100644	280
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/modules/AppCoreBindings.kt	מימוש נוסף	נתיב משותף שהשתנה	3745ba0ea06a00f8a28e6c8da246c2a0b4407e96	100644	8651
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/modules/OnboardingBindings.kt	מימוש נוסף	נתיב משותף שהשתנה	7c31ebc5abb232fd054daaaba85f6bb1449f7ad9	100644	2628
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/platform/PlatformInfo.kt	מימוש נוסף	נתיב משותף שהשתנה	2e0104dedc5e3ead17e6096bb98c95b5118075b3	100644	716
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/AcronymFrequencyCache.kt	אחסון ונתונים	נתיב משותף שהשתנה	e9fc6e0e9c14fa3e4bb67f0f191d02074d9ad790	100644	4474
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/LuceneLookupSearchService.kt	שירותים וגישור	נתיב משותף שהשתנה	c6b2a158dd2e7aa4c3cf7cc654bc94c4f71ce298	100644	15560
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/RepositorySnippetSourceProvider.kt	מצב ובקרים	נתיב משותף שהשתנה	be11a27018946f1d1333268c245a36907a750046	100644	3201
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionManager.kt	מימוש נוסף	נתיב משותף שהשתנה	c7bf48ea9e73e22c5e42555d003504c0b3728f77	100644	9658
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModels.kt	מודלים וחוזים	נתיב משותף שהשתנה	f54a020959bb5c7e61e12177e15c14d02958a6ce	100644	5512
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/TabPersistedStateStore.kt	מצב ובקרים	נתיב משותף שהשתנה	62717b7b67be95f6eb3c04ba1474929d19f8e30f	100644	1365
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/AppUpdateService.kt	שירותים וגישור	נתיב משותף שהשתנה	0fbf036201a54628844b1a3ec4a842ebba43224c	100644	16087
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/DbDeltaRecoveryBootstrap.kt	מימוש נוסף	נתיב משותף שהשתנה	cc5cc0d1a1d601b3a5c3e695a33ed86d6001a90a	100644	2731
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/DbDeltaUpdateService.kt	שירותים וגישור	נתיב משותף שהשתנה	7d345d57e4d6e82c5b9fb384003aaf9c8a05472f	100644	10067
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/main.kt	מימוש נוסף	נתיב משותף שהשתנה	c144dbab61d2f12b5ff06e99bc38c292ab9dd2ee	100644	35732
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/theme/Theme.jvm.kt	רכיבי ממשק	זהה למקור	9d11ff70c639ab3d925d143798e491efa779e501	100644	1273
+SeforimApp/src/jvmMain/resources/icons/lucide_text_search.svg	משאבים ותרגום	זהה למקור	5366ac240b71dc935a33ddae13ca42c522b13791	100644	641
+SeforimApp/src/jvmMain/resources/icons/system_theme.svg	משאבים ותרגום	זהה למקור	64913c1726fd9dc36ad398d26a270a69aceb87ed	100644	417
+SeforimApp/src/jvmMain/resources/icons/system_theme_dark.svg	משאבים ותרגום	זהה למקור	e319b408656b6509855c792ca532f5b3cdcf8b05	100644	417
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/catalog/CatalogPresetsTest.kt	בדיקות	זהה למקור	37d351ce4de79ace7858a711eae07ebdeebaffad	100644	5724
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSourceE2ETest.kt	בדיקות	נתיב משותף שהשתנה	d24e8f77912d48865edb8b668f021ebd248543fe	100644	23875
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSourceTest.kt	בדיקות	זהה למקור	46673da8438912f388670b85d682d2bf699b0d7c	100644	10675
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/AnnotationStoresTest.kt	בדיקות	זהה למקור	011dc9218529f3dd45ab73083785991363115927	100644	4821
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightSelectionResolverTest.kt	בדיקות	נתיב משותף שהשתנה	761abe30becfc231c0633e2a2a8b999d78f507c0	100644	5087
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/catalog/CatalogAccessTest.kt	בדיקות	זהה למקור	5bf8ab2f4e2d8d88d89a730374e8af249b5affd9	100644	4761
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TocQuickLinkTest.kt	בדיקות	זהה למקור	f04b9313f4c56d54c18b71259afb50aeed1b5b45	100644	1694
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/VerticalLateralBarPositionTest.kt	בדיקות	זהה למקור	add387857b6b2e210278ba2d0b227a6401aa97c4	100644	1488
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/HebrewSearchTest.kt	בדיקות	זהה למקור	8df68f8239ac11be7eb4c54166eb9b9cb0af4bbb	100644	5627
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/IntUiThemesTest.kt	בדיקות	זהה למקור	b0edaf3a5fc301b043ab908450f8ee87d6ab1ede	100644	1616
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/typography/FontCatalogTest.kt	בדיקות	זהה למקור	cfa865cd1ec5a902ff61dc2cce08eb49765fda7d	100644	1956
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/selection/SelectionContextTest.kt	בדיקות	נתיב משותף שהשתנה	e6505a4027b48fe4f77db415d82ddfcefe08d3a0	100644	4768
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/settings/AppSettingsConstantsTest.kt	בדיקות	זהה למקור	63c9a028e9ebbb4a67b9cb0b77ba4d70a99c1b3d	100644	2446
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentEventTest.kt	בדיקות	נתיב משותף שהשתנה	eb3f54823de3ba523578174c30323728804f6b6d	100644	5792
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentKeyboardUiTest.kt	בדיקות	נתיב משותף שהשתנה	03d733799bf7373133bc4ce565d932883d29980c	100644	17531
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewLogicTest.kt	בדיקות	זהה למקור	f05bb0a35ca97bb0f95bd96cd16d6f0f257a8c57	100644	8270
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewModelTest.kt	בדיקות	נתיב משותף שהשתנה	56bd6d4b4e2f34499d95c01d55c39522f5feffad	100644	11528
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookTocViewAutoCenterUiTest.kt	בדיקות	נתיב משותף שהשתנה	980f117786cbe36c6774d33c6027f273bd7726fb	100644	6002
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/LineSelectionIntegrationTest.kt	בדיקות	זהה למקור	f897fd7ba3e3027e7fea8068aab418bdf369850e	100644	12906
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/PostSelectLineTest.kt	בדיקות	נתיב משותף שהשתנה	d94672762757c38095c8abd6dec667d7598933cb	100644	14395
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/SelectionBarLogicTest.kt	בדיקות	זהה למקור	01b03d786ad04e1f4279280ae28023164c3d17a3	100644	7789
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/TestFactories.kt	בדיקות	זהה למקור	d603151ce629e4977b003d4dd731104776655dbe	100644	2440
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateManagerPersistenceTest.kt	בדיקות	נתיב משותף שהשתנה	5821c2cfc6a366b769bdcd7c31d319ad8d5d59a5	100644	12444
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateTest.kt	בדיקות	זהה למקור	01b6ff5ff1841c9d6d443edfec5cad0099af32e1	100644	4760
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookOpenSourceTest.kt	בדיקות	זהה למקור	fce405f1b4d472e17c6311b616a6b94d4ebe8a18	100644	1523
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/CommentatorGroupTest.kt	בדיקות	זהה למקור	a02bc9fc1109b9acd123aad36a830241622dda67	100644	2310
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/LineConnectionsSnapshotTest.kt	בדיקות	נתיב משותף שהשתנה	ebdfefae0fefd58f6e1639db3728abb797f1d92d	100644	3049
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/SplitDefaultsTest.kt	בדיקות	זהה למקור	269f26953c552fd1ad5042a04ae19e755dd47e31	100644	1574
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/SplitPaneInitializationTest.kt	בדיקות	זהה למקור	10c76aad400a5be047f4299bd6d7581d4bdd1c96	100644	13256
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/StateKeysTest.kt	בדיקות	זהה למקור	0f70bebbbec64f2d247346511791a9e4b9d4f22b	100644	5162
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbItemTest.kt	בדיקות	ללא התאמה במקור	c6e36d89d51a44bd1d6748861b92f859fb25c61a	100644	2856
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeCelestialWidgetsStateTest.kt	בדיקות	ללא התאמה במקור	008a6474b451958c451243e60c619ac8952fff63	100644	2529
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineCommentsGridLayoutTest.kt	בדיקות	זהה למקור	ad80d3b960760198a22dc8d95382e21a27918a19	100644	7987
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookContentUseCaseFactoryTest.kt	בדיקות	זהה למקור	16cd9582a813483fb7ea637a1ad92af52a72619f	100644	4751
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentariesUseCaseReapplyTest.kt	בדיקות	נתיב משותף שהשתנה	dd015bbf83dcc4156dbf6a1a83bd8d679c9a27f0	100644	8202
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentatorGroupingIntegrationTest.kt	בדיקות	זהה למקור	62a22b5f81b96be4206e5600717e06783f6a401b	100644	12070
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/ContentUseCaseLineSelectionTest.kt	בדיקות	זהה למקור	4c8e83b899bba3700d1468187fe7385052d92d4e	100644	14517
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateDestinationTest.kt	בדיקות	זהה למקור	9a5512441977d530febe7cad49473a163de397ce	100644	2339
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateProgressBarStateTest.kt	בדיקות	נתיב משותף שהשתנה	ac6354e727e5300f026b974863c45802c8806009	100644	3216
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/OnboardingEventsTest.kt	בדיקות	זהה למקור	d9485237ae67f3073eafe431c14f3d5e14bcd79b	100644	3868
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceEventsTest.kt	בדיקות	זהה למקור	803a43c03bb117ed7f30e7dee21f34acd4121936	100644	607
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceStateTest.kt	בדיקות	זהה למקור	e7016c5b67aac65cf23c82f292e518cab327ce9a	100644	2127
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceUseCaseTest.kt	בדיקות	נתיב משותף שהשתנה	b1078cbb6ee64e7a9ab217ee01d5b5ba266ed1a9	100644	2329
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadEventsTest.kt	בדיקות	זהה למקור	4309e135900b081a57feb64b007584bb0215196e	100644	518
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadStateTest.kt	בדיקות	זהה למקור	0fa69c572fef40585b0ad305b8e3f0f5531ab367	100644	2852
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractEventsTest.kt	בדיקות	זהה למקור	35dcfb08e29515c11e744100433f30b81a1e1586	100644	564
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractStateTest.kt	בדיקות	זהה למקור	ea35b7c11b207e7e5691940951a447698e2c99d1	100644	2201
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/OnBoardingDestinationTest.kt	בדיקות	זהה למקור	e8afd4097f411886c91995388e16e386c94bfa1c	100644	3322
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/ProgressBarStateTest.kt	בדיקות	נתיב משותף שהשתנה	7d6cd34960d15582644bc41d5dfafb12706bdce6	100644	1605
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigEventsTest.kt	בדיקות	זהה למקור	1c216c28cbbc789331db02d5a796f9331d08c868	100644	1823
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigStateTest.kt	בדיקות	זהה למקור	5bb03ff658aea57e7a7f6f08a484fcbc81c2e176	100644	2537
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigUseCaseTest.kt	בדיקות	זהה למקור	7e4b87e6f91716c7196da9373454ec60c6a47660	100644	525
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationEventsTest.kt	בדיקות	זהה למקור	77eba3e4cc5b1419d61e4152c1dfe4b60ddb00cc	100644	1138
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationStateTest.kt	בדיקות	זהה למקור	13727758212c2c82c1d1fb6c61350ee92f5f06f9	100644	1094
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/CommunityTest.kt	בדיקות	זהה למקור	6b7da189946784b7e844cfc0d46a0c78bf3cb3a6	100644	1427
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileEventsTest.kt	בדיקות	זהה למקור	23ac869b999012b37875a33fd6850dad02bcf055	100644	2679
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileStateTest.kt	בדיקות	זהה למקור	a97952d5bbc964480c19032f424779078726aadd	100644	2282
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileUseCaseTest.kt	בדיקות	זהה למקור	62882643e7d3844a90b14e87f3d5f2bfe425ffe6	100644	493
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchFilterTest.kt	בדיקות	ללא התאמה במקור	a10f9b359f560c4f809efe978f7b8d8f6dfde8ed	100644	955
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeModelsTest.kt	בדיקות	נתיב משותף שהשתנה	7dba8068dc5086a17b1a56975b40981751eca837	100644	5781
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchShellActionsTest.kt	בדיקות	זהה למקור	5d593452aed6ce8e9b585c9955595d42d25a558c	100644	4685
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchTabCacheTest.kt	בדיקות	נתיב משותף שהשתנה	8083b752a5971490980664d305f3edbff776ebcd	100644	5232
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchUiStateTest.kt	בדיקות	נתיב משותף שהשתנה	f1d43168ab936ad3f0eea7975f18fe427914b5c4	100644	6961
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/BuildSearchTreeUseCaseTest.kt	בדיקות	זהה למקור	d974d6014d0745e55210f69f8c91ee917291f905	100644	5362
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/CategoryNavigationUseCaseTest.kt	בדיקות	זהה למקור	a3ba1cb9964eb244005ffb79d1bc4bd73d681037	100644	8060
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ExecuteSearchUseCaseTest.kt	בדיקות	זהה למקור	20e0ab79a39bd61a11747042bbd44da5b7cbbe9e	100644	5392
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/GetBreadcrumbPiecesUseCaseTest.kt	בדיקות	זהה למקור	8f758374ad1333ea9a5727130e68c624324486aa	100644	5649
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ResultsIndexingUseCaseTest.kt	בדיקות	נתיב משותף שהשתנה	fb52c6c800c7bc771ea62c2a4c4cf04f3fed45f1	100644	10399
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchIntegrationTestBase.kt	בדיקות	זהה למקור	77a9174c1fd26d95e81e3116bef8cec163f619a2	100644	4132
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchStatePersistenceUseCaseTest.kt	בדיקות	זהה למקור	2b8cde67d4775b832163ef44946fbb3cb625b015	100644	9096
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchTocUseCaseTest.kt	בדיקות	זהה למקור	9d771eb8128d91c6e71b636e339a5672c576188d	100644	12497
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsEventsTest.kt	בדיקות	נתיב משותף שהשתנה	28efe052ce9def976868f3fc416eba50acc75cc9	100644	3332
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowEventsTest.kt	בדיקות	זהה למקור	4e2eecf1b9ef9dee3786d5920574e298fecef43b	100644	839
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowStateTest.kt	בדיקות	זהה למקור	df585d6ec25a3bce22b5d1ede494854d0f50c719	100644	1078
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowViewModelTest.kt	בדיקות	נתיב משותף שהשתנה	09b415a3beeb888c3377c671d19f62b35d88278b	100644	2564
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateViewModelTest.kt	בדיקות	זהה למקור	9da99e2ca8962b2471e24773f657c72785dfc25d	100644	7007
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsEventsTest.kt	בדיקות	זהה למקור	c60428138b0dd88fbfd880bc61aa2a35407ca85e	100644	3124
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsStateTest.kt	בדיקות	זהה למקור	d975bddc493551091645cda5dc2f688bf2c1040b	100644	2617
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsEventsTest.kt	בדיקות	נתיב משותף שהשתנה	b3e6259cdfeb96ef38286e150d384b2f0376e877	100644	2332
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsStateTest.kt	בדיקות	זהה למקור	8591d15a10cf6a31b60767bfacf5c92003501e41	100644	2133
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/navigation/SettingsDestinationTest.kt	בדיקות	זהה למקור	3fa8b2ffb542848fce6e171f413ec7cf36b55eed	100644	2045
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/zmanim/data/CitiesTest.kt	בדיקות	נתיב משותף שהשתנה	eef550d59d0cb15722f314ee08a62288a209cd95	100644	4487
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabaseVersionManagerTest.kt	בדיקות	זהה למקור	4fc650fb81c12f46563db2c2a97002e4a74c7480	100644	3098
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/platform/PlatformInfoTest.kt	בדיקות	זהה למקור	1fe1df2136763f8826fa5ff8d18d81f94d43f7dc	100644	2233
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModelsTest.kt	בדיקות	נתיב משותף שהשתנה	8ec1208a83fa0799f90ca7a31011968921684570	100644	4730
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/AppUpdateServiceTest.kt	בדיקות	נתיב משותף שהשתנה	c673b265e32295bf7d86d7d6ac049729b0b60460	100644	4996
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/UpdateDecisionTest.kt	בדיקות	נתיב משותף שהשתנה	6e903012a112ce3a184541f01674adca5bae822c	100644	1871
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/UpdateFeedIntegrationTest.kt	בדיקות	זהה למקור	ae7b8d1dd85f7d66a80ff7a9383ee5d70ffd2f46	100644	5218
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/DesktopManagerIntegrationTest.kt	בדיקות	ללא התאמה במקור	a1f5b22082599d90d1c2a889b888cf6b1c963036	100644	27416
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/HebrewTextProcessingIntegrationTest.kt	בדיקות	זהה למקור	618e25c5c2418ba062bf1093ee576d03f9eba4e1	100644	15882
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/OnboardingFlowIntegrationTest.kt	בדיקות	נתיב משותף שהשתנה	239e2104e63d3700be0d9fafcd97b803b7605b40	100644	13216
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SearchDomainIntegrationTest.kt	בדיקות	זהה למקור	4585faa9273b670f8d00e3b402995cac98f2a89a	100644	14297
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SearchHighlightingIntegrationTest.kt	בדיקות	נתיב משותף שהשתנה	c806fbbb28da29d25a2868ee726e9b7e56e9d7f1	100644	18269
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SessionPersistenceIntegrationTest.kt	בדיקות	זהה למקור	6161a62f3492a25f6e0b90f5329b45dc198f116d	100644	14390
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SettingsAndDownloadStateIntegrationTest.kt	בדיקות	נתיב משותף שהשתנה	9efa6e018ece2b616ba9308dc31e5e19b38ecd63	100644	10745
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/TabsViewModelIntegrationTest.kt	בדיקות	ללא התאמה במקור	6d86430baff848ebc597d337430cb3121d26a762	100644	18906
+SeforimLibrary	תת־מאגר	תת־מאגר	1e503013039fe96e21b122aa7930a1a5a7d0b1f5	160000	
+TAB_SYSTEM_README.md	תיעוד וראיות	נתיב משותף שהשתנה	e9e0f08902705fcca5f81852f833747bea0e3b3f	100644	12343
+art/BOOK-SEARCH-DARK.png	משאבים ותרגום	ללא התאמה במקור	bc8f8e93d25a0349d3923c6dd9d97e3520fcc027	100644	200661
+art/BOOK-SEARCH-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	2b23d05288f24af3ebd943c6ff1e3828d02bf3cf	100644	201884
+art/CLIPBOARD-DEMO-DARK.png	משאבים ותרגום	ללא התאמה במקור	1279a13102cd4cb4d21e7ab4fec3e017c202a438	100644	159543
+art/CLIPBOARD-DEMO-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	9d0a3b1bf5d38b6c97906039997aceac8c4bbcc2	100644	160684
+art/DB-SEARCH-ADVANCED-DARK.png	משאבים ותרגום	ללא התאמה במקור	70c6205c7b25fed1e5e13132a74872375e25dd82	100644	168829
+art/DB-SEARCH-ADVANCED-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	493c165b18ef8efee4a493bbc104854aec082c6d	100644	166857
+art/DB-SEARCH-SIMPLE-DARK.png	משאבים ותרגום	ללא התאמה במקור	8cf9aad3b7b9ebab6945ea193e91ca0e0e9f1fba	100644	163319
+art/DB-SEARCH-SIMPLE-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	e783e1f568e1bd4cadf1d2b67f9922bb7ef52cf1	100644	160407
+art/HOME-DARK.png	משאבים ותרגום	ללא התאמה במקור	0306250020b8d5514b3393ef6cabc3ad67b55bdf	100644	222997
+art/HOME-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	966787a709127bc35c54b25da1ebe6407ce1315d	100644	224061
+art/HomepageWallpaper.png	משאבים ותרגום	זהה למקור	0d19896ba87e075563947cd7d3af44465877d12c	100644	8512863
+art/HomepageWallpaperDark.png	משאבים ותרגום	זהה למקור	68006c19440d24771be686b45a24254c2a494501	100644	7064902
+art/INBOOK-SEARCH-DARK.png	משאבים ותרגום	ללא התאמה במקור	73808622714d616af68e3e60333d758c5a3aed1f	100644	156939
+art/INBOOK-SEARCH-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	c1d2ad60fa889cb74f7f63ab760ea6f7958a0bff	100644	157821
+art/MEKOR-DARK.png	משאבים ותרגום	נתיב משותף שהשתנה	cfb1fe21cc0a02e332a214595a8d7ddd5d41b82a	100644	139515
+art/MEKOR-LIGHT.png	משאבים ותרגום	נתיב משותף שהשתנה	52fa9da2e4fd99bf4ef38260552e574b46c60748	100644	140167
+art/PIRUSHIM-DARK.png	משאבים ותרגום	נתיב משותף שהשתנה	9af8d1144738282675547f3a20d0d8f47021541d	100644	150031
+art/PIRUSHIM-LIGHT.png	משאבים ותרגום	נתיב משותף שהשתנה	29216cba137c49da22c73a32a15588c187713570	100644	150292
+art/PIRUSHIM-TARGUMIM-DARK.png	משאבים ותרגום	נתיב משותף שהשתנה	691151e88e54587a80ba304c48f4ce0d0ba102d3	100644	149282
+art/PIRUSHIM-TARGUMIM-LIGHT.png	משאבים ותרגום	נתיב משותף שהשתנה	713f43015f201b9c65f8c38014176c3a8c7807c2	100644	150271
+art/TOC-BOOK-SEARCH-DARK.png	משאבים ותרגום	ללא התאמה במקור	16212dcedebf34b702fd9cac89c257f1a6cd3aa7	100644	209665
+art/TOC-BOOK-SEARCH-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	35d7fdbbfb2ab38db970439c880e44a1aa2c42be	100644	211438
+art/ZayitNewLogo.png	משאבים ותרגום	זהה למקור	a64e166e198014002fa6911a62a09422cb5525e9	100644	750543
+art/button-download.png	משאבים ותרגום	זהה למקור	0e1ca99b1706b1ee0abf4403564f46400ef06a5b	100644	21790
+art/button-koffe.png	משאבים ותרגום	זהה למקור	4c23f7cfd0ceb24226995570baa493d54d02cfa5	100644	8152
+art/splash.png	משאבים ותרגום	זהה למקור	dae2fb1ffb384b3d2aaa2407d0a917907ccc2787	100644	500507
+build.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	088241d66f6fa1e71ba13fc06e47a8e63c134337	100644	1627
+buildSrc/build.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	e4a377cb50c8aa6c871ce15883c32c5230b43f7e	100644	91
+buildSrc/src/main/kotlin/io/github/kdroidfilter/buildsrc/Versioning.kt	מימוש נוסף	נתיב משותף שהשתנה	7d0ba3fdf3c183d286ad70f46191fb6fa01f43ab	100644	3077
+cataloggen/build.gradle.kts	מימוש נוסף	זהה למקור	334da9db890a9eac1ff6c4c8965523326bfa1898	100644	1751
+cataloggen/detekt-baseline.xml	אחר	זהה למקור	2f21af6d81691e8ac72f07b0cb2ec69233c02068	100644	615
+cataloggen/src/main/kotlin/io/github/kdroidfilter/seforimapp/cataloggen/Generate.kt	מימוש נוסף	זהה למקור	989d92500ed0cb8fe02fe4eaaa8805ee7c854bab	100644	29434
+detekt.yml	בנייה וכלים	זהה למקור	7586f48013cee4979455b735747beb7dab57f90e	100644	3737
+docs/screenshots/issue-415-bartenura-order.png	תיעוד וראיות	זהה למקור	1b1f8edb4024b81a238a096ba42caa500f809faa	100644	372383
+earthwidget/build.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	a9c64a2488a68572540013f88bbf986960ccfac9	100644	1007
+earthwidget/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/GpuSceneRendererFactory.android.kt	מימוש נוסף	ללא התאמה במקור	54ab54659ac213d67e88ab093bb19b5c05c11ce5	100644	121
+earthwidget/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PlatformImageBitmapFactory.android.kt	מימוש נוסף	ללא התאמה במקור	fa85b1c954def6b520dcab174522fc9bd819a2a5	100644	1675
+earthwidget/src/commonMain/composeResources/drawable/earthmap.jpg	משאבים ותרגום	ללא התאמה במקור	93870bf44fdb41838e68c30a51e73ef4cb888fa0	100644	24771
+earthwidget/src/commonMain/composeResources/drawable/moonmap.jpg	משאבים ותרגום	זהה למקור	a71af3166c02dcd4ee1176cde3d449ed7a2a6d4f	100644	14241
+earthwidget/src/commonMain/composeResources/values/strings.xml	אחר	נתיב משותף שהשתנה	e7d35f3fb9b560c8baf8f86fa0b919fdd146ad17	100644	3129
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthEphemeris.kt	מימוש נוסף	נתיב משותף שהשתנה	2a9bba20c24bb5a8d3900f952cfba874f82e7af4	100644	8925
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingConstants.kt	מימוש נוסף	נתיב משותף שהשתנה	1dc239668a53388ba3c83bd1def30f031678ba55	100644	8018
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingGeometry.kt	מימוש נוסף	זהה למקור	f4acad318851a30c36e6785aaefbcee1dd3a2b7b	100644	7179
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingMath.kt	מימוש נוסף	זהה למקור	3d7fe179d38f08245575081d6699ea023a399a66	100644	3087
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingTypes.kt	מודלים וחוזים	נתיב משותף שהשתנה	3c9496301b4dfe77966687fb3ced4ebbb826b9ae	100644	3969
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthTextureSphereRenderer.kt	מימוש נוסף	ללא התאמה במקור	3d0ae175af1893df3ad20e040b30d14a0a8166c8	100644	63610
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetRenderer.kt	מימוש נוסף	ללא התאמה במקור	41af06b42d238f134940a9f5031239ac5022cf34	100644	7538
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	0ded341abc4ca7ad0304e6d4fa7c5f6d838a7471	100644	25065
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/KiddushLevanaData.kt	מימוש נוסף	זהה למקור	10567982d41126080169f200b5f89de11a826a0a	100644	1666
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PixelBufferPool.kt	מימוש נוסף	ללא התאמה במקור	f9bf34d713be5cd37af49037a342535a796120d3	100644	4693
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PlatformImageBitmapFactory.kt	מימוש נוסף	ללא התאמה במקור	9117c032c6d5fa88a2559e4a0489bffd3a8e139b	100644	995
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SolarPositionCalculator.kt	מימוש נוסף	זהה למקור	7b4bc817485dd884c740cbe51bb4f7874b71a499	100644	9553
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/StarfieldCache.kt	אחסון ונתונים	ללא התאמה במקור	27182d82778d06951d7cb276077fd2ad8f2a3783	100644	5236
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaderPipeline.kt	מימוש נוסף	ללא התאמה במקור	a3ed7cd993d079a3f6298dc8bec8eb3aa33fab67	100644	4025
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaderRenderer.kt	מימוש נוסף	ללא התאמה במקור	cf06e2a716e5f41e40440f2cbce40eb80e3761ba	100644	30293
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaders.kt	מימוש נוסף	ללא התאמה במקור	4e08ea85ecc8f5832fcfc5a160f235c854aa2062	100644	5657
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetZmanimView.kt	מסכים ותצוגה	נתיב משותף שהשתנה	21954615bd18c0914261d04c4a283f90d6c665c9	100644	54576
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/GpuSceneRendererFactory.jvm.kt	מימוש נוסף	ללא התאמה במקור	24131bcf074a946de4f40be9feb2f62e92a42682	100644	849
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PlatformImageBitmapFactory.jvm.kt	מימוש נוסף	ללא התאמה במקור	00f5b0b95be074c8fed7b59e46d3d1d47c583cf6	100644	2876
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/ROZmanimCalendar.kt	מימוש נוסף	ללא התאמה במקור	2841b342166960b8efd02138c60145316c993b71	100644	13741
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaderPipelineTest.kt	בדיקות	ללא התאמה במקור	719f9c6bac79e9549a87f1fb650b4fae89815caa	100644	347
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/KiddushLevanaOrbitAlignmentTest.kt	בדיקות	זהה למקור	04922a3c42a33b9e63ef58af4d4e3e7144f15caa	100644	933
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SolarPositionCalculatorTest.kt	בדיקות	זהה למקור	372a6f351b1cea17ff187d985ab3584f10e04fdd	100644	2645
+gradle.properties	אחר	זהה למקור	22ed0218bbebd6cf0a726d4f268972e227c7d0b2	100644	333
+gradle/libs.versions.toml	בנייה וכלים	נתיב משותף שהשתנה	e5562acb806d3b1bb221c5d26e895a823ec7f903	100644	13381
+gradle/wrapper/gradle-wrapper.jar	אחר	נתיב משותף שהשתנה	e6441136f3d4ba8a0da8d277868979cfbc8ad796	100644	43453
+gradle/wrapper/gradle-wrapper.properties	אחר	נתיב משותף שהשתנה	dbc3ce4a040fbaca00399f5957709871c2086d7e	100644	252
+gradlew	אחר	נתיב משותף שהשתנה	1aa94a4269074199e6ed2c37e8db3e0826030965	100755	8692
+gradlew.bat	אחר	נתיב משותף שהשתנה	25da30dbdeee93f6eaceea674c3b635de168ce06	100644	2826
+hebrewcalendar/build.gradle.kts	מימוש נוסף	ללא התאמה במקור	719428a76499f8387287b93c1be4be97d08ec780	100644	714
+hebrewcalendar/src/commonMain/composeResources/values/strings.xml	אחר	ללא התאמה במקור	0ee0a2a25879d2c266cc40113fcd8e4665802448	100644	345
+hebrewcalendar/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/hebrewcalendar/HebrewCalendarPicker.kt	מימוש נוסף	ללא התאמה במקור	0ab55f335adfcbd75dbe3e289c34471281445376	100644	20275
+hebrewcalendar/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/hebrewcalendar/HebrewCalendarTypes.kt	מודלים וחוזים	ללא התאמה במקור	4c6ce3bd56dfe497bc69d9eb25ee0de4b383097e	100644	696
+hebrewcalendar/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/hebrewcalendar/HebrewCalendarUtils.kt	מימוש נוסף	ללא התאמה במקור	b29614b1f1ded1c2ba514b12bcf95ff550ef2060	100644	3518
+htmlparser/build.gradle.kts	מימוש נוסף	זהה למקור	7307ea3ca717874b2b9a3edcbc69fa009a2e6148	100644	721
+htmlparser/src/commonMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlCompose.kt	מימוש נוסף	נתיב משותף שהשתנה	5860665d5b23d459c68dacf1eabf1d47129d72b7	100644	6988
+htmlparser/src/commonMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlParser.kt	מימוש נוסף	נתיב משותף שהשתנה	d7ff092819d522ccf7fd39ed361c1c14e4a0db1a	100644	13104
+htmlparser/src/commonTest/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlParserTest.kt	בדיקות	נתיב משותף שהשתנה	b9f15181311a4967d871f3e25ed308aa6d4adf12	100644	5030
+htmlparser/src/jvmMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/SkiaHtmlImageBuilder.kt	מימוש נוסף	נתיב משותף שהשתנה	a216c7c81bdc05b059278269adbb000b3dfcb838	100644	3549
+icons/build.gradle.kts	משאבים ותרגום	זהה למקור	e31d6c10c571fcf954f2cfb425cdf3f1c517e83d	100644	594
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/AlignBottom.kt	משאבים ותרגום	זהה למקור	6abbac50a7530e0406deed911c0a787bac0a80d5	100644	2102
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/AlignEnd.kt	משאבים ותרגום	זהה למקור	30e4dcd22b4294aab4a673e37d77c11892549908	100644	1639
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/AlignHorizontalRight.kt	משאבים ותרגום	זהה למקור	914a5f62c0786ebd864f7923600ccf464879f699	100644	1755
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Article.kt	משאבים ותרגום	זהה למקור	8945eed89bf2b563d2e5197e00cec80fa2ecb6d1	100644	2689
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Book.kt	משאבים ותרגום	זהה למקור	2573eb1caeaace96b9617988f7273bbcb8d1187f	100644	4318
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Book2.kt	משאבים ותרגום	זהה למקור	205c34d63465be83a58643f8368a1f04c5e92487	100644	3178
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/BookOpenTabs.kt	משאבים ותרגום	זהה למקור	a67a429be6e0d33f5c388395b511d842623c648b	100644	2570
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Bookmark.kt	משאבים ותרגום	זהה למקור	4e205b595e5bf6ee702b921828b59948310a343c	100644	2195
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/BookmarkFilled.kt	משאבים ותרגום	זהה למקור	a3e29da47bdfbc380af6eb68d13f88cb07f0f079	100644	2201
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/BootstrapPersonLines.kt	משאבים ותרגום	זהה למקור	12ff6b94950a9ec9f3c1c6e38a5d5381e4ca3e76	100644	3855
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Check2Circle.kt	משאבים ותרגום	זהה למקור	5fa552a2a001d52c6342a937f32fdecac3d83e84	100644	1954
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/CheckCircle.kt	משאבים ותרגום	זהה למקור	4143e050fbfa745a2135eb4c626718a40b250821	100644	2054
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ChevronDown.kt	משאבים ותרגום	זהה למקור	a71c21b4754e0c9b132e58b9fa5df12e1a32b626	100644	1368
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ChevronRight.kt	משאבים ותרגום	זהה למקור	86a6b775ed7350e589bdef4f8ccb7e4fc97ad81e	100644	1406
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/CloseAll.kt	משאבים ותרגום	זהה למקור	4eb525d3a8c33bec546344979f0ee733056e83e6	100644	3172
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ColorMode.kt	משאבים ותרגום	זהה למקור	b8ea7f00448233cbde7a4278c88eeb1744a88938	100644	1309
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ColumnsGap.kt	משאבים ותרגום	זהה למקור	8a9ff95af485b7b06082bf3e3c546257295428b0	100644	3910
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ContextualToken.kt	משאבים ותרגום	זהה למקור	52c7a6eabdd7d8c7fbcd26eddaf0091681ca54a5	100644	2783
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/DarkMode.kt	משאבים ותרגום	זהה למקור	3965b0f463ae7d91905d226280f698b435718521	100644	2724
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/DeployedCodeUpdate.kt	משאבים ותרגום	זהה למקור	4e2879ce525904a99ceedc075e4e62d317940c12	100644	3512
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/DesktopLandscape.kt	משאבים ותרגום	זהה למקור	e85553c5eb9de936855f89a3df30e14f48239030	100644	14328
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/DesktopLandscapeAdd.kt	משאבים ותרגום	זהה למקור	572186d58d6ca631aa497fbcd4cfb2dd2abe777c	100644	14993
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/DisplaySettings.kt	משאבים ותרגום	זהה למקור	9efec33396a64aee24b9587ca3a1eea1e7573f64	100644	16364
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/DownloadForOffline.kt	משאבים ותרגום	זהה למקור	71fbabfaf5ea4fc791a9d48e4f5d91c6532acf3d	100644	3285
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/FileArrowDown.kt	משאבים ותרגום	זהה למקור	34e4edd3ddcc253899bdb34a2627d44288e07416	100644	2832
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/FileWarning.kt	משאבים ותרגום	זהה למקור	539f7b8c1c4d215de059e3716ba8bb7852b210d1	100644	1865
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Filter.kt	משאבים ותרגום	זהה למקור	46074980e34ff250a06d66d34d2162c0993222d6	100644	1800
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/FilterFilled.kt	משאבים ותרגום	זהה למקור	22f4f9371abac53a2c3be3d7037bd4beca7c2b69	100644	1392
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/FormatLetterSpacing.kt	משאבים ותרגום	זהה למקור	1b3569ebdb3fa0e27a45b6cd5e1c3de34a0a2a4d	100644	2436
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Github.kt	משאבים ותרגום	זהה למקור	dec22489554bec0ec533c0f7be0cfcd83698989b	100644	2949
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/HdrAuto.kt	משאבים ותרגום	זהה למקור	cee40dc8848a9948acde478fd7fa3a4fa1e2bcd1	100644	3081
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Home.kt	משאבים ותרגום	זהה למקור	71fb6d0f5278ef6f628fb221a48e3bea580abd07	100644	1941
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/InkPen.kt	משאבים ותרגום	זהה למקור	9f51399c69b2260d16657de501e72a2747da9361	100644	2596
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/InstallDesktop.kt	משאבים ותרגום	זהה למקור	5ee0462c4fb6053f4e152f126def43b6d7c97d7d	100644	2549
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/JournalBookmark.kt	משאבים ותרגום	זהה למקור	030942817c0ee58ed6ec23dc30c97d8c371f86f9	100644	4733
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/JournalText.kt	משאבים ותרגום	זהה למקור	35a2cb1cd5624e2b8d08579352b1562fe2462f1d	100644	5517
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/LayoutSidebarRight.kt	משאבים ותרגום	זהה למקור	65413f0d2d5e5db9c7b7375e72b7fb07d03fbefb	100644	1629
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/LayoutSidebarRightOff.kt	משאבים ותרגום	זהה למקור	8f4117c2c6f9675d1f8571577727b548e611cfae	100644	1973
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Library.kt	משאבים ותרגום	זהה למקור	81e4c8af61b81722e25a4d58f8020342a1d30217	100644	3275
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/LibraryBooks.kt	משאבים ותרגום	זהה למקור	96608142d240db536d94b9684cc86cca3e2f0395	100644	3192
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/License.kt	משאבים ותרגום	זהה למקור	960bb8591a476712d87f818cd9f70af62bb2663f	100644	4012
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/LightMode.kt	משאבים ותרגום	זהה למקור	86d94ffd884ee6daa12e96924018fe489d2fd478	100644	3883
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Link.kt	משאבים ותרגום	זהה למקור	1da27b6761348789ed61d5844acdecc7cee1820a	100644	2167
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ListColumnsReverse.kt	משאבים ותרגום	זהה למקור	bb529ba36409d749568699f33b60c691eca62ecc	100644	7141
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ListTree.kt	משאבים ותרגום	זהה למקור	bdc5b88d6b095435b0c41ac6f9d0f55a890dcced	100644	2696
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/LucideInspectionPanel.kt	משאבים ותרגום	זהה למקור	498f454aa9e27fc38c5c5292fce272ce66631980	100644	5622
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/MagicButton.kt	משאבים ותרגום	זהה למקור	90648d85a402b23630ada8d420f5b2e6c1217634	100644	13201
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ManageSearch.kt	משאבים ותרגום	זהה למקור	294b039e34dd601ea3b4c45a9cb17f9f10d2e3a2	100644	2948
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Map.kt	משאבים ותרגום	זהה למקור	7ebb0f0edd78f38dab9916c1ebc04b30a2f24e23	100644	2556
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/NotebookPen.kt	משאבים ותרגום	זהה למקור	3060ce212893726fbe094ff4037473d472e7479b	100644	2901
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Print.kt	משאבים ותרגום	זהה למקור	6583619ae61309c23e843439ffce20bf0c994317	100644	3589
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/RadixFontRoman.kt	משאבים ותרגום	זהה למקור	cf4f556aaee83be8a0f6c2b423800795070bd9ce	100644	3438
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/References.kt	משאבים ותרגום	זהה למקור	f60dda68a84674c63b94e7970b52aac7658e2039	100644	5215
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Speed.kt	משאבים ותרגום	זהה למקור	720c6b8c1a6bd048e1d3cfd302d23c9f69c32d3b	100644	3138
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TabClose.kt	משאבים ותרגום	זהה למקור	458e1d140f95e98f56f1a5183a1558daf48cc02f	100644	3087
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TabCloseRight.kt	משאבים ותרגום	זהה למקור	f0055d8e7b5ae6064a85ca3722e0e518adba6abd	100644	3359
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TableOfContents.kt	משאבים ותרגום	זהה למקור	30129ab8bbedc42b293b600b45acd33171cbefc4	100644	1768
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TablerInfoSquare.kt	משאבים ותרגום	זהה למקור	1b413c48838b0903a83c8643f41f4da76291fbd0	100644	3926
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Target.kt	משאבים ותרגום	זהה למקור	b448d03111e9a190b3af8eded9edf6927382672f	100644	2882
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Telescope.kt	משאבים ותרגום	זהה למקור	196e360dfb9eb17d2780d2ca0d5d146a662369fb	100644	3385
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TextDiacritics.kt	משאבים ותרגום	זהה למקור	a83027ef978545e9f5ffccb6fc71772559bb3887	100644	2033
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Timer.kt	משאבים ותרגום	זהה למקור	4df32338c1de2394bd3503e3d09c6c6765e1ddb7	100644	2894
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Unarchive.kt	משאבים ותרגום	זהה למקור	c0423fbcf4f48d5bafd13f99a897315b3c013606	100644	2977
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ZoomIn.kt	משאבים ותרגום	זהה למקור	39b008c29dbbefc2dafa69dceaa2510e8ed224f6	100644	2400
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ZoomOut.kt	משאבים ותרגום	זהה למקור	c8b256ad4582446a55e5b5a0477b9945815787cc	100644	1991
+installer/.gitignore	אחר	זהה למקור	8553541d248e95ecc540b7d0fba08e00a464c150	100644	116
+installer/Cargo.lock	בנייה וכלים	זהה למקור	255b88e6aecef371c265ca81cfa59125d04798fe	100644	15638
+installer/Cargo.toml	בנייה וכלים	זהה למקור	3e5eb2054e18990e9cb47e5dd9a1be5f561d715b	100644	783
+installer/README.md	תיעוד וראיות	זהה למקור	797e22938723066d36c9877a1ce749d102f51846	100644	1268
+installer/build.cmd	אחר	זהה למקור	274e5da8c113ede6b970af7227209c78e8fe8784	100644	1548
+installer/build.rs	מימוש נוסף	זהה למקור	6b6ec4caebd8adc35416283e27d95c3368a24989	100644	466
+installer/resources/app.manifest	משאבים ותרגום	זהה למקור	1b848832c5a694fbb6ddc1f1f629ec4268c1fbab	100644	769
+installer/resources/app.rc	משאבים ותרגום	זהה למקור	2ffce2e11ab141858051abbd032dbdf6538d0344	100644	173
+installer/src/main.rs	מימוש נוסף	זהה למקור	dc67395e5dbe0b287b529ffd6a1d4c8686cd92e4	100644	19276
+jewel/build.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	47f8d45e0fbaf43fd0fef8a502e0238b6cc5c57a	100644	1242
+logger/build.gradle.kts	מימוש נוסף	זהה למקור	510fb2852f3e99634659d3e9e896e0a0101b4b9f	100644	374
+logger/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/logger/Logger.kt	מימוש נוסף	זהה למקור	1130a5408b7714c85b7f6a4b2fd25cc210894452	100644	3770
+navigation/build.gradle.kts	ניווט ופעולות	זהה למקור	1eb67f6d71988a8542806f478a21331d3f2ac0d8	100644	931
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/desktop/VirtualDesktop.kt	ניווט ופעולות	זהה למקור	9b9fd4bef7d6c82b6a36a69ca1cf29464a14ca46	100644	229
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/navigation/NavigationAnimations.jvm.kt	ניווט ופעולות	זהה למקור	335c5bf7ed340136116ed6174deafcade05c86e4	100644	1138
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabTitleUpdateManager.kt	ניווט ופעולות	נתיב משותף שהשתנה	bde225ed8d03aa3e12a786ceff96b0bdf41b7c39	100644	1448
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsDestination.kt	ניווט ופעולות	נתיב משותף שהשתנה	71b4f011230937aa2813feaee6308675894e2077	100644	693
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsEvents.kt	ניווט ופעולות	זהה למקור	bd535de8ec258d8160d3219ceeccc5e107f02a75	100644	651
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsState.kt	מצב ובקרים	נתיב משותף שהשתנה	d2e9ac4192c0c6706cc81bbf7b3b354b14a57ddd	100644	386
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsViewModel.kt	מצב ובקרים	ללא התאמה במקור	1253c86155eac5ef971a065a468d90e51ecdb40f	100644	14172
+network/build.gradle.kts	שירותים וגישור	זהה למקור	33c077099f5114f9f4cf2f2b511d36a795dbbd26	100644	726
+network/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/network/HttpsConnectionFactory.kt	שירותים וגישור	נתיב משותף שהשתנה	409a295080461ca99b815fa20fff029f1704e131	100644	1617
+network/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/network/KtorConfig.kt	שירותים וגישור	זהה למקור	7c1124dda826d3fc631062e54ef6eef16adb03d5	100644	980
+network/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/network/TrustedRootsSSL.kt	שירותים וגישור	זהה למקור	02afc1b61925244162f07121063ee347f7fc37fb	100644	600
+pagination/build.gradle.kts	מימוש נוסף	זהה למקור	f1bd30ee7a6d8534dcf8a1130dba498126da08a9	100644	890
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/CommentsForLineOrTocPagingSource.kt	מימוש נוסף	זהה למקור	b8a3a278e03503ad954d5e35197da310b4a0b8fd	100644	3143
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/LineCommentsPagingSource.kt	מימוש נוסף	זהה למקור	7e64fcfc23a362e7316fb584d548744262334662	100644	1782
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/LineTargumPagingSource.kt	מימוש נוסף	זהה למקור	279e6023aba1838470b8290c54855223495d70c5	100644	2561
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/LinesPagingSource.kt	מימוש נוסף	נתיב משותף שהשתנה	cab7d1af753ce0b1013c15af2e6224f36ad9583b	100644	6316
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/MultiLineCommentsPagingSource.kt	מימוש נוסף	זהה למקור	c1e51f2a985379ce3b399584ebbba116d04f5572	100644	1787
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/MultiLineLinksPagingSource.kt	מימוש נוסף	זהה למקור	e3df746a56a5ebe829b7599734232b1dcd6756a4	100644	2311
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/PagingDefaults.kt	מימוש נוסף	נתיב משותף שהשתנה	2b02e5d551b1f43dc2453f474f797548f7618cd0	100644	1661
+releasefetcher/build.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	d0f053517e3e61bdc1d3488acadd02f42e14b30f	100644	563
+releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/GitHubReleaseFetcher.kt	מימוש נוסף	נתיב משותף שהשתנה	aa5b4cb95b2d366026c24f619364a75bb8c7cbff	100644	1496
+releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Asset.kt	מודלים וחוזים	נתיב משותף שהשתנה	7174fe101f2624550e93e4e10c5fbc708de375db	100644	487
+releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Author.kt	מודלים וחוזים	זהה למקור	5008588e38ee843d1118d65f58c36103eb7f3948	100644	681
+releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Release.kt	מודלים וחוזים	זהה למקור	12d31e5f87c8bbfd9645b75a8520585d63837ea9	100644	666
+releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Uploader.kt	מודלים וחוזים	זהה למקור	b517787671de1c98c7a9d64c11a5c57357836166	100644	683
+scripts/throttled-feed-server.py	בנייה וכלים	זהה למקור	f792b533e8d0b7e0de352457aff19880fa9224db	100644	1686
+scripts/update-e2e-feed.sh	בנייה וכלים	זהה למקור	7ec8b0c5fa42abff08fa72dee69e53304b14cdaa	100755	2232
+scripts/validate-project-board.sh	בנייה וכלים	ללא התאמה במקור	830231a8479d23b1b6cc86c17317d73b11289f81	100755	500
+settings.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	47f4a53751c950df6646ece7807b5b3414b2b111	100644	1729
+texteffects/build.gradle.kts	מימוש נוסף	נתיב משותף שהשתנה	66088b7f54fcb54b0e9816ffbb9af3264709bd2f	100644	356
+texteffects/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/texteffects/TypewriterPlaceholder.kt	מימוש נוסף	זהה למקור	488a1cee46f9ced9efc015e8016ac8bb9e9f4e3e	100644	4315
+texteffects/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/texteffects/TypingText.kt	מימוש נוסף	זהה למקור	8a1dd0fa6bf571546c485c052930a69133744ba2	100644	3254
+website/.gitignore	אחר	זהה למקור	a547bf36d8d11a4f89c59c144f24795749086dd1	100644	253
+website/CLAUDE.md	תיעוד וראיות	נתיב משותף שהשתנה	68d6122a4a9ba37aea78534ede8e9508b7b4bf67	100644	3283
+website/README.md	תיעוד וראיות	זהה למקור	d2e77611fd3d959fee0487c41bd27b318be32b04	100644	2555
+website/eslint.config.js	מימוש נוסף	זהה למקור	5e6b472f583e34a1cca751440d4f241495475723	100644	616
+website/index.html	מימוש נוסף	נתיב משותף שהשתנה	e9baacd79b50fc553add08db065dfc1692bacce1	100644	5769
+website/package-lock.json	אחר	נתיב משותף שהשתנה	e2ddccdd1831d69a000dd92b79070f86bffa7856	100644	140037
+website/package.json	בנייה וכלים	נתיב משותף שהשתנה	0e7508382488e2bc71d34667e92c6ed3cb98dca0	100644	932
+website/public/apple-touch-icon.png	משאבים ותרגום	זהה למקור	bbee40c3c04f6e252da1b1afeef570be892de57b	100644	50887
+website/public/art/BOOK-SEARCH-DARK.png	משאבים ותרגום	ללא התאמה במקור	bc8f8e93d25a0349d3923c6dd9d97e3520fcc027	100644	200661
+website/public/art/BOOK-SEARCH-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	2b23d05288f24af3ebd943c6ff1e3828d02bf3cf	100644	201884
+website/public/art/CLIPBOARD-DEMO-DARK.png	משאבים ותרגום	ללא התאמה במקור	1279a13102cd4cb4d21e7ab4fec3e017c202a438	100644	159543
+website/public/art/CLIPBOARD-DEMO-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	9d0a3b1bf5d38b6c97906039997aceac8c4bbcc2	100644	160684
+website/public/art/DB-SEARCH-ADVANCED-DARK.png	משאבים ותרגום	ללא התאמה במקור	70c6205c7b25fed1e5e13132a74872375e25dd82	100644	168829
+website/public/art/DB-SEARCH-ADVANCED-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	493c165b18ef8efee4a493bbc104854aec082c6d	100644	166857
+website/public/art/DB-SEARCH-SIMPLE-DARK.png	משאבים ותרגום	ללא התאמה במקור	8cf9aad3b7b9ebab6945ea193e91ca0e0e9f1fba	100644	163319
+website/public/art/DB-SEARCH-SIMPLE-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	e783e1f568e1bd4cadf1d2b67f9922bb7ef52cf1	100644	160407
+website/public/art/HOME-DARK.png	משאבים ותרגום	ללא התאמה במקור	0306250020b8d5514b3393ef6cabc3ad67b55bdf	100644	222997
+website/public/art/HOME-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	966787a709127bc35c54b25da1ebe6407ce1315d	100644	224061
+website/public/art/INBOOK-SEARCH-DARK.png	משאבים ותרגום	ללא התאמה במקור	73808622714d616af68e3e60333d758c5a3aed1f	100644	156939
+website/public/art/INBOOK-SEARCH-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	c1d2ad60fa889cb74f7f63ab760ea6f7958a0bff	100644	157821
+website/public/art/MEKOR-DARK.png	משאבים ותרגום	נתיב משותף שהשתנה	cfb1fe21cc0a02e332a214595a8d7ddd5d41b82a	100644	139515
+website/public/art/MEKOR-LIGHT.png	משאבים ותרגום	נתיב משותף שהשתנה	52fa9da2e4fd99bf4ef38260552e574b46c60748	100644	140167
+website/public/art/PIRUSHIM-DARK.png	משאבים ותרגום	נתיב משותף שהשתנה	9af8d1144738282675547f3a20d0d8f47021541d	100644	150031
+website/public/art/PIRUSHIM-LIGHT.png	משאבים ותרגום	נתיב משותף שהשתנה	29216cba137c49da22c73a32a15588c187713570	100644	150292
+website/public/art/PIRUSHIM-TARGUMIM-DARK.png	משאבים ותרגום	נתיב משותף שהשתנה	691151e88e54587a80ba304c48f4ce0d0ba102d3	100644	149282
+website/public/art/PIRUSHIM-TARGUMIM-LIGHT.png	משאבים ותרגום	נתיב משותף שהשתנה	713f43015f201b9c65f8c38014176c3a8c7807c2	100644	150271
+website/public/art/TOC-BOOK-SEARCH-DARK.png	משאבים ותרגום	ללא התאמה במקור	16212dcedebf34b702fd9cac89c257f1a6cd3aa7	100644	209665
+website/public/art/TOC-BOOK-SEARCH-LIGHT.png	משאבים ותרגום	ללא התאמה במקור	35d7fdbbfb2ab38db970439c880e44a1aa2c42be	100644	211438
+website/public/art/button-download.png	משאבים ותרגום	זהה למקור	0e1ca99b1706b1ee0abf4403564f46400ef06a5b	100644	21790
+website/public/art/button-koffe.png	משאבים ותרגום	זהה למקור	4c23f7cfd0ceb24226995570baa493d54d02cfa5	100644	8152
+website/public/art/splash.png	משאבים ותרגום	זהה למקור	dae2fb1ffb384b3d2aaa2407d0a917907ccc2787	100644	500507
+website/public/download-count.json	אחר	ללא התאמה במקור	7422c259e5c5a5d9f59d2cfe7450d7788bfcee81	100644	54
+website/public/download/index.html	מימוש נוסף	ללא התאמה במקור	5699f60ecc74911bf6327406a3103fd13980d82b	100644	233
+website/public/download/launch.linux	אחר	זהה למקור	76138617530e6c73d8f773353e565a4fccba3aa7	100644	4577
+website/public/download/launch.mac	אחר	זהה למקור	bae94dd2d0d8b57bf7520bdfb4d6c1f781562c15	100644	3215
+website/public/favicon-96x96.png	משאבים ותרגום	זהה למקור	18b08a9511cfa3eae56fa5eb2211bc4023ea3b9c	100644	16988
+website/public/favicon.ico	משאבים ותרגום	זהה למקור	b57c31ffd700fa01a130736105c669857e8e96a3	100644	15086
+website/public/favicon.svg	משאבים ותרגום	זהה למקור	ec7a0512404edac90451ba2c6945c54e2c817364	100644	853716
+website/public/humans.txt	אחר	זהה למקור	e85230222bbde164e65ed1afed8c400acd55d08c	100644	372
+website/public/icon.png	משאבים ותרגום	זהה למקור	61ba81346886475e271fbfdbdba4d1b53e7c1c47	100644	24424
+website/public/manifest.json	אחר	נתיב משותף שהשתנה	0d4f477ab0fefd4f383bff2ed7b87b1272fc9662	100644	1443
+website/public/robots.txt	אחר	נתיב משותף שהשתנה	11c141093344aaa89aea8384bf7428b6d70fa67b	100644	341
+website/public/sitemap.xml	אחר	ללא התאמה במקור	f8687f338b9c8c3c72ac1f7295b8a10b4f9110e0	100644	1202
+website/src/App.tsx	מימוש נוסף	נתיב משותף שהשתנה	0225367d26d97e2045e2a157c1a385d7010a03bb	100644	36532
+website/src/components/CrystalParticles.tsx	רכיבי ממשק	זהה למקור	bfa602c71402c34c58e9a4fe90390cf02d9b7e90	100644	4213
+website/src/components/CrystalParticlesGL.tsx	רכיבי ממשק	זהה למקור	50439fd81e1f6788144f471f610c450d43dc234d	100644	7734
+website/src/components/ImageComparison.tsx	רכיבי ממשק	נתיב משותף שהשתנה	f5ef06b95952113260a48e8f00cef49309c90fa0	100644	6268
+website/src/components/Navigation.tsx	ניווט ופעולות	נתיב משותף שהשתנה	b0e560968544d25306d2fc37524dada9aecf3ead	100644	11993
+website/src/contexts/ThemeContext.tsx	מימוש נוסף	נתיב משותף שהשתנה	cd5ef7f2e104236c160c385c114d0551bbd22ea7	100644	2303
+website/src/hooks/useSEO.ts	מימוש נוסף	נתיב משותף שהשתנה	2027117ffee8f5ae933395df9d9b155956e8d203	100644	3434
+website/src/hooks/useTheme.ts	רכיבי ממשק	ללא התאמה במקור	c61f01e36b17332d7045a99cd4bd2f2c4cee3a2a	100644	1713
+website/src/i18n/en.json	משאבים ותרגום	נתיב משותף שהשתנה	b927dbd62bc9fa199a5088e2b8727c4b02294aeb	100644	9891
+website/src/i18n/he.json	משאבים ותרגום	נתיב משותף שהשתנה	c7c1afbd52b851f229a3be08b11090940df3f62c	100644	12142
+website/src/i18n/index.ts	משאבים ותרגום	נתיב משותף שהשתנה	214c217cbca5955f1b3238883ea1050327430910	100644	1217
+website/src/index.css	מימוש נוסף	נתיב משותף שהשתנה	cbf81ef7cdbb57219de579315c8a62acd54048c1	100644	18738
+website/src/main.tsx	מימוש נוסף	נתיב משותף שהשתנה	8743008745b68ffe675662572db7fbf4c5d9a150	100644	810
+website/src/pages/DownloadPage.tsx	מסכים ותצוגה	נתיב משותף שהשתנה	e571b42a1138ee8164cd96c9d4f50bbc155d14d1	100644	50492
+website/tsconfig.app.json	אחר	זהה למקור	a9b5a59ca647ca0102d2501b56cedd83ad7b6818	100644	732
+website/tsconfig.json	אחר	זהה למקור	1ffef600d959ec9e396d5a260bd3f5b927b2cef8	100644	119
+website/tsconfig.node.json	אחר	זהה למקור	8a67f62f4ceebff3424e6e8cd4b3c25b17347546	100644	653
+website/vite.config.ts	מימוש נוסף	נתיב משותף שהשתנה	035eaff06ac0a0b04f5aa812d5ac4a77b1b08f22	100644	205

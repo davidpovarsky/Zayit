@@ -261,3 +261,6 @@ This applies to every form of use of the source code or any portion thereof, **i
 Zayit is free and open source. For license details, see `LICENSE`.
 
 <p align="center">Built with love by Elie Gambache ❤️</p>
+
+
+[מפת הקוד · Project code atlas](CODE_ATLAS.md)
