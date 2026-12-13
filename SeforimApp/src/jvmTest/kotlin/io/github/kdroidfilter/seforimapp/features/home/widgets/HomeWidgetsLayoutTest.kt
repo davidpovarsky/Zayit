@@ -4,7 +4,11 @@ import io.github.kdroidfilter.seforimapp.features.home.widgets.calendar.Calendar
 import io.github.kdroidfilter.seforimapp.features.home.widgets.earth.EarthWidget
 import io.github.kdroidfilter.seforimapp.features.home.widgets.temple.TempleCountdownWidget
 import io.github.kdroidfilter.seforimapp.features.home.widgets.zmanim.ZmanimWidget
+import io.github.kdroidfilter.seforimapp.framework.platform.PlatformInfo
 import io.github.kdroidfilter.seforimapp.testAppSettings
+import io.mockk.every
+import io.mockk.mockkObject
+import io.mockk.unmockkObject
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
@@ -15,7 +19,16 @@ class HomeWidgetsLayoutTest {
 
     @Test
     fun `no saved layout is the default one`() {
-        assertEquals(homeWidgets, decodeLayout(null))
+        // Check both profiles regardless of the GPU available on the test host.
+        mockkObject(PlatformInfo)
+        try {
+            every { PlatformInfo.isLowEnd } returns false
+            assertEquals(homeWidgets, decodeLayout(null))
+            every { PlatformInfo.isLowEnd } returns true
+            assertEquals(lowEndHomeWidgets, decodeLayout(null))
+        } finally {
+            unmockkObject(PlatformInfo)
+        }
     }
 
     @Test

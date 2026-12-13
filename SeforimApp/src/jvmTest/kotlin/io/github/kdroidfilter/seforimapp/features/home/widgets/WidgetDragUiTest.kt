@@ -38,17 +38,23 @@ import io.github.kdroidfilter.seforimapp.features.home.widgets.solarsystem.Solar
 import io.github.kdroidfilter.seforimapp.features.home.widgets.temple.TempleCountdownWidget
 import io.github.kdroidfilter.seforimapp.features.onboarding.userprofile.Community
 import io.github.kdroidfilter.seforimapp.framework.di.LocalAppGraph
+import io.github.kdroidfilter.seforimapp.framework.platform.PlatformInfo
 import io.github.kdroidfilter.seforimapp.testAppGraph
 import io.github.kdroidfilter.seforimapp.testAppSettings
-import org.jetbrains.jewel.intui.standalone.theme.IntUiTheme
+import io.mockk.every
+import io.mockk.mockkObject
+import io.mockk.unmockkObject
 import kotlin.math.abs
 import kotlin.random.Random
+import kotlin.test.AfterTest
+import kotlin.test.BeforeTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNotEquals
 import kotlin.test.assertNull
 import kotlin.test.assertTrue
 import kotlin.test.fail
+import org.jetbrains.jewel.intui.standalone.theme.IntUiTheme
 
 /**
  * Moves and resizes widgets with the mouse, as a hand would: in steps, the pointer never quite still while it rests,
@@ -60,6 +66,20 @@ class WidgetDragUiTest {
     private val layout = HomeWidgetsLayout(appSettings)
     private val graph by lazy { testAppGraph() }
     private val pitch = CellPitch(1000.dp)
+
+    // Drag coordinates assume the full grid including Earth. Filament stays
+    // inactive (LocalTabSelected is false). The unsupported widget case
+    // still supplies its own explicit isSupported = false implementation.
+    @BeforeTest
+    fun useFullGrid() {
+        mockkObject(PlatformInfo)
+        every { PlatformInfo.isLowEnd } returns false
+    }
+
+    @AfterTest
+    fun restorePlatform() {
+        unmockkObject(PlatformInfo)
+    }
 
     private fun saved() = layout.current()
 
