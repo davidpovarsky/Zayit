@@ -1,0 +1,8 @@
+{
+  "job": "job_f4ac160334ca",
+  "exit": 1,
+  "duration_seconds": 0.25,
+  "stage": "before npm ci",
+  "reason": "Optional GNU time executable absent; timeout exists. No install/build/test was run. Candidate lock minimization completed before refusal.",
+  "recorded_utc": "2026-12-14T18:11:12.208658+00:00"
+}

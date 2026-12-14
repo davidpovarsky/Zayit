@@ -26,6 +26,8 @@ Important unresolved questions or uncertainties.
 
 ## Planned / Todo
 
+- [ ] Resolve the 10 pre-existing website lint errors: render-purity in App.tsx (7), Fast Refresh file boundaries (2), and prefer-const in useSEO.ts (1). Baseline and updated dependencies produce the same diagnostics; no rule was disabled.
+
 Concrete work that is worth doing but is not part of the current task.
 
 Use Markdown checkboxes where useful:
@@ -33,6 +35,8 @@ Use Markdown checkboxes where useful:
 - [ ] Example item
 
 ## Done
+
+- [x] Remediated the website dependency findings on 2026-12-14; final npm audit 0, production build and original Hebrew/English Navigation compatibility pass. See website/docs/verification/2026-12-14-dependency-watch/README.md for exact scope, source and raw evidence.
 
 Completed items that are still useful to retain because they document an important decision, discovery, or implementation.
 

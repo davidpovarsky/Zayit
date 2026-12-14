@@ -1,0 +1,536 @@
+{
+  "status": "UPDATED_REVIEW_PENDING",
+  "source_head": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "started_utc": "2026-12-14T18:13:59.612746+00:00",
+  "finished_utc": "2026-12-14T18:15:44.824980+00:00",
+  "elapsed_seconds": 105.212,
+  "argv": [
+    "npm",
+    "audit",
+    "fix",
+    "--package-lock-only",
+    "--ignore-scripts",
+    "--no-fund",
+    "--json"
+  ],
+  "exit": 1,
+  "stdout_bytes": 1554,
+  "stderr_bytes": 0,
+  "parseable_result": true,
+  "no_force_or_manifest_changes": true,
+  "candidate_lock_sha256": "04ab0187cc60fa83b1428c6a7b479ff1c36b8869dd398d141cee3494d798ac00",
+  "version_changes": [
+    {
+      "path": "node_modules/@babel/code-frame",
+      "before": "7.28.6",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/compat-data",
+      "before": "7.28.6",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/core",
+      "before": "7.28.6",
+      "after": "7.29.19"
+    },
+    {
+      "path": "node_modules/@babel/generator",
+      "before": "7.28.6",
+      "after": "7.29.19"
+    },
+    {
+      "path": "node_modules/@babel/helper-compilation-targets",
+      "before": "7.28.6",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/helper-globals",
+      "before": "7.28.0",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/helper-module-imports",
+      "before": "7.28.6",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/helper-module-transforms",
+      "before": "7.28.6",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/helper-string-parser",
+      "before": "7.27.1",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/helper-validator-identifier",
+      "before": "7.28.5",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/helper-validator-option",
+      "before": "7.27.1",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/helpers",
+      "before": "7.28.6",
+      "after": "7.29.19"
+    },
+    {
+      "path": "node_modules/@babel/parser",
+      "before": "7.28.6",
+      "after": "7.29.19"
+    },
+    {
+      "path": "node_modules/@babel/runtime",
+      "before": "7.28.6",
+      "after": "7.29.19"
+    },
+    {
+      "path": "node_modules/@babel/template",
+      "before": "7.28.6",
+      "after": "7.29.17"
+    },
+    {
+      "path": "node_modules/@babel/traverse",
+      "before": "7.28.6",
+      "after": "7.29.18"
+    },
+    {
+      "path": "node_modules/@babel/types",
+      "before": "7.28.6",
+      "after": "7.29.18"
+    },
+    {
+      "path": "node_modules/@humanfs/core",
+      "before": "0.19.1",
+      "after": "0.19.2"
+    },
+    {
+      "path": "node_modules/@humanfs/node",
+      "before": "0.16.7",
+      "after": "0.16.8"
+    },
+    {
+      "path": "node_modules/@humanfs/types",
+      "before": null,
+      "after": "0.15.0"
+    },
+    {
+      "path": "node_modules/@isaacs/nonrecursive-glob-match",
+      "before": null,
+      "after": "1.1.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-android-arm-eabi",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-android-arm64",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-android-x64",
+      "before": null,
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-darwin-arm64",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-darwin-x64",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-freebsd-arm64",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-freebsd-x64",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm-gnueabihf",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm-musleabihf",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm64-gnu",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-arm64-musl",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-loong64-gnu",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-loong64-musl",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-ppc64-gnu",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-ppc64-musl",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-riscv64-gnu",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-riscv64-musl",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-s390x-gnu",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-x64-gnu",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-linux-x64-musl",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-openbsd-x64",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-openharmony-arm64",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-arm64-msvc",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-ia32-msvc",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-x64-gnu",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@rollup/rollup-win32-x64-msvc",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/core",
+      "before": null,
+      "after": "1.7.1"
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/runtime",
+      "before": null,
+      "after": "1.7.1"
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/wasi-threads",
+      "before": null,
+      "after": "1.1.0"
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@napi-rs/wasm-runtime",
+      "before": null,
+      "after": "1.1.0"
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@tybys/wasm-util",
+      "before": null,
+      "after": "0.10.1"
+    },
+    {
+      "path": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib",
+      "before": null,
+      "after": "2.8.1"
+    },
+    {
+      "path": "node_modules/@types/estree",
+      "before": "1.0.8",
+      "after": "1.0.11"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/eslint-plugin",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/eslint-plugin/node_modules/ignore",
+      "before": "7.0.5",
+      "after": "7.0.17"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/parser",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/project-service",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/scope-manager",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/tsconfig-utils",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/type-utils",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/types",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/balanced-match",
+      "before": null,
+      "after": "4.0.4"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion",
+      "before": "2.0.2",
+      "after": "5.1.4"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch",
+      "before": "9.0.5",
+      "after": "11.0.13"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/semver",
+      "before": "7.7.3",
+      "after": "7.8.6"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/utils",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/visitor-keys",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/visitor-keys/node_modules/eslint-visitor-keys",
+      "before": null,
+      "after": "5.0.1"
+    },
+    {
+      "path": "node_modules/ajv",
+      "before": "6.12.6",
+      "after": "6.15.0"
+    },
+    {
+      "path": "node_modules/baseline-browser-mapping",
+      "before": "2.9.15",
+      "after": "2.11.44"
+    },
+    {
+      "path": "node_modules/brace-expansion",
+      "before": "1.1.12",
+      "after": "1.1.22"
+    },
+    {
+      "path": "node_modules/browserslist",
+      "before": "4.28.1",
+      "after": "4.29.6"
+    },
+    {
+      "path": "node_modules/caniuse-lite",
+      "before": "1.0.30001764",
+      "after": "1.0.30001833"
+    },
+    {
+      "path": "node_modules/cross-spawn",
+      "before": "7.0.6",
+      "after": "7.1.2"
+    },
+    {
+      "path": "node_modules/electron-to-chromium",
+      "before": "1.5.267",
+      "after": "1.5.506"
+    },
+    {
+      "path": "node_modules/flatted",
+      "before": "3.3.3",
+      "after": "3.6.1"
+    },
+    {
+      "path": "node_modules/i18next",
+      "before": "25.7.4",
+      "after": "25.10.10"
+    },
+    {
+      "path": "node_modules/js-yaml",
+      "before": "4.1.1",
+      "after": "4.3.3"
+    },
+    {
+      "path": "node_modules/minimatch",
+      "before": "3.1.2",
+      "after": "3.1.5"
+    },
+    {
+      "path": "node_modules/nanoid",
+      "before": "3.3.11",
+      "after": "3.3.20"
+    },
+    {
+      "path": "node_modules/node-releases",
+      "before": "2.0.27",
+      "after": "2.0.69"
+    },
+    {
+      "path": "node_modules/picomatch",
+      "before": "4.0.3",
+      "after": "4.0.7"
+    },
+    {
+      "path": "node_modules/postcss",
+      "before": "8.5.6",
+      "after": "8.5.35"
+    },
+    {
+      "path": "node_modules/react-router",
+      "before": "7.12.0",
+      "after": "7.18.7"
+    },
+    {
+      "path": "node_modules/react-router-dom",
+      "before": "7.12.0",
+      "after": "7.18.7"
+    },
+    {
+      "path": "node_modules/rollup",
+      "before": "4.55.1",
+      "after": "4.71.0"
+    },
+    {
+      "path": "node_modules/semver",
+      "before": "6.3.1",
+      "after": "6.3.2"
+    },
+    {
+      "path": "node_modules/set-cookie-parser",
+      "before": "2.7.2",
+      "after": "2.7.3"
+    },
+    {
+      "path": "node_modules/source-map-js",
+      "before": "1.2.1",
+      "after": "1.3.0"
+    },
+    {
+      "path": "node_modules/ts-api-utils",
+      "before": "2.4.0",
+      "after": "2.5.0"
+    },
+    {
+      "path": "node_modules/typescript-eslint",
+      "before": "8.53.0",
+      "after": "8.76.0"
+    },
+    {
+      "path": "node_modules/update-browserslist-db",
+      "before": "1.2.3",
+      "after": "1.4.0"
+    },
+    {
+      "path": "node_modules/vite",
+      "before": "7.3.1",
+      "after": "7.3.8"
+    },
+    {
+      "path": "node_modules/zod",
+      "before": "4.3.5",
+      "after": "4.6.7"
+    }
+  ],
+  "audit_metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 1,
+      "high": 0,
+      "critical": 0,
+      "total": 1
+    },
+    "dependencies": {
+      "prod": 22,
+      "dev": 188,
+      "optional": 6,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 209
+    }
+  },
+  "remaining": {
+    "i18next": {
+      "range": "<26.3.4",
+      "severity": "moderate",
+      "fixAvailable": {
+        "name": "i18next",
+        "version": "27.2.12",
+        "isSemVerMajor": true
+      },
+      "nodes": [
+        "node_modules/i18next"
+      ]
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "source_head": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "root": "/mnt/development/projects/zayit-ariel-v5-dependencies-7f1757a3-baseline",
+  "started_utc": "2026-12-14T18:31:38.356302+00:00",
+  "source_files": [
+    {
+      "path": "website/eslint.config.js",
+      "sha256": "4efe97b16d1200fac0eaf07aa00930a8668b1f96a0be1891ace8c1e712ff0ccb"
+    },
+    {
+      "path": "website/index.html",
+      "sha256": "8176ef04734c70bcdd6c16f06eb1ea2e49c3c858fb3d5817588a7be28963e22f"
+    },
+    {
+      "path": "website/package-lock.json",
+      "sha256": "2df038822a8dce6204bd5dc1223b7ce46a7407acb2a6dab746e50d475acff361"
+    },
+    {
+      "path": "website/package.json",
+      "sha256": "9eb9fb9f980f89ed8579098e4270373f240054c48c7d4a49a6c7ebb770925f4d"
+    },
+    {
+      "path": "website/src/App.tsx",
+      "sha256": "c41ff9cb222246abdf2debe507279203a1f33cc33be3cb7caa9b9d4d7099ab52"
+    },
+    {
+      "path": "website/src/components/CrystalParticles.tsx",
+      "sha256": "dfa98656cab637939629270795d42fe415e021bdd84d065fe86a8a855fbb62a5"
+    },
+    {
+      "path": "website/src/components/CrystalParticlesGL.tsx",
+      "sha256": "5971eb8e9bb3213e987a9a424bc2a6d055b05cbab5503b77b945b2efb58e40a4"
+    },
+    {
+      "path": "website/src/components/ImageComparison.tsx",
+      "sha256": "a0ee26e86174cd74ea217df25672a43774b247ffc598324f442318b69d668288"
+    },
+    {
+      "path": "website/src/components/Navigation.tsx",
+      "sha256": "b1e09e9a4aac8b8b55ca996a9a36b67a6710610958adc4bf16325879e52439f0"
+    },
+    {
+      "path": "website/src/contexts/ThemeContext.tsx",
+      "sha256": "663c7de79b2c1cd5ad01dca1ee64a70066ac3bd302c50b3aebda866623d3cca2"
+    },
+    {
+      "path": "website/src/hooks/useSEO.ts",
+      "sha256": "1960a293231fbdf0f5ce13efd6fa06e15c24fcd30ce5774694c15895bb141486"
+    },
+    {
+      "path": "website/src/hooks/useTheme.ts",
+      "sha256": "1675dfd0427cbb67d44f06edf41dba9a353f3ef55e9df4a3f17042dbfafa417c"
+    },
+    {
+      "path": "website/src/i18n/en.json",
+      "sha256": "c7b3131d6204560eaf1d7866a4c46ac4a27afb03de8ed8bbf734e93ba5752021"
+    },
+    {
+      "path": "website/src/i18n/he.json",
+      "sha256": "5fd8578527eef10a2ed0e66886f21af0b09d1d7cc05b04577ccb37eaa9f84fcf"
+    },
+    {
+      "path": "website/src/i18n/index.ts",
+      "sha256": "6991ea3389971a7e4f2073d732285ea9eb0764786e87aec93c5ff4fbe495cc11"
+    },
+    {
+      "path": "website/src/index.css",
+      "sha256": "dd7d6ba85a6c94a0fd54fd415990a26ccd3edd64f0a447ee4a273573bbf054e8"
+    },
+    {
+      "path": "website/src/main.tsx",
+      "sha256": "1bcae687a957d854785b33a84652e71e903560f4f0412a7b5356e877c3c2cf63"
+    },
+    {
+      "path": "website/src/pages/DownloadPage.tsx",
+      "sha256": "031a6f06c4eaebb15acc99ac4927c62976de890096b8e3f6c4531b4402e0d4dc"
+    },
+    {
+      "path": "website/tsconfig.app.json",
+      "sha256": "922bc5bfb41bdc0768023b2487d54b3ae23c587d999024d4f32cde879ae6f4d8"
+    },
+    {
+      "path": "website/tsconfig.json",
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "path": "website/tsconfig.node.json",
+      "sha256": "c3dd0fb522feba3596713f51b95bd53d781d845d24aedbfa2ac093d8b39c5120"
+    },
+    {
+      "path": "website/vite.config.ts",
+      "sha256": "25e5edaed2dca8d90e5975b47867fc449f88f18652bf657cade0c60d44f18685"
+    }
+  ],
+  "phases": [
+    {
+      "name": "baseline-frozen-install",
+      "argv": [
+        "npm",
+        "ci",
+        "--ignore-scripts",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 13.97,
+      "stdout_sha256": "ad2ba40245dab228bd50576ea905d9c619bbec2be8820425c209cb9c87f56fc2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-lint",
+      "argv": [
+        "npm",
+        "run",
+        "lint",
+        "--",
+        "--format",
+        "json"
+      ],
+      "exit": 1,
+      "elapsed_seconds": 14.226,
+      "stdout_sha256": "201593a54257c86124ffa67890e911ad177097fb9c5a0cb83f87c7f7377864eb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-i18n",
+      "argv": [
+        "node",
+        "/mnt/development/projects/zayit-ariel-v5-dependencies-7f1757a3/website/scripts/verify-i18n-compatibility.mjs",
+        "/mnt/development/projects/zayit-ariel-v5-dependencies-7f1757a3-baseline"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 7.005,
+      "stdout_sha256": "8e92f0d1ba2f759f9b4a2055159edb723b0e194744a654bb3ae26ab238a59f26",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "finished_utc": "2026-12-14T18:32:13.559041+00:00"
+}
