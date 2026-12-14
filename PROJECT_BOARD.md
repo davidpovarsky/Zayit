@@ -14,6 +14,8 @@ Potential improvements, features, optimizations, or architectural ideas.
 
 ## Discoveries & Tips
 
+- 2026-12-14: Windows native-image consumers must select the original Nucleus action's graalvm input so NIK and MSVC are prepared together. The default JBR branch in the pinned producer contains a malformed PATH entry. See docs/verification/2026-12-14-windows-toolchain.
+
 - 2026-12-14: The Jewel0.37.0-262.4852.74/icons262.4852.74 catalog pair is not published in the original repositories. The official Jewel0.37.0-261.26222.65/icons261.26222.65 pair resolves all seven required POM/JAR identities without changing Kotlin or Compose. See docs/verification/2026-12-14-jewel-artifacts.
 
 Useful technical discoveries, undocumented behavior, shortcuts, implementation tricks, platform behavior, or reusable knowledge discovered while working.
@@ -28,7 +30,7 @@ Important unresolved questions or uncertainties.
 
 ## Planned / Todo
 
-- [ ] Qualify the corrected Jewel0.37 pair through the original Gradle/JVM/build CI, including Nucleus consumer API compatibility; artifact availability alone is not a build pass.
+- [ ] Finish desktop packaging qualification for the corrected Jewel0.37 pair: original application/JVM tests, Linux and Windows ARM64 jobs passed at ed63edd6; Windows x64 needs the supported Nucleus GraalVM/MSVC setup and macOS has no accepted run yet.
 
 Concrete work that is worth doing but is not part of the current task.
 
