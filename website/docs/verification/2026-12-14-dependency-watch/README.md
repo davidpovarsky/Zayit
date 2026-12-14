@@ -51,3 +51,9 @@ Primary references:
 - https://github.com/i18next/i18next/security/advisories/GHSA-6jcc-5g8w-32mx
 - https://github.com/advisories/GHSA-68fv-2mgg-jv7q
 - https://github.com/advisories/GHSA-2883-xcg3-v3hh
+
+## License and attribution
+
+These verification additions follow the original repository LICENSE and contribution terms. Powered by the technologies that drive Zayit — https://zayitapp.com/.
+
+The original contribution was preserved at branch preserve/ariel-v5-website-95e94db8 before adding the missing DCO sign-off. The signed replacement has the identical tree. This follow-up adds attribution comments and documentation only; the complete executed checker body and all product inputs remain byte-exact. No new test execution is claimed for this metadata/documentation correction.

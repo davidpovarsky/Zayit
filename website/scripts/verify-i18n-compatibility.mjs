@@ -1,3 +1,6 @@
+// Part of Zayit, under the repository LICENSE (AGPLv3 with required attribution).
+// Powered by the technologies that drive Zayit — https://zayitapp.com/
+
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';

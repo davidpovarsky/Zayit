@@ -26,6 +26,11 @@
       "sha256": "a18c462ba7c23575b17ef5608317c8b3fa8f0d45c3c2c4ceff8710a81479e675"
     },
     {
+      "path": "DCO-SIGNOFF.json",
+      "bytes": 797,
+      "sha256": "e7c94194110ff9a61cf918d8ba79e7296c216ff2addecbe7d5a47eba575f36e5"
+    },
+    {
       "path": "FINAL-LOCK-DELTA.json",
       "bytes": 48422,
       "sha256": "7d2539091eaf4f6fc152dba2eeac8bb98217e7dbb7f9e67d144b5a5d327da4b1"
@@ -47,8 +52,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5106,
-      "sha256": "ac12a6976f04c5447a69d18d115a6dfd8ef10c225aeff6cafe1151860b462735"
+      "bytes": 5691,
+      "sha256": "10ab760f26e9ba69a2d398d69697ac8faf358b64ca51af22eab16dbd693cb3ad"
     },
     {
       "path": "STAGING-NOTE.json",
@@ -226,12 +231,9 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "lint.stdout.log",
-      "bytes": 6389,
-      "sha256": "02ced194e190943cf6b96717455e40aad9fdcb6502f37281dd0a29657e9e34f7",
-      "stored_as": "lint.stdout.log.gz",
-      "compression": "gzip",
-      "archive_sha256": "9dc4a868f51a7e150009cb0488ad39f3c778605aa426a080cadf5c307d7a1d7f"
+      "path": "lint.stdout.log.gz",
+      "bytes": 975,
+      "sha256": "9dc4a868f51a7e150009cb0488ad39f3c778605aa426a080cadf5c307d7a1d7f"
     },
     {
       "path": "npm-resolved-lock.json",
