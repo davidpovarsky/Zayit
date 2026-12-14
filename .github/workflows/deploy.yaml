@@ -140,6 +140,8 @@ jobs:
           github_token: ${{ github.token }}
       - name: Setup Nucleus
         uses: kdroidFilter/Nucleus/.github/actions/setup-nucleus@789704a9b63c5b2a0ff4d6e1cd85711ab2e4286b
+        with:
+          graalvm: ${{ runner.os == 'Windows' && matrix.graalvm }}
 
       - name: Live Activity · refresh
         if: matrix.graalvm
@@ -151,7 +153,7 @@ jobs:
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
       - name: Setup GraalVM (Liberica NIK)
-        if: matrix.graalvm
+        if: matrix.graalvm && runner.os != 'Windows'
         uses: graalvm/setup-graalvm@v1
         with:
           java-version: '25'
