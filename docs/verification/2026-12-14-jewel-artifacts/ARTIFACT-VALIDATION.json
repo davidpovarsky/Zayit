@@ -1,0 +1,171 @@
+{
+  "at": "2026-12-14T19:11:26.413473+00:00",
+  "sourceBase": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "branch": "fix/ariel-v5-jewel-artifacts-20261214",
+  "status": "ALL_SEVEN_POM_COORDINATES_AND_JAR_HEADS_RESOLVE",
+  "catalogBeforeSHA256": "efb686d59708646202b0c37a6ffeec7a4e221c43cc0d28c707230e5d44267e6f",
+  "catalogAfterSHA256": "2f4ef3b1f250e91d8d27fccf3bd1a481ce0f8b86692bad20d3010e539a043869",
+  "productDiff": "diff --git a/gradle/libs.versions.toml b/gradle/libs.versions.toml\nindex e5562acb..8c2d63d7 100644\n--- a/gradle/libs.versions.toml\n+++ b/gradle/libs.versions.toml\n@@ -24,7 +24,7 @@ multiplatformSettings = \"1.3.0\"\n kotlinx-datetime = \"0.8.0\"\n buildConfig = \"6.0.10\"\n materialKolor = \"4.1.1\"\n-jewel = \"0.37.0-262.4852.74\"\n+jewel = \"0.37.0-261.26222.65\"\n paging = \"3.5.0\"\n platformtools = \"0.7.5\"\n kotlinx-collections-immutable = \"0.4.0\"\n@@ -47,7 +47,7 @@ kotlinx-coroutines-test = \"1.11.0\"\n sentry = \"6.10.0\"\n sentrySdk = \"8.43.1\"\n graalHotspot = \"22.0.0.2\"\n-intellijPlatformIcons = \"262.4852.74\"\n+intellijPlatformIcons = \"261.26222.65\"\n jbrApi = \"1.10.1\"\n \n [libraries]",
+  "artifacts": [
+    {
+      "artifact": "jewel-foundation",
+      "group": "org.jetbrains.jewel",
+      "version": "0.37.0-261.26222.65",
+      "pomURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-foundation/0.37.0-261.26222.65/jewel-foundation-0.37.0-261.26222.65.pom",
+      "pomResolvedURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-foundation/0.37.0-261.26222.65/jewel-foundation-0.37.0-261.26222.65.pom",
+      "pomStatus": 200,
+      "pomSHA256": "047db1a623eecefcc0775375eead5cb87adfc3a2531b897412b2923cbc6351a0",
+      "jarURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-foundation/0.37.0-261.26222.65/jewel-foundation-0.37.0-261.26222.65.jar",
+      "jarHEADStatus": 200,
+      "jarLength": "1041811",
+      "dependencies": [
+        {
+          "groupId": "org.jetbrains.compose.foundation",
+          "artifactId": "foundation-desktop",
+          "version": "1.10.0"
+        }
+      ]
+    },
+    {
+      "artifact": "jewel-ui",
+      "group": "org.jetbrains.jewel",
+      "version": "0.37.0-261.26222.65",
+      "pomURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-ui/0.37.0-261.26222.65/jewel-ui-0.37.0-261.26222.65.pom",
+      "pomResolvedURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-ui/0.37.0-261.26222.65/jewel-ui-0.37.0-261.26222.65.pom",
+      "pomStatus": 200,
+      "pomSHA256": "db186d5734b8d05485f6c5e39111561c7a859fd46bfa0a48409646c18efabaa3",
+      "jarURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-ui/0.37.0-261.26222.65/jewel-ui-0.37.0-261.26222.65.jar",
+      "jarHEADStatus": 200,
+      "jarLength": "5485402",
+      "dependencies": [
+        {
+          "groupId": "org.jetbrains.jewel",
+          "artifactId": "jewel-foundation",
+          "version": "0.37.0-261.26222.65"
+        },
+        {
+          "groupId": "org.jetbrains.compose.components",
+          "artifactId": "components-resources",
+          "version": "1.10.0"
+        },
+        {
+          "groupId": "org.jetbrains.compose.components",
+          "artifactId": "components-resources-desktop",
+          "version": "1.10.0"
+        }
+      ]
+    },
+    {
+      "artifact": "jewel-int-ui-standalone",
+      "group": "org.jetbrains.jewel",
+      "version": "0.37.0-261.26222.65",
+      "pomURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-int-ui-standalone/0.37.0-261.26222.65/jewel-int-ui-standalone-0.37.0-261.26222.65.pom",
+      "pomResolvedURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-int-ui-standalone/0.37.0-261.26222.65/jewel-int-ui-standalone-0.37.0-261.26222.65.pom",
+      "pomStatus": 200,
+      "pomSHA256": "f24876015b9748ad2516bac44237c571bf949a9d7995ea73fa26993aec73b09b",
+      "jarURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-int-ui-standalone/0.37.0-261.26222.65/jewel-int-ui-standalone-0.37.0-261.26222.65.jar",
+      "jarHEADStatus": 200,
+      "jarLength": "12973319",
+      "dependencies": [
+        {
+          "groupId": "org.jetbrains.jewel",
+          "artifactId": "jewel-ui",
+          "version": "0.37.0-261.26222.65"
+        },
+        {
+          "groupId": "net.java.dev.jna",
+          "artifactId": "jna-platform",
+          "version": "5.17.0"
+        }
+      ]
+    },
+    {
+      "artifact": "jewel-markdown-core",
+      "group": "org.jetbrains.jewel",
+      "version": "0.37.0-261.26222.65",
+      "pomURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-core/0.37.0-261.26222.65/jewel-markdown-core-0.37.0-261.26222.65.pom",
+      "pomResolvedURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-core/0.37.0-261.26222.65/jewel-markdown-core-0.37.0-261.26222.65.pom",
+      "pomStatus": 200,
+      "pomSHA256": "0a0402f555b3cf5d5cdf8ef832e7b7df5b7cd6bf8837576725890bd50b9ca038",
+      "jarURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-core/0.37.0-261.26222.65/jewel-markdown-core-0.37.0-261.26222.65.jar",
+      "jarHEADStatus": 200,
+      "jarLength": "975093",
+      "dependencies": [
+        {
+          "groupId": "org.jetbrains.jewel",
+          "artifactId": "jewel-ui",
+          "version": "0.37.0-261.26222.65"
+        },
+        {
+          "groupId": "org.commonmark",
+          "artifactId": "commonmark",
+          "version": "0.24.0"
+        }
+      ]
+    },
+    {
+      "artifact": "jewel-markdown-extensions-autolink",
+      "group": "org.jetbrains.jewel",
+      "version": "0.37.0-261.26222.65",
+      "pomURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-extensions-autolink/0.37.0-261.26222.65/jewel-markdown-extensions-autolink-0.37.0-261.26222.65.pom",
+      "pomResolvedURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-extensions-autolink/0.37.0-261.26222.65/jewel-markdown-extensions-autolink-0.37.0-261.26222.65.pom",
+      "pomStatus": 200,
+      "pomSHA256": "17e8559980e378c4349636cc1906a76e9ae487d55102b18562e4070854576301",
+      "jarURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-extensions-autolink/0.37.0-261.26222.65/jewel-markdown-extensions-autolink-0.37.0-261.26222.65.jar",
+      "jarHEADStatus": 200,
+      "jarLength": "3438",
+      "dependencies": [
+        {
+          "groupId": "org.jetbrains.jewel",
+          "artifactId": "jewel-markdown-core",
+          "version": "0.37.0-261.26222.65"
+        },
+        {
+          "groupId": "org.commonmark",
+          "artifactId": "commonmark-ext-autolink",
+          "version": "0.24.0"
+        }
+      ]
+    },
+    {
+      "artifact": "jewel-markdown-int-ui-standalone-styling",
+      "group": "org.jetbrains.jewel",
+      "version": "0.37.0-261.26222.65",
+      "pomURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-int-ui-standalone-styling/0.37.0-261.26222.65/jewel-markdown-int-ui-standalone-styling-0.37.0-261.26222.65.pom",
+      "pomResolvedURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-int-ui-standalone-styling/0.37.0-261.26222.65/jewel-markdown-int-ui-standalone-styling-0.37.0-261.26222.65.pom",
+      "pomStatus": 200,
+      "pomSHA256": "be4aea1e15070ee7bb9e0dcc20bd56346f38216bcf28f44be2441c54cfdf6da2",
+      "jarURL": "https://repo.maven.apache.org/maven2/org/jetbrains/jewel/jewel-markdown-int-ui-standalone-styling/0.37.0-261.26222.65/jewel-markdown-int-ui-standalone-styling-0.37.0-261.26222.65.jar",
+      "jarHEADStatus": 200,
+      "jarLength": "166646",
+      "dependencies": [
+        {
+          "groupId": "org.jetbrains.jewel",
+          "artifactId": "jewel-markdown-core",
+          "version": "0.37.0-261.26222.65"
+        },
+        {
+          "groupId": "org.jetbrains.jewel",
+          "artifactId": "jewel-int-ui-standalone",
+          "version": "0.37.0-261.26222.65"
+        }
+      ]
+    },
+    {
+      "artifact": "icons",
+      "group": "com.jetbrains.intellij.platform",
+      "version": "261.26222.65",
+      "pomURL": "https://www.jetbrains.com/intellij-repository/releases/com/jetbrains/intellij/platform/icons/261.26222.65/icons-261.26222.65.pom",
+      "pomResolvedURL": "https://d2cico3c979uwg.cloudfront.net/com/jetbrains/intellij/platform/icons/261.26222.65/icons-261.26222.65.pom",
+      "pomStatus": 200,
+      "pomSHA256": "3bbd041c3a0c136f1d0752745dbeaadf94b4a08eb0c035dc93150e62bcbb7498",
+      "jarURL": "https://www.jetbrains.com/intellij-repository/releases/com/jetbrains/intellij/platform/icons/261.26222.65/icons-261.26222.65.jar",
+      "jarHEADStatus": 200,
+      "jarLength": "5955334",
+      "dependencies": []
+    }
+  ],
+  "officialReleaseNotes": "https://github.com/JetBrains/intellij-community/blob/master/platform/jewel/RELEASE%20NOTES.md",
+  "compatibility": "Official Jewel0.37 release lists0.37.0-261.26222.65 and Compose1.10.0. Project remains Compose1.10.3/Kotlin2.3.21/JDK25. Jewel0.38+ changes Compose binary compatibility; no such upgrade made.",
+  "scope": "Actual HTTP and POM identity verification only. No local Gradle compile/test or native UI acceptance. GCP has no java on PATH and available RAM is below the combined original4GiB+4GiB JVM maxima; original CI is the executable gate."
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "job": 151924571344,
+    "fullRawSHA256": "7b9f4c92ff070817ab3a0fed1ab6d360167263f1ddf620232f92e679e72e874c",
+    "fullRawBytes": 151005,
+    "saved": "151924571344.log.gz",
+    "diagnostics": [
+      "2026-12-14T18:57:35.9769620Z Could not determine the dependencies of task ':SeforimApp:jvmTest'.",
+      "2026-12-14T18:57:35.9771081Z > Could not resolve all dependencies for configuration ':SeforimApp:jvmTestRuntimeClasspath'.",
+      "2026-12-14T18:57:35.9772327Z    > Could not find com.jetbrains.intellij.platform:icons:262.4852.74.",
+      "2026-12-14T18:57:35.9787326Z    > Could not find org.jetbrains.jewel:jewel-ui:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:35.9802511Z    > Could not find org.jetbrains.jewel:jewel-markdown-core:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:35.9819412Z    > Could not find org.jetbrains.jewel:jewel-markdown-extensions-autolink:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:35.9838253Z    > Could not find org.jetbrains.jewel:jewel-markdown-int-ui-standalone-styling:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:35.9863041Z BUILD FAILED in 3m 11s"
+    ],
+    "sourceRef": "398c8445a3dec1b969cece94970ba2d09e09bb31",
+    "sourceCatalogEqualsBase": true
+  },
+  {
+    "job": 151924571482,
+    "fullRawSHA256": "a47f17653b134aa0254feddbf4a3dbe210730094cc67086456516d3fb1e7be92",
+    "fullRawBytes": 150195,
+    "saved": "151924571482.log.gz",
+    "diagnostics": [
+      "2026-12-14T18:58:00.6643101Z Could not determine the dependencies of task ':SeforimApp:analyzeGraalvmStaticMetadata'.",
+      "2026-12-14T18:58:00.6644505Z > Could not resolve all dependencies for configuration ':SeforimApp:jvmRuntimeClasspath'.",
+      "2026-12-14T18:58:00.6646916Z    > Could not find com.jetbrains.intellij.platform:icons:262.4852.74.",
+      "2026-12-14T18:58:00.6680793Z    > Could not find org.jetbrains.jewel:jewel-ui:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:00.6692651Z    > Could not find org.jetbrains.jewel:jewel-markdown-core:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:00.6711315Z    > Could not find org.jetbrains.jewel:jewel-markdown-extensions-autolink:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:00.6728050Z    > Could not find org.jetbrains.jewel:jewel-markdown-int-ui-standalone-styling:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:00.6749625Z BUILD FAILED in 2m 39s"
+    ],
+    "sourceRef": "398c8445a3dec1b969cece94970ba2d09e09bb31",
+    "sourceCatalogEqualsBase": true
+  },
+  {
+    "job": 151924571591,
+    "fullRawSHA256": "d668b452e9514c4c8af0c9a2172408526dcc159c9be4efea52d30d0bf4a99885",
+    "fullRawBytes": 90222,
+    "saved": "151924571591.log.gz",
+    "diagnostics": [
+      "2026-12-14T18:57:42.4267273Z Could not determine the dependencies of task ':SeforimApp:analyzeGraalvmStaticMetadata'.",
+      "2026-12-14T18:57:42.4269110Z > Could not resolve all dependencies for configuration ':SeforimApp:jvmRuntimeClasspath'.",
+      "2026-12-14T18:57:42.4273908Z    > Could not find com.jetbrains.intellij.platform:icons:262.4852.74.",
+      "2026-12-14T18:57:42.4998288Z    > Could not find org.jetbrains.jewel:jewel-ui:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:42.5346856Z    > Could not find org.jetbrains.jewel:jewel-markdown-core:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:42.5539998Z    > Could not find org.jetbrains.jewel:jewel-markdown-extensions-autolink:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:42.5607934Z    > Could not find org.jetbrains.jewel:jewel-markdown-int-ui-standalone-styling:0.37.0-262.4852.74.",
+      "2026-12-14T18:57:42.5642250Z BUILD FAILED in 3m 12s"
+    ],
+    "sourceRef": "398c8445a3dec1b969cece94970ba2d09e09bb31",
+    "sourceCatalogEqualsBase": true
+  },
+  {
+    "job": 151924571696,
+    "fullRawSHA256": "03279b3576d8eac2c26ab816cb0f4905318e7429feebc536081c831fef725f5c",
+    "fullRawBytes": 58850,
+    "saved": "151924571696.log.gz",
+    "diagnostics": [
+      "2026-12-14T18:58:45.0452502Z Could not determine the dependencies of task ':SeforimApp:compileJvmMainJava'.",
+      "2026-12-14T18:58:45.0458038Z > Could not resolve all dependencies for configuration ':SeforimApp:jvmMainCompileClasspath'.",
+      "2026-12-14T18:58:45.0461932Z    > Could not find com.jetbrains.intellij.platform:icons:262.4852.74.",
+      "2026-12-14T18:58:45.0515751Z    > Could not find org.jetbrains.jewel:jewel-ui:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:45.0574995Z    > Could not find org.jetbrains.jewel:jewel-markdown-core:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:45.0585393Z    > Could not find org.jetbrains.jewel:jewel-markdown-extensions-autolink:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:45.0595957Z    > Could not find org.jetbrains.jewel:jewel-markdown-int-ui-standalone-styling:0.37.0-262.4852.74.",
+      "2026-12-14T18:58:45.0615283Z BUILD FAILED in 3m 9s"
+    ],
+    "sourceRef": "398c8445a3dec1b969cece94970ba2d09e09bb31",
+    "sourceCatalogEqualsBase": true
+  }
+]
