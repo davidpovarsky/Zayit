@@ -1,0 +1,99 @@
+{
+  "source_head": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "started_utc": "2026-12-14T18:31:34.251148+00:00",
+  "migration": "i18next25 to26 after original source/API and companion peer review; no force or override",
+  "references": [
+    "https://www.i18next.com/misc/migration-guide#v25.x.x-to-v26.0.0",
+    "https://github.com/i18next/i18next/security/advisories/GHSA-6jcc-5g8w-32mx"
+  ],
+  "phases": [
+    {
+      "name": "i18next-update",
+      "argv": [
+        "npm",
+        "install",
+        "i18next@^26.7.2",
+        "--package-lock-only",
+        "--ignore-scripts",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 2.777,
+      "stdout_sha256": "ce7bf91f54adc7390cff6bf1c2572fd00ce9cfbd0611637e273059c4710a80c9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "i18next-frozen-install",
+      "argv": [
+        "npm",
+        "ci",
+        "--ignore-scripts",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 13.429,
+      "stdout_sha256": "c8f63b6667b2996f2c8af0e57cfd5c5bd4b8b44bad70a79a773d29660bb75dbf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "i18next-audit",
+      "argv": [
+        "npm",
+        "audit",
+        "--json",
+        "--ignore-scripts"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 1.047,
+      "stdout_sha256": "b66daac07c92e9720b33c0922e729f50d5ef941f30714c746009ed0a51f6534e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "i18next-build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 24.274,
+      "stdout_sha256": "5c395ea635c4af02fede7b862570becc6749271bea2e31e2590a67ddeae963e9",
+      "stderr_sha256": "aa9b7207d2d2d42fbf4e013331ee76fc39b9b042505b38551893c1f60f35b63a"
+    },
+    {
+      "name": "i18next-lint",
+      "argv": [
+        "npm",
+        "run",
+        "lint",
+        "--",
+        "--format",
+        "json"
+      ],
+      "exit": 1,
+      "elapsed_seconds": 8.585,
+      "stdout_sha256": "ef72a9ae209f9d3008c9572d577c782956739c0fc84c10b62e4f8d8f27c39221",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "i18next-compatibility",
+      "argv": [
+        "node",
+        "/mnt/development/projects/zayit-ariel-v5-dependencies-7f1757a3/website/scripts/verify-i18n-compatibility.mjs",
+        "/mnt/development/projects/zayit-ariel-v5-dependencies-7f1757a3/website"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 4.887,
+      "stdout_sha256": "54b7caf182fa21c366ffcd5978416094e8fdaa8fc069772be3a1703f7d3251e5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "lock_sha256": "7e56c2bf74eba2f58e05b8c25f5c100bf72302a8cbc7ec6895e73257ff180d9a",
+  "finished_utc": "2026-12-14T18:32:29.255324+00:00",
+  "tracked_diff": [
+    "website/package-lock.json",
+    "website/package.json"
+  ]
+}
