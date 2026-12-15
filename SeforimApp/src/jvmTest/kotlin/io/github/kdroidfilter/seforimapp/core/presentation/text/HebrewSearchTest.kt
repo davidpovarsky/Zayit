@@ -174,6 +174,32 @@ class HebrewSearchTest {
     }
 
     @Test
+    fun `findAllMatchesOriginal retains source offsets when lowercase expands`() {
+        val text = "İZ / 📖 שלום / İZ"
+        assertEquals(listOf(8..11), findAllMatchesOriginal(text, "שלום"))
+        assertEquals(listOf(0..1, 15..16), findAllMatchesOriginal(text, "İz"))
+    }
+
+    @Test
+    fun `findAllMatchesOriginal strips holam haser in both query and text`() {
+        val plain = "שלום"
+        val pointed = "שלו\u05BAם"
+        assertEquals(listOf(0..3), findAllMatchesOriginal(plain, pointed))
+        assertEquals(listOf(0..4), findAllMatchesOriginal(pointed, plain))
+    }
+
+    @Test
+    fun `findAllMatchesOriginal includes final Hebrew marks in the highlighted range`() {
+        val pointed = "אָב\u05B8\u05A3"
+        assertEquals(listOf(pointed.indices), findAllMatchesOriginal("$pointed ג", "אב"))
+    }
+
+    @Test
+    fun `findAllMatchesOriginal ignores a separator only query`() {
+        assertTrue(findAllMatchesOriginal("שלום  עולם", "־־").isEmpty())
+    }
+
+    @Test
     fun `findAllMatchesOriginal ignores nikud in source`() {
         val result = findAllMatchesOriginal("שָׁלוֹם", "שלום")
         assertEquals(1, result.size)

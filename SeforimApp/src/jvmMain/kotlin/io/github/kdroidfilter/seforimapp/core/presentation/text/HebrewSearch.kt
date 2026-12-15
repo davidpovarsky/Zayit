@@ -19,19 +19,19 @@ private fun isNikudOrTeamim(c: Char): Boolean =
         (c == '\u05C2') ||
         (c == '\u05C7')
 
+private fun isIgnoredForSearch(c: Char): Boolean = isNikudOrTeamim(c) || c == '\u05F4' || c == '\u05F3'
+
 /**
  * Returns the string without nikud+teamim and an index map from plain index -> original index.
  */
 fun stripDiacriticsWithMap(src: String): Pair<String, IntArray> {
-    val nikudOrTeamim: (Char) -> Boolean = { c -> isNikudOrTeamim(c) }
     val out = StringBuilder(src.length)
     val map = IntArray(src.length)
     var count = 0
     var i = 0
     while (i < src.length) {
         val ch = src[i]
-        // Drop nikud/ta'amim and also gershayim/geresh for matching
-        if (!nikudOrTeamim(ch) && ch != '\u05F4' && ch != '\u05F3') {
+        if (!isIgnoredForSearch(ch)) {
             out.append(ch)
             map[count++] = i
         }
@@ -73,22 +73,11 @@ internal fun replaceFinalsWithBase(text: String): String =
         .replace('\u05E3', '\u05E4') // ף -> פ
         .replace('\u05E5', '\u05E6') // ץ -> צ
 
-internal fun normalizeQueryForHebrew(raw: String): String {
-    if (raw.isBlank()) return ""
-    var s = raw.trim()
-    // Remove biblical cantillation marks (teamim) U+0591–U+05AF
-    s = s.replace("[\u0591-\u05AF]".toRegex(), "")
-    // Remove nikud signs including meteg and qamatz qatan
-    s = s.replace("[\u05B0\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05BC\u05BD\u05C1\u05C2\u05C7]".toRegex(), "")
-    // Replace maqaf with space and remove gershayim/geresh
-    s = s.replace(HEBREW_MAQAF, ' ')
-    s = s.replace("\u05F4", "").replace("\u05F3", "")
-    // Normalize Hebrew final letters (sofit) to base forms
-    s = replaceFinalsWithBase(s)
-    // Lowercase for case-insensitive match (safe for Latin)
-    s = s.lowercase()
-    return s
-}
+internal fun normalizeQueryForHebrew(raw: String): String =
+    normalizeHebrewForMatch(raw.trim().filterNot(::isIgnoredForSearch)).lowercase()
+
+private fun normalizeHebrewForMatch(text: String): String =
+    replaceFinalsWithBase(text).replace(HEBREW_MAQAF, ' ')
 
 internal fun mapToOrigIndex(
     mapToOrig: IntArray,
@@ -145,21 +134,40 @@ internal fun findAllMatchesOriginal(
     query: String,
 ): List<IntRange> {
     val q = normalizeQueryForHebrew(query)
-    if (q.length < 2) return emptyList()
+    if (q.length < 2 || q.isBlank()) return emptyList()
 
     val (plain, map) = stripDiacriticsWithMap(text)
-    // Match the query's separator without changing the original index map.
-    val plainSearch = replaceFinalsWithBase(plain).replace(HEBREW_MAQAF, ' ').lowercase()
+    val normalized = normalizeHebrewForMatch(plain)
+    val plainSearch = normalized.lowercase()
+    val searchMap =
+        if (plainSearch.length == map.size) map else mapLowercaseExpansion(normalized, plainSearch.length, map)
 
     val out = mutableListOf<IntRange>()
     var from = 0
     while (from <= plainSearch.length - q.length) {
         val idx = plainSearch.indexOf(q, startIndex = from)
         if (idx == -1) break
-        val startOrig = mapToOrigIndex(map, idx)
-        val endOrig = mapToOrigIndex(map, idx + q.length - 1) + 1
+        val startOrig = mapToOrigIndex(searchMap, idx)
+        var endOrig = mapToOrigIndex(searchMap, idx + q.length - 1) + 1
+        while (endOrig < text.length && isNikudOrTeamim(text[endOrig])) endOrig++
         if (endOrig > startOrig) out += (startOrig until endOrig)
         from = idx + q.length
     }
     return out
+}
+
+// Root lowercase can expand a code point, such as İ to i and a combining dot.
+private fun mapLowercaseExpansion(text: String, length: Int, original: IntArray): IntArray {
+    val expanded = IntArray(length)
+    var sourceOffset = 0
+    var targetOffset = 0
+    while (sourceOffset < text.length) {
+        val sourceWidth = Character.charCount(text.codePointAt(sourceOffset))
+        val lowercaseWidth = text.substring(sourceOffset, sourceOffset + sourceWidth).lowercase().length
+        repeat(lowercaseWidth) { offset ->
+            expanded[targetOffset++] = original[sourceOffset + offset.coerceAtMost(sourceWidth - 1)]
+        }
+        sourceOffset += sourceWidth
+    }
+    return expanded
 }

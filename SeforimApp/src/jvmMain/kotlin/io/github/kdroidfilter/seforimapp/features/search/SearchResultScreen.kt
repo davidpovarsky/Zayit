@@ -315,6 +315,19 @@ private data class SplitPaneConfig
         val positionFilter: (Float) -> Boolean,
     )
 
+private data class SearchResultFindSelection(
+    val query: String,
+    val result: SearchResult,
+    val match: SearchResultFindMatch,
+) {
+    fun matchIn(results: List<SearchResult>, query: String): SearchResultFindMatch? {
+        if (this.query != query) return null
+        if (results.getOrNull(match.rowIndex) == result) return match
+        val rowIndex = results.indexOf(result)
+        return if (rowIndex >= 0) match.copy(rowIndex = rowIndex) else null
+    }
+}
+
 @Composable
 private fun SearchResultContentMvi(
     state: SearchUiState,
@@ -409,39 +422,27 @@ private fun SearchResultContentMvi(
             findState.edit { replace(0, length, findQuery) }
         }
     }
-    var currentHitIndex by remember { mutableStateOf(-1) }
-    var currentMatchStart by remember { mutableStateOf(-1) }
-
-    fun recomputeMatches(query: String) { // removed: counter not needed
+    var currentSelection by remember(tabId, showFind, findState.text.toString()) {
+        mutableStateOf<SearchResultFindSelection?>(null)
     }
+    val currentMatch = currentSelection?.matchIn(visibleResults, activeFindQuery)
 
     fun navigateTo(
         next: Boolean,
         @StructuredScope scope: CoroutineScope,
     ) {
-        val q = findState.text.toString()
-        if (q.length < 2) return
-        val vis = visibleResults
-        if (vis.isEmpty()) return
-        val size = vis.size
-        var i = if (currentHitIndex in 0 until size) currentHitIndex else listState.firstVisibleItemIndex
-        val step = if (next) 1 else -1
-        var guard = 0
-        while (guard++ < size) {
-            i = (i + step + size) % size
-            val text = buildAnnotatedFromHtml(vis[i].snippet, state.textSize).text
-            val start =
-                io.github.kdroidfilter.seforimapp.core.presentation.text
-                    .findAllMatchesOriginal(text, q)
-                    .firstOrNull()
-                    ?.first ?: -1
-            if (start >= 0) {
-                currentHitIndex = i
-                currentMatchStart = start
-                scope.launch { listState.scrollToItem(i, 24) }
-                break
-            }
+        val query = findState.text.toString()
+        val match = findAdjacentSearchResultMatch(
+            rowCount = visibleResults.size,
+            firstVisibleRow = listState.firstVisibleItemIndex,
+            currentMatch = currentSelection?.matchIn(visibleResults, query),
+            query = query,
+            forward = next,
+        ) { index ->
+            buildAnnotatedFromHtml(visibleResults[index].snippet, mainTextSize).text
         }
+        currentSelection = match?.let { SearchResultFindSelection(query, visibleResults[it.rowIndex], it) }
+        if (match != null) scope.launch { listState.scrollToItem(match.rowIndex, 24) }
     }
 
     val keyHandler = remember { { _: KeyEvent -> false } }
@@ -576,7 +577,7 @@ private fun SearchResultContentMvi(
                                 lineHeight = mainLineHeight,
                                 fontFamily = hebrewFontFamily,
                                 findQuery = activeFindQuery,
-                                currentMatchStart = if (idx == currentHitIndex) currentMatchStart else null,
+                                currentMatchStart = currentMatch?.takeIf { it.rowIndex == idx }?.start,
                                 onClick = {
                                     val mods = windowInfo.keyboardModifiers
                                     val openInNewTab = !(mods.isCtrlPressed || mods.isMetaPressed)
