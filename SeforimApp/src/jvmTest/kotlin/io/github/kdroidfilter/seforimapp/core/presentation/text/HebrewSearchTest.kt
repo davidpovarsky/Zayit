@@ -5,6 +5,18 @@ import kotlin.test.assertEquals
 import kotlin.test.assertTrue
 
 class HebrewSearchTest {
+    @Test
+    fun `display offsets equal the retained prefix length even at trailing marks`() {
+        for (text in listOf("בְּרֵאשִׁית", "שָׁםּ", "ֲּ", "📖א֑־ב׳", "אׄבׅגֿ")) {
+            val map = createOriginalToStrippedMap(text)
+            for (offset in -1..text.length + 1) {
+                val prefix = text.take(offset.coerceIn(0, text.length))
+                assertEquals(stripNikudTeamimWithMap(prefix).first.length, mapOriginalToStripped(offset, map))
+            }
+            assertEquals(stripNikudTeamimWithMap(text).first.length, mapOriginalToStripped(Int.MAX_VALUE, map))
+        }
+    }
+
     // replaceFinalsWithBase tests
     @Test
     fun `replaceFinalsWithBase replaces final kaf`() {

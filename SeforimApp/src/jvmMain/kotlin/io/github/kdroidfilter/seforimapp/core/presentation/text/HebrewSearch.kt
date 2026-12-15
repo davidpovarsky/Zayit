@@ -120,14 +120,19 @@ fun mapOriginalToStripped(
     originalToStrippedMap: IntArray,
 ): Int {
     if (originalToStrippedMap.isEmpty()) return originalOffset
-    val strippedLength = originalToStrippedMap.count { it >= 0 }
-    if (originalOffset >= originalToStrippedMap.size) return strippedLength
-    val safeOffset = originalOffset.coerceAtLeast(0)
-    if (originalToStrippedMap[safeOffset] >= 0) return originalToStrippedMap[safeOffset]
-    for (i in safeOffset until originalToStrippedMap.size) {
-        if (originalToStrippedMap[i] >= 0) return originalToStrippedMap[i]
+    // Notes and highlights call this for both endpoints. Most offsets
+    // already have a display index; avoid counting the entire chapter.
+    val start = originalOffset.coerceAtLeast(0)
+    for (i in start until originalToStrippedMap.size) {
+        val mapped = originalToStrippedMap[i]
+        if (mapped >= 0) return mapped
     }
-    return strippedLength
+    // A contiguous display map ends one past the last retained character.
+    for (i in minOf(start, originalToStrippedMap.size) - 1 downTo 0) {
+        val mapped = originalToStrippedMap[i]
+        if (mapped >= 0) return mapped + 1
+    }
+    return 0
 }
 
 /**
