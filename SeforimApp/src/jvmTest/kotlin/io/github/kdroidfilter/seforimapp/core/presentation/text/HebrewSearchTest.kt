@@ -180,6 +180,20 @@ class HebrewSearchTest {
     }
 
     @Test
+    fun `findAllMatchesOriginal matches maqaf and space with original text ranges`() {
+        val phrases = listOf("בֵּית־סֵפֶר", "בֵּית סֵפֶר")
+        val text = "📖 " + phrases.joinToString(" / ")
+        val expected =
+            phrases.map { phrase ->
+                val start = text.indexOf(phrase)
+                start until (start + phrase.length)
+            }
+
+        assertEquals(expected, findAllMatchesOriginal(text, "בית ספר"))
+        assertEquals(expected, findAllMatchesOriginal(text, "בית־ספר"))
+    }
+
+    @Test
     fun `findAllMatchesOriginal handles final letters`() {
         val result = findAllMatchesOriginal("מלך שלום", "מלכ")
         assertEquals(1, result.size)

@@ -7,6 +7,8 @@ package io.github.kdroidfilter.seforimapp.core.presentation.text
  * so we can highlight the right character ranges.
  */
 
+private const val HEBREW_MAQAF = '\u05BE'
+
 /** True for nikud (vowel points) and ta'amim (cantillation) characters. */
 private fun isNikudOrTeamim(c: Char): Boolean =
     (c.code in 0x0591..0x05AF) ||
@@ -79,7 +81,7 @@ internal fun normalizeQueryForHebrew(raw: String): String {
     // Remove nikud signs including meteg and qamatz qatan
     s = s.replace("[\u05B0\u05B1\u05B2\u05B3\u05B4\u05B5\u05B6\u05B7\u05B8\u05B9\u05BB\u05BC\u05BD\u05C1\u05C2\u05C7]".toRegex(), "")
     // Replace maqaf with space and remove gershayim/geresh
-    s = s.replace('\u05BE', ' ')
+    s = s.replace(HEBREW_MAQAF, ' ')
     s = s.replace("\u05F4", "").replace("\u05F3", "")
     // Normalize Hebrew final letters (sofit) to base forms
     s = replaceFinalsWithBase(s)
@@ -146,7 +148,8 @@ internal fun findAllMatchesOriginal(
     if (q.length < 2) return emptyList()
 
     val (plain, map) = stripDiacriticsWithMap(text)
-    val plainSearch = replaceFinalsWithBase(plain).lowercase()
+    // Match the query's separator without changing the original index map.
+    val plainSearch = replaceFinalsWithBase(plain).replace(HEBREW_MAQAF, ' ').lowercase()
 
     val out = mutableListOf<IntRange>()
     var from = 0
