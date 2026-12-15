@@ -19,7 +19,12 @@ private fun isNikudOrTeamim(c: Char): Boolean =
         (c == '\u05C2') ||
         (c == '\u05C7')
 
-private fun isIgnoredForSearch(c: Char): Boolean = isNikudOrTeamim(c) || c == '\u05F4' || c == '\u05F3'
+// Search also folds rafe and the Masoretic upper/lower dots. Keep the
+// display map aligned with the renderer, which retains those three marks.
+private fun isSearchMark(c: Char): Boolean =
+    isNikudOrTeamim(c) || c == '\u05BF' || c == '\u05C4' || c == '\u05C5'
+
+private fun isIgnoredForSearch(c: Char): Boolean = isSearchMark(c) || c == '\u05F4' || c == '\u05F3'
 
 /**
  * Returns the string without nikud+teamim and an index map from plain index -> original index.
@@ -149,7 +154,7 @@ internal fun findAllMatchesOriginal(
         if (idx == -1) break
         val startOrig = mapToOrigIndex(searchMap, idx)
         var endOrig = mapToOrigIndex(searchMap, idx + q.length - 1) + 1
-        while (endOrig < text.length && isNikudOrTeamim(text[endOrig])) endOrig++
+        while (endOrig < text.length && isSearchMark(text[endOrig])) endOrig++
         if (endOrig > startOrig) out += (startOrig until endOrig)
         from = idx + q.length
     }

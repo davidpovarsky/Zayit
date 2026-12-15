@@ -230,4 +230,15 @@ class HebrewSearchTest {
         val result = findAllMatchesOriginal("שלום עולם", "בוקר")
         assertTrue(result.isEmpty())
     }
+
+    @Test
+    fun findIgnoresRafeAndDotsWithoutSwallowingPunctuation() {
+        for (mark in listOf('\u05BF', '\u05C4', '\u05C5')) {
+            val text = "x \u05D0$mark\u05D1$mark\u05C3"
+            assertEquals(listOf(2..5), findAllMatchesOriginal(text, "\u05D0\u05D1"))
+            assertEquals(listOf(0..1), findAllMatchesOriginal("\u05D0\u05D1", "\u05D0$mark\u05D1"))
+            assertEquals(text, stripNikudTeamimWithMap(text).first)
+        }
+        assertTrue(findAllMatchesOriginal("\u05D0\u05C3\u05D1", "\u05D0\u05D1").isEmpty())
+    }
 }
