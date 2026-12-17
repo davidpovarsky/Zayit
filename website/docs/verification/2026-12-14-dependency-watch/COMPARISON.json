@@ -1,0 +1,232 @@
+{
+  "baseline_lint_count": 10,
+  "candidate_lint_count": 10,
+  "exact_normalized_diagnostics_equal": true,
+  "normalization": "Only distinct absolute worktree prefixes replaced with <website>; no rule/message/location/severity differences dropped",
+  "diagnostics": [
+    {
+      "path": "src/App.tsx",
+      "rule": "react-hooks/purity",
+      "line": 269,
+      "column": 13,
+      "severity": 2,
+      "message": "Error: Cannot call impure function during render\n\n`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).\n\n<website>/src/App.tsx:269:13\n  267 |     [...Array(20)].map((_, i) => ({\n  268 |       id: i,\n> 269 |       size: Math.random() * 4 + 2,\n      |             ^^^^^^^^^^^^^ Cannot call impure function\n  270 |       x: Math.random() * 100,\n  271 |       y: 60 + Math.random() * 40,\n  272 |       opacity: Math.random() * 0.4 + 0.2,"
+    },
+    {
+      "path": "src/App.tsx",
+      "rule": "react-hooks/purity",
+      "line": 270,
+      "column": 10,
+      "severity": 2,
+      "message": "Error: Cannot call impure function during render\n\n`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).\n\n<website>/src/App.tsx:270:10\n  268 |       id: i,\n  269 |       size: Math.random() * 4 + 2,\n> 270 |       x: Math.random() * 100,\n      |          ^^^^^^^^^^^^^ Cannot call impure function\n  271 |       y: 60 + Math.random() * 40,\n  272 |       opacity: Math.random() * 0.4 + 0.2,\n  273 |       duration: Math.random() * 15 + 10,"
+    },
+    {
+      "path": "src/App.tsx",
+      "rule": "react-hooks/purity",
+      "line": 271,
+      "column": 15,
+      "severity": 2,
+      "message": "Error: Cannot call impure function during render\n\n`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).\n\n<website>/src/App.tsx:271:15\n  269 |       size: Math.random() * 4 + 2,\n  270 |       x: Math.random() * 100,\n> 271 |       y: 60 + Math.random() * 40,\n      |               ^^^^^^^^^^^^^ Cannot call impure function\n  272 |       opacity: Math.random() * 0.4 + 0.2,\n  273 |       duration: Math.random() * 15 + 10,\n  274 |       delay: Math.random() * 8,"
+    },
+    {
+      "path": "src/App.tsx",
+      "rule": "react-hooks/purity",
+      "line": 272,
+      "column": 16,
+      "severity": 2,
+      "message": "Error: Cannot call impure function during render\n\n`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).\n\n<website>/src/App.tsx:272:16\n  270 |       x: Math.random() * 100,\n  271 |       y: 60 + Math.random() * 40,\n> 272 |       opacity: Math.random() * 0.4 + 0.2,\n      |                ^^^^^^^^^^^^^ Cannot call impure function\n  273 |       duration: Math.random() * 15 + 10,\n  274 |       delay: Math.random() * 8,\n  275 |       yMove: -150 - Math.random() * 200,"
+    },
+    {
+      "path": "src/App.tsx",
+      "rule": "react-hooks/purity",
+      "line": 273,
+      "column": 17,
+      "severity": 2,
+      "message": "Error: Cannot call impure function during render\n\n`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).\n\n<website>/src/App.tsx:273:17\n  271 |       y: 60 + Math.random() * 40,\n  272 |       opacity: Math.random() * 0.4 + 0.2,\n> 273 |       duration: Math.random() * 15 + 10,\n      |                 ^^^^^^^^^^^^^ Cannot call impure function\n  274 |       delay: Math.random() * 8,\n  275 |       yMove: -150 - Math.random() * 200,\n  276 |     }))"
+    },
+    {
+      "path": "src/App.tsx",
+      "rule": "react-hooks/purity",
+      "line": 274,
+      "column": 14,
+      "severity": 2,
+      "message": "Error: Cannot call impure function during render\n\n`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).\n\n<website>/src/App.tsx:274:14\n  272 |       opacity: Math.random() * 0.4 + 0.2,\n  273 |       duration: Math.random() * 15 + 10,\n> 274 |       delay: Math.random() * 8,\n      |              ^^^^^^^^^^^^^ Cannot call impure function\n  275 |       yMove: -150 - Math.random() * 200,\n  276 |     }))\n  277 |   , []);"
+    },
+    {
+      "path": "src/App.tsx",
+      "rule": "react-hooks/purity",
+      "line": 275,
+      "column": 21,
+      "severity": 2,
+      "message": "Error: Cannot call impure function during render\n\n`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).\n\n<website>/src/App.tsx:275:21\n  273 |       duration: Math.random() * 15 + 10,\n  274 |       delay: Math.random() * 8,\n> 275 |       yMove: -150 - Math.random() * 200,\n      |                     ^^^^^^^^^^^^^ Cannot call impure function\n  276 |     }))\n  277 |   , []);\n  278 |"
+    },
+    {
+      "path": "src/contexts/ThemeContext.tsx",
+      "rule": "react-refresh/only-export-components",
+      "line": 87,
+      "column": 17,
+      "severity": 2,
+      "message": "Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components."
+    },
+    {
+      "path": "src/hooks/useSEO.ts",
+      "rule": "prefer-const",
+      "line": 65,
+      "column": 7,
+      "severity": 2,
+      "message": "'element' is never reassigned. Use 'const' instead."
+    },
+    {
+      "path": "src/main.tsx",
+      "rule": "react-refresh/only-export-components",
+      "line": 10,
+      "column": 10,
+      "severity": 2,
+      "message": "Fast refresh only works when a file has exports. Move your component(s) to a separate file."
+    }
+  ],
+  "i18n_baseline": {
+    "status": "PASS",
+    "cases": 6,
+    "assertions": 1944,
+    "outcomes": [
+      {
+        "case": "saved-he-browser-en",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "saved-en-browser-he",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "browser-he",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "browser-en",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "invalid-saved-browser-he",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "unsupported-browser-fallback",
+        "status": "PASS",
+        "assertions": 324
+      }
+    ],
+    "source": [
+      {
+        "path": "src/i18n/en.json",
+        "sha256": "c7b3131d6204560eaf1d7866a4c46ac4a27afb03de8ed8bbf734e93ba5752021"
+      },
+      {
+        "path": "src/i18n/he.json",
+        "sha256": "5fd8578527eef10a2ed0e66886f21af0b09d1d7cc05b04577ccb37eaa9f84fcf"
+      },
+      {
+        "path": "src/i18n/index.ts",
+        "sha256": "6991ea3389971a7e4f2073d732285ea9eb0764786e87aec93c5ff4fbe495cc11"
+      },
+      {
+        "path": "src/components/Navigation.tsx",
+        "sha256": "b1e09e9a4aac8b8b55ca996a9a36b67a6710610958adc4bf16325879e52439f0"
+      }
+    ],
+    "lock_sha256": "2df038822a8dce6204bd5dc1223b7ce46a7407acb2a6dab746e50d475acff361",
+    "versions": {
+      "i18next": "25.7.4",
+      "react_i18next": "16.5.3",
+      "react": "19.2.3"
+    },
+    "scope": "Whole original startup module, all 153 translations in each language, interpolation, fallback, and original Navigation through actual React SSR. Controlled browser globals; no mounted browser interaction, live network, or exploit reproduction."
+  },
+  "i18n_candidate": {
+    "status": "PASS",
+    "cases": 6,
+    "assertions": 1944,
+    "outcomes": [
+      {
+        "case": "saved-he-browser-en",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "saved-en-browser-he",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "browser-he",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "browser-en",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "invalid-saved-browser-he",
+        "status": "PASS",
+        "assertions": 324
+      },
+      {
+        "case": "unsupported-browser-fallback",
+        "status": "PASS",
+        "assertions": 324
+      }
+    ],
+    "source": [
+      {
+        "path": "src/i18n/en.json",
+        "sha256": "c7b3131d6204560eaf1d7866a4c46ac4a27afb03de8ed8bbf734e93ba5752021"
+      },
+      {
+        "path": "src/i18n/he.json",
+        "sha256": "5fd8578527eef10a2ed0e66886f21af0b09d1d7cc05b04577ccb37eaa9f84fcf"
+      },
+      {
+        "path": "src/i18n/index.ts",
+        "sha256": "6991ea3389971a7e4f2073d732285ea9eb0764786e87aec93c5ff4fbe495cc11"
+      },
+      {
+        "path": "src/components/Navigation.tsx",
+        "sha256": "b1e09e9a4aac8b8b55ca996a9a36b67a6710610958adc4bf16325879e52439f0"
+      }
+    ],
+    "lock_sha256": "7e56c2bf74eba2f58e05b8c25f5c100bf72302a8cbc7ec6895e73257ff180d9a",
+    "versions": {
+      "i18next": "26.7.2",
+      "react_i18next": "16.5.3",
+      "react": "19.2.3"
+    },
+    "scope": "Whole original startup module, all 153 translations in each language, interpolation, fallback, and original Navigation through actual React SSR. Controlled browser globals; no mounted browser interaction, live network, or exploit reproduction."
+  },
+  "audit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 22,
+      "dev": 264,
+      "optional": 82,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 285
+    }
+  },
+  "build_stdout": "\n> website@0.0.0 build\n> tsc -b && vite build\n\n\u001b[36mvite v7.3.8 \u001b[32mbuilding client environment for production...\u001b[36m\u001b[39m\ntransforming...\n\u001b[32m✓\u001b[39m 2144 modules transformed.\nrendering chunks...\ncomputing gzip size...\n\u001b[2mdist/\u001b[22m\u001b[32mindex.html                 \u001b[39m\u001b[1m\u001b[2m  5.87 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:   1.69 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mindex-CHFrGoOD.css  \u001b[39m\u001b[1m\u001b[2m 33.71 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:   7.22 kB\u001b[22m\n\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-CjKHPd11.js   \u001b[39m\u001b[1m\u001b[33m505.43 kB\u001b[39m\u001b[22m\u001b[2m │ gzip: 158.22 kB\u001b[22m\n\u001b[32m✓ built in 8.22s\u001b[39m\n",
+  "build_stderr": "\u001b[33m\n(!) Some chunks are larger than 500 kB after minification. Consider:\n- Using dynamic import() to code-split the application\n- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks\n- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.\u001b[39m\n"
+}

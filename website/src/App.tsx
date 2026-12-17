@@ -1,4 +1,4 @@
-import { useRef, useState, useEffect, useMemo, useCallback } from 'react';
+import { useRef, useState, useEffect, useCallback } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'framer-motion';
@@ -262,8 +262,8 @@ function App() {
   // Cinematic easing curve
   const cinematicEase = [0.16, 1, 0.3, 1] as const;
 
-  // Memoized particles for cinematic effect (reduced for performance)
-  const particles = useMemo(() =>
+  // Initialize particles once per mount so renders preserve the animation.
+  const [particles] = useState(() =>
     [...Array(20)].map((_, i) => ({
       id: i,
       size: Math.random() * 4 + 2,
@@ -274,7 +274,7 @@ function App() {
       delay: Math.random() * 8,
       yMove: -150 - Math.random() * 200,
     }))
-  , []);
+  );
 
 
   return (

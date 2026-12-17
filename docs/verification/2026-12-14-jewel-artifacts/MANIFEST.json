@@ -1,0 +1,62 @@
+{
+  "151924571344.log.gz": {
+    "bytes": 27485,
+    "sha256": "7f29e6426e9e13db2501632acd144d9bef5f870f9eff968830b3a0481b701901"
+  },
+  "151924571482.log.gz": {
+    "bytes": 27776,
+    "sha256": "38280daba64852b055f1ff6ccf90e4349724c159389a9f178b689b2d135af533"
+  },
+  "151924571591.log.gz": {
+    "bytes": 15794,
+    "sha256": "4c638d723710c7d6b3ac486d9a90e38a48e2b56e553b4c166957a902b59fe3dd"
+  },
+  "151924571696.log.gz": {
+    "bytes": 12066,
+    "sha256": "63d77969f45ba1d46a66d15479518b09748e847f015cb5ac967f5b11f651b13d"
+  },
+  "ARTIFACT-VALIDATION.json": {
+    "bytes": 9388,
+    "sha256": "368e07a6510568a90d0d7ec0ae4c6359a4dd95555156dcb6977d8b6815e6eae1"
+  },
+  "BASELINE-CI.json": {
+    "bytes": 4909,
+    "sha256": "ee1d8061010bbcbc3e8ae900c4c46ee54c8ceecb27bad13f805a924bc464c994"
+  },
+  "QUALIFICATION.json": {
+    "bytes": 946,
+    "sha256": "32d986704efe41d7c4584265aae2b8bf787f44ffedd6e2abdb173d5825e37092"
+  },
+  "README.md": {
+    "bytes": 3172,
+    "sha256": "3bf9307fa1076a6c931e919acdc68aafaac59f5554979fd5a20aee7998bd4612"
+  },
+  "icons.pom": {
+    "bytes": 1145,
+    "sha256": "3bbd041c3a0c136f1d0752745dbeaadf94b4a08eb0c035dc93150e62bcbb7498"
+  },
+  "jewel-foundation.pom": {
+    "bytes": 1832,
+    "sha256": "047db1a623eecefcc0775375eead5cb87adfc3a2531b897412b2923cbc6351a0"
+  },
+  "jewel-int-ui-standalone.pom": {
+    "bytes": 1989,
+    "sha256": "f24876015b9748ad2516bac44237c571bf949a9d7995ea73fa26993aec73b09b"
+  },
+  "jewel-markdown-core.pom": {
+    "bytes": 1977,
+    "sha256": "0a0402f555b3cf5d5cdf8ef832e7b7df5b7cd6bf8837576725890bd50b9ca038"
+  },
+  "jewel-markdown-extensions-autolink.pom": {
+    "bytes": 2031,
+    "sha256": "17e8559980e378c4349636cc1906a76e9ae487d55102b18562e4070854576301"
+  },
+  "jewel-markdown-int-ui-standalone-styling.pom": {
+    "bytes": 2061,
+    "sha256": "be4aea1e15070ee7bb9e0dcc20bd56346f38216bcf28f44be2441c54cfdf6da2"
+  },
+  "jewel-ui.pom": {
+    "bytes": 2176,
+    "sha256": "db186d5734b8d05485f6c5e39111561c7a859fd46bfa0a48409646c18efabaa3"
+  }
+}

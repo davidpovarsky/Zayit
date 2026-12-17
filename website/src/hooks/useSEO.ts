@@ -62,7 +62,7 @@ function updateMetaTag(
 }
 
 function updateLinkTag(rel: string, href: string) {
-  let element = document.querySelector(
+  const element = document.querySelector(
     `link[rel="${rel}"]`
   ) as HTMLLinkElement | null;
 
