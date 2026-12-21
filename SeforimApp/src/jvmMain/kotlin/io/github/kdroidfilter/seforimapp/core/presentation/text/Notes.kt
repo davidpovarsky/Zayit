@@ -11,18 +11,18 @@ import kotlin.math.min
 
 /**
  * Maps user [notes] (offsets stored against the original, with-diacritics text) to character
- * ranges in the displayed text. When diacritics are hidden, [originalText] is used to remap
+ * ranges in the displayed text. When some diacritics are hidden, [originalText] is used to remap
  * offsets onto the stripped text. Returned ranges are `start until end`, clamped to [displayLength].
  */
 fun noteDisplayRanges(
     notes: List<UserNote>,
     originalText: String?,
-    showDiacritics: Boolean,
+    diacritics: DiacriticsMode,
     displayLength: Int,
 ): List<IntRange> {
     if (notes.isEmpty()) return emptyList()
     val originalToStrippedMap =
-        if (!showDiacritics && originalText != null) createOriginalToStrippedMap(originalText) else null
+        if (diacritics != DiacriticsMode.All && originalText != null) createOriginalToStrippedMap(originalText, diacritics) else null
     return notes.mapNotNull { note ->
         val start =
             if (originalToStrippedMap != null) mapOriginalToStripped(note.startOffset, originalToStrippedMap) else note.startOffset
@@ -47,16 +47,7 @@ fun DrawScope.drawNoteUnderlines(
     val stroke = density // 1.dp in px
     val dash = PathEffect.dashPathEffect(floatArrayOf(2f * stroke, 3f * stroke), 0f)
     for (range in ranges) {
-        val startOffset = range.first
-        val endOffset = range.last + 1
-        if (endOffset <= startOffset || startOffset >= layout.layoutInput.text.length) continue
-        val firstLine = layout.getLineForOffset(startOffset)
-        val lastLine = layout.getLineForOffset((endOffset - 1).coerceAtLeast(startOffset))
-        for (line in firstLine..lastLine) {
-            val segStart = if (line == firstLine) startOffset else layout.getLineStart(line)
-            val segEnd = if (line == lastLine) endOffset else layout.getLineEnd(line, visibleEnd = true)
-            val x1 = layout.getHorizontalPosition(segStart, usePrimaryDirection = true)
-            val x2 = layout.getHorizontalPosition(segEnd, usePrimaryDirection = true)
+        layout.forEachRowSpan(range.first, range.last + 1) { line, _, _, x1, x2 ->
             val y = layout.getLineBottom(line) - stroke
             drawLine(
                 color = color,
@@ -66,5 +57,30 @@ fun DrawScope.drawNoteUnderlines(
                 pathEffect = dash,
             )
         }
+    }
+}
+
+/**
+ * Calls [action] for each visual row the range [start] until [end] covers, as laid out (wrapped, RTL): the row, the
+ * part of the range on it ([from] until [to]) and its horizontal positions at [from] and [to], in either order.
+ */
+inline fun TextLayoutResult.forEachRowSpan(
+    start: Int,
+    end: Int,
+    action: (row: Int, from: Int, to: Int, xFrom: Float, xTo: Float) -> Unit,
+) {
+    if (end <= start || start >= layoutInput.text.length) return
+    val firstRow = getLineForOffset(start)
+    val lastRow = getLineForOffset((end - 1).coerceAtLeast(start))
+    for (row in firstRow..lastRow) {
+        val from = if (row == firstRow) start else getLineStart(row)
+        val to = if (row == lastRow) end else getLineEnd(row, visibleEnd = true)
+        action(
+            row,
+            from,
+            to,
+            getHorizontalPosition(from, usePrimaryDirection = true),
+            getHorizontalPosition(to, usePrimaryDirection = true),
+        )
     }
 }

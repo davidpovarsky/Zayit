@@ -14,9 +14,14 @@ import io.github.kdroidfilter.seforim.htmlparser.SkiaHtmlImageBuilder
 import io.github.kdroidfilter.seforim.htmlparser.buildAnnotatedFromHtml
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.util.concurrent.ConcurrentHashMap
 
 private const val PLACEHOLDER_CHARS_PER_LINE = 72
 private const val MAX_PLACEHOLDER_LINES = 32
+
+// Up to this length the HTML is annotated in composition: parsing costs ~30-100 µs per 1000 chars, far
+// less than the frame a background build and its placeholder cost. Longer texts are built off the main thread.
+private const val SYNC_ANNOTATION_MAX_CHARS = 8_000
 
 @Stable
 internal data class LineAnnotation(
@@ -32,11 +37,15 @@ internal data class HtmlAnnotationCacheKey(
     val boldScale: Float,
     val footnoteMarkerColor: Color,
     val invertImages: Boolean,
+    // The commentators whose anchors became passages: an annotation built without them must not serve a line wanting them
+    val anchorCommentators: Set<String> = emptySet(),
 )
 
 @Stable
 internal class StableAnnotatedCache(
-    private val cache: MutableMap<HtmlAnnotationCacheKey, LineAnnotation>,
+    // Not snapshot state: composition writes into it (see rememberAsyncHtmlAnnotation), and a background
+    // prefetcher may too.
+    private val cache: MutableMap<HtmlAnnotationCacheKey, LineAnnotation> = ConcurrentHashMap(),
 ) {
     fun get(key: HtmlAnnotationCacheKey): LineAnnotation? = cache[key]
 
@@ -57,9 +66,17 @@ internal fun rememberAsyncHtmlAnnotation(
     footnoteMarkerColor: Color,
     imageColorFilter: @Composable () -> ColorFilter?,
     annotatedCache: StableAnnotatedCache,
+    anchorCommentators: Set<String> = emptySet(),
 ): LineAnnotation? {
-    val cached = annotatedCache.get(cacheKey)
     val imageContentBuilder = remember(imageColorFilter) { SkiaHtmlImageBuilder.build(imageColorFilter) }
+    val cached =
+        annotatedCache.get(cacheKey)
+            ?: if (html.length <= SYNC_ANNOTATION_MAX_CHARS) {
+                buildLineAnnotation(html, baseTextSize, boldScale, footnoteMarkerColor, imageContentBuilder, anchorCommentators)
+                    .also { annotatedCache.put(cacheKey, it) }
+            } else {
+                null
+            }
     val annotation by produceState<LineAnnotation?>(
         initialValue = cached,
         cacheKey,
@@ -78,6 +95,7 @@ internal fun rememberAsyncHtmlAnnotation(
                     boldScale = boldScale,
                     footnoteMarkerColor = footnoteMarkerColor,
                     imageContentBuilder = imageContentBuilder,
+                    anchorCommentators = anchorCommentators,
                 )
             }
         annotatedCache.put(cacheKey, built)
@@ -97,6 +115,7 @@ internal fun htmlAnnotationCacheKey(
     boldScale: Float,
     footnoteMarkerColor: Color,
     invertImages: Boolean,
+    anchorCommentators: Set<String> = emptySet(),
 ): HtmlAnnotationCacheKey =
     HtmlAnnotationCacheKey(
         itemId = lineId,
@@ -106,6 +125,7 @@ internal fun htmlAnnotationCacheKey(
         boldScale = boldScale,
         footnoteMarkerColor = footnoteMarkerColor,
         invertImages = invertImages,
+        anchorCommentators = anchorCommentators,
     )
 
 internal fun htmlAnnotationPlaceholderText(contentLength: Int): String {
@@ -126,6 +146,7 @@ internal fun buildLineAnnotation(
     boldScale: Float,
     footnoteMarkerColor: Color,
     imageContentBuilder: HtmlImageContentBuilder,
+    anchorCommentators: Set<String> = emptySet(),
 ): LineAnnotation {
     val inline = mutableMapOf<String, InlineTextContent>()
     val annotated =
@@ -136,6 +157,8 @@ internal fun buildLineAnnotation(
             footnoteMarkerColor = footnoteMarkerColor,
             inlineContent = inline,
             imageContentBuilder = imageContentBuilder,
+            // Their passages, for the commentaries a click on the text brings forward
+            anchorCommentators = anchorCommentators,
         )
     return LineAnnotation(annotated, inline.toMap())
 }

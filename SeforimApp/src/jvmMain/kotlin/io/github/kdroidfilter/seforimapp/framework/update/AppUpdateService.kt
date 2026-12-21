@@ -2,8 +2,11 @@ package io.github.kdroidfilter.seforimapp.framework.update
 
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.Stable
+import dev.nucleusframework.core.runtime.ExecutableRuntime
 import dev.nucleusframework.core.runtime.Platform
 import dev.nucleusframework.nativehttp.NativeHttpClient
+import dev.nucleusframework.store.microsoft.StoreUpdateCheck
+import dev.nucleusframework.store.microsoft.StoreUpdateState
 import dev.nucleusframework.updater.DownloadProgress
 import dev.nucleusframework.updater.NucleusUpdater
 import dev.nucleusframework.updater.UpdateInfo
@@ -23,12 +26,13 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.io.File
 import kotlin.coroutines.cancellation.CancellationException
 
 /** How an available update is surfaced to the user. */
 enum class UpdateMode {
-    /** Downloaded silently and installed on app close, no UI (Win/Mac PATCH only). */
+    /** Downloaded silently and installed on app close, no UI (PATCH only, see [resolveUpdateMode]). */
     SILENT_ON_CLOSE,
 
     /** Surfaced via the title-bar icon + dialog; requires explicit user action. */
@@ -95,18 +99,50 @@ val UpdateUiState.availableVersion: String?
 // --- Pure decision functions (no I/O) — see UpdateDecisionTest ---
 
 /**
- * PATCH (0.0.x) updates install transparently on Windows/macOS; everything else
- * (MINOR/MAJOR, any Linux, pre-release) is surfaced through the prompt UI.
+ * PATCH (0.0.x) updates install transparently on Windows/macOS, and on Linux when the install can
+ * apply them without a password ([linuxPasswordless]); everything else (MINOR/MAJOR, pre-release,
+ * Linux without the update helper) is surfaced through the prompt UI.
  */
 fun resolveUpdateMode(
     level: UpdateLevel,
     os: Platform,
-): UpdateMode =
-    if (level == UpdateLevel.PATCH && (os == Platform.Windows || os == Platform.MacOS)) {
-        UpdateMode.SILENT_ON_CLOSE
-    } else {
-        UpdateMode.PROMPT
+    linuxPasswordless: Boolean = false,
+): UpdateMode {
+    val silentCapable =
+        when (os) {
+            Platform.Windows, Platform.MacOS -> true
+            Platform.Linux -> linuxPasswordless
+            else -> false
+        }
+    return if (level == UpdateLevel.PATCH && silentCapable) UpdateMode.SILENT_ON_CLOSE else UpdateMode.PROMPT
+}
+
+/** Root-owned helper shipped by signed deb/rpm packages built with Nucleus' Linux `silentUpdate`. */
+private const val LINUX_UPDATE_HELPER = "nucleus-update-helper"
+
+/** Parents walked up from the launcher, as Nucleus does (`/usr/bin/zayit` → `/opt/Zayit/...`). */
+private const val LINUX_HELPER_SEARCH_DEPTH = 3
+
+/**
+ * True when this install carries Nucleus' passwordless update helper (signed deb/rpm), mirroring the
+ * lookup Nucleus does at install time. Pacman, AppImage and older unsigned installs return false and
+ * keep the `pkexec` password prompt.
+ */
+fun hasLinuxUpdateHelper(): Boolean {
+    val launcher =
+        ProcessHandle
+            .current()
+            .info()
+            .command()
+            .orElse(null) ?: return false
+    var dir: File? = runCatching { File(launcher).canonicalFile.parentFile }.getOrNull()
+    repeat(LINUX_HELPER_SEARCH_DEPTH) {
+        val current = dir ?: return false
+        if (File(current, LINUX_UPDATE_HELPER).isFile) return true
+        dir = current.parentFile
     }
+    return false
+}
 
 /**
  * MINOR/MAJOR app updates may raise the minimum required database version and trigger the
@@ -194,9 +230,12 @@ data class AppUpdateConfig(
  * Orchestrates the semi-automatic auto-update flow on top of Nucleus.
  *
  * Behaviour:
- * - Win/Mac PATCH → pre-download at startup, then [installPendingOnClose] silently on close.
- * - Linux PATCH → pre-download at startup, then prompt (icon + dialog) since `pkexec` needs interaction.
+ * - Win/Mac PATCH, and Linux PATCH with the passwordless helper → pre-download at startup, then
+ *   [installPendingOnClose] silently on close.
+ * - Other Linux PATCH → pre-download at startup, then prompt (icon + dialog) since `pkexec` needs interaction.
  * - Any MINOR/MAJOR → prompt; download on user action; warns about a possible ~3.5 GB DB update.
+ * - The Microsoft Store install ([storeUpdates]) → asks the Store instead of the GitHub feed, always prompts (the
+ *   Store installs behind its own dialog and Windows relaunches the app), and opens the dialog for a mandatory one.
  *
  * [checkOnStartup] is suspending (driven by the startup `LaunchedEffect`); [startDownload] launches
  * on the app-lifetime [scope] so a user-triggered download survives the dialog being closed.
@@ -206,6 +245,8 @@ class AppUpdateService(
     private val updaterProvider: () -> Updater,
     private val config: AppUpdateConfig,
     private val os: Platform,
+    private val linuxPasswordless: Boolean = false,
+    private val storeUpdates: StoreUpdates? = null,
     // App-lifetime scope so a user-triggered download keeps running after the dialog is closed.
     private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Default),
 ) {
@@ -225,6 +266,9 @@ class AppUpdateService(
         if (config.fakeState != null) return // state pre-seeded by initialFakeState()
         if (_state.value != UpdateUiState.Idle) return
         _state.value = UpdateUiState.Checking
+        storeUpdates?.let { return checkStore(it) }
+        // Building the updater reads the system trust store: not on the UI thread this startup check is called from
+        val updater = withContext(Dispatchers.IO) { updater }
         when (val result = updater.checkForUpdates()) {
             is UpdateResult.NotAvailable -> _state.value = UpdateUiState.UpToDate
             is UpdateResult.Error -> {
@@ -233,7 +277,7 @@ class AppUpdateService(
             }
             is UpdateResult.Available -> {
                 pendingInfo = result.info
-                val mode = resolveUpdateMode(result.level, os)
+                val mode = resolveUpdateMode(result.level, os, linuxPasswordless)
                 val warn = needsDbWarning(result.level)
                 infoln { "[update] available v${result.info.version} level=${result.level} mode=$mode" }
                 _state.value = UpdateUiState.Available(result.info.version, result.level, mode, warn)
@@ -271,6 +315,10 @@ class AppUpdateService(
         val current = _state.value
         if (current !is UpdateUiState.Available) return
         if (downloadJob?.isActive == true) return
+        storeUpdates?.let {
+            downloadJob = launchStoreInstall(scope, it, current)
+            return
+        }
         val info = pendingInfo ?: return
         downloadJob = launchDownload(scope, info, current.level, current.mode, current.needsDbWarning)
     }
@@ -295,7 +343,7 @@ class AppUpdateService(
                 val file = progress.file
                 if (file != null) {
                     infoln { "[update] download ready v${info.version} -> ${file.name}" }
-                    _state.value = UpdateUiState.ReadyToInstall(info.version, level, mode, warn, file)
+                    _state.value = UpdateUiState.ReadyToInstall(info.version, level, readyMode(mode, file), warn, file)
                 } else {
                     _state.value = UpdateUiState.Downloading(info.version, level, mode, warn, progress.percent.toInt())
                 }
@@ -310,6 +358,82 @@ class AppUpdateService(
         }
     }
 
+    private suspend fun checkStore(store: StoreUpdates) {
+        try {
+            when (val check = store.check()) {
+                StoreUpdateCheck.UpToDate -> _state.value = UpdateUiState.UpToDate
+                is StoreUpdateCheck.Available -> {
+                    val level = storeUpdateLevel(store.currentVersion, check.version)
+                    val version = check.version?.let(::storeSemanticVersion).orEmpty()
+                    infoln { "[update] Store has v$version level=$level mandatory=${check.isMandatory}" }
+                    val available = UpdateUiState.Available(version, level, UpdateMode.PROMPT, needsDbWarning(level))
+                    _state.value = available
+                    if (check.isMandatory) openDialog()
+                }
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (
+            @Suppress("TooGenericExceptionCaught") e: Exception,
+        ) {
+            errorln { "[update] Store check failed: ${e.message}" }
+            _state.value = UpdateUiState.Error(e.message ?: "update check failed")
+        }
+    }
+
+    private fun launchStoreInstall(
+        @StructuredScope scope: CoroutineScope,
+        store: StoreUpdates,
+        available: UpdateUiState.Available,
+    ): Job = scope.launch { installFromStore(store, available) }
+
+    /** Windows closes the app during [StoreUpdateState.Installing]; the states after it only show if it does not. */
+    private suspend fun installFromStore(
+        store: StoreUpdates,
+        available: UpdateUiState.Available,
+    ) {
+        try {
+            infoln { "[update] Store install start v${available.version}" }
+            store.install().collect { progress ->
+                _state.value =
+                    when (progress.state) {
+                        StoreUpdateState.Completed, StoreUpdateState.UpToDate -> UpdateUiState.UpToDate
+                        StoreUpdateState.Cancelled -> available
+                        else ->
+                            UpdateUiState.Downloading(
+                                available.version,
+                                available.level,
+                                available.mode,
+                                available.needsDbWarning,
+                                (progress.progress * PERCENT).toInt(),
+                            )
+                    }
+            }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (
+            @Suppress("TooGenericExceptionCaught") e: Exception,
+        ) {
+            errorln { "[update] Store install failed: ${e.message}" }
+            _state.value = UpdateUiState.Error(e.message ?: "install failed")
+        }
+    }
+
+    /**
+     * The Linux helper only installs a package whose detached `<pkg>.asc` was downloaded next to it;
+     * without it Nucleus falls back to `pkexec`, so prompt now rather than ask for a password on close.
+     */
+    private fun readyMode(
+        mode: UpdateMode,
+        file: File,
+    ): UpdateMode =
+        if (mode == UpdateMode.SILENT_ON_CLOSE && os == Platform.Linux && !File("${file.path}.asc").isFile) {
+            infoln { "[update] no detached signature for ${file.name}; prompting instead of a silent install" }
+            UpdateMode.PROMPT
+        } else {
+            mode
+        }
+
     /** Installs the ready update and relaunches the app (from the dialog button). */
     fun installAndRestart() {
         val current = _state.value
@@ -323,7 +447,7 @@ class AppUpdateService(
     }
 
     /**
-     * Called from the window close handler. If a silent (Win/Mac PATCH) update is ready, launches
+     * Called from the window close handler. If a silent PATCH update is ready, launches
      * the installer (which exits the process) and returns `true`; otherwise a no-op returning `false`.
      */
     fun installPendingOnClose(): Boolean {
@@ -349,14 +473,19 @@ class AppUpdateService(
         _dialogVisible.value = false
     }
 
-    fun isUpdateSupported(): Boolean = config.fakeState != null || updater.isUpdateSupported()
+    fun isUpdateSupported(): Boolean = config.fakeState != null || storeUpdates != null || updater.isUpdateSupported()
 
     private fun initialFakeState(): UpdateUiState? {
         val fake = config.fakeState ?: return null
         val version = config.forceVersion ?: "9.9.9"
         return when (fake) {
             "patch" ->
-                UpdateUiState.Available(version, UpdateLevel.PATCH, resolveUpdateMode(UpdateLevel.PATCH, os), false)
+                UpdateUiState.Available(
+                    version,
+                    UpdateLevel.PATCH,
+                    resolveUpdateMode(UpdateLevel.PATCH, os, linuxPasswordless),
+                    false,
+                )
             "minor" ->
                 UpdateUiState.Available(version, UpdateLevel.MINOR, UpdateMode.PROMPT, true)
             "major" ->
@@ -372,6 +501,8 @@ class AppUpdateService(
     companion object {
         const val DOWNLOAD_URL = "https://kdroidfilter.github.io/Zayit/download"
 
+        private const val PERCENT = 100
+
         private const val GITHUB_OWNER = "kdroidFilter"
         private const val GITHUB_REPO = "Zayit"
 
@@ -384,11 +515,12 @@ class AppUpdateService(
                 updaterProvider = {
                     // Releases ship several assets per platform; force the auto-update format so the
                     // feed picks the silent installer (NSIS on Windows, .zip on macOS) and not the
-                    // user-facing Rust wrapper exe / .dmg. The env override still wins when set.
+                    // user-facing Rust wrapper exe / .dmg. The env override still wins when set. The Store's
+                    // package (AppX) keeps its own type: Nucleus then reports no update support, storeUpdates has them.
                     val resolvedExecutableType =
                         config.executableType
                             ?: when (os) {
-                                Platform.Windows -> "nsis"
+                                Platform.Windows -> if (ExecutableRuntime.isAppX()) null else "nsis"
                                 Platform.MacOS -> "zip"
                                 else -> null
                             }
@@ -407,6 +539,14 @@ class AppUpdateService(
                 },
                 config = config,
                 os = os,
+                linuxPasswordless = os == Platform.Linux && hasLinuxUpdateHelper(),
+                // The Store's install, unless a feed is forced for QA
+                storeUpdates =
+                    if (os == Platform.Windows && ExecutableRuntime.isAppX() && config.feedUrl == null) {
+                        MicrosoftStoreUpdatesAdapter(dryRun = config.dryRun)
+                    } else {
+                        null
+                    },
             )
     }
 }

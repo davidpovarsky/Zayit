@@ -3,6 +3,7 @@ name: CI - Build Check
 on:
   pull_request:
     branches:
+      - dev
       - master
       - main
 
@@ -33,7 +34,28 @@ jobs:
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
       - name: Setup Nucleus
-        uses: kdroidFilter/Nucleus/.github/actions/setup-nucleus@789704a9b63c5b2a0ff4d6e1cd85711ab2e4286b
+        uses: kdroidFilter/Nucleus/.github/actions/setup-nucleus@712f1e520c73fd68e1e7514b17700e577643802c
+
+      - name: Live Activity · refresh
+        uses: davidpovarsky/github-automation/live-refresh@main
+        continue-on-error: true
+        with:
+          event: refresh
+          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
+          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
+          github_token: ${{ github.token }}
+      # The private packages (smart siddur, semantic search) are compiled when the token is there; fork and Dependabot PRs
+      # get no secrets and build the community edition (an empty variable would enable them and fail on resolution)
+      - name: Expose the private packages token
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.SEFORIM_SIDDUR_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then
+            echo "SEFORIM_SIDDUR_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+          else
+            echo "::notice::No SEFORIM_SIDDUR_TOKEN: building the community edition"
+          fi
 
       - name: Live Activity · refresh
         uses: davidpovarsky/github-automation/live-refresh@main
@@ -125,7 +147,28 @@ jobs:
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
       - name: Setup Nucleus
-        uses: kdroidFilter/Nucleus/.github/actions/setup-nucleus@789704a9b63c5b2a0ff4d6e1cd85711ab2e4286b
+        uses: kdroidFilter/Nucleus/.github/actions/setup-nucleus@712f1e520c73fd68e1e7514b17700e577643802c
+
+      - name: Live Activity · refresh
+        uses: davidpovarsky/github-automation/live-refresh@main
+        continue-on-error: true
+        with:
+          event: refresh
+          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
+          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
+          github_token: ${{ github.token }}
+      # The private packages (smart siddur, semantic search) are compiled when the token is there; fork and Dependabot PRs
+      # get no secrets and build the community edition (an empty variable would enable them and fail on resolution)
+      - name: Expose the private packages token
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.SEFORIM_SIDDUR_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then
+            echo "SEFORIM_SIDDUR_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+          else
+            echo "::notice::No SEFORIM_SIDDUR_TOKEN: building the community edition"
+          fi
 
       - name: Live Activity · refresh
         uses: davidpovarsky/github-automation/live-refresh@main
@@ -192,7 +235,7 @@ jobs:
             graalvm: true
             rust_target: x86_64-pc-windows-msvc
 
-          # Windows ARM64 (JBR - no Liberica NIK)
+          # Windows ARM64 (JVM - no native-image toolchain)
           - os: windows-11-arm
             arch: arm64
             build_task: ":SeforimApp:createReleaseDistributable :SeforimApp:packageReleaseNsis"
@@ -229,10 +272,15 @@ jobs:
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
       - name: Setup Nucleus
-        uses: kdroidFilter/Nucleus/.github/actions/setup-nucleus@789704a9b63c5b2a0ff4d6e1cd85711ab2e4286b
+        uses: kdroidFilter/Nucleus/.github/actions/setup-nucleus@712f1e520c73fd68e1e7514b17700e577643802c
+        # The Nucleus plugin provisions the GraalVM toolchain itself (Oracle GraalVM per the
+        # graalvm { toolchain { } } DSL, Liberica NIK on Intel macs); this only sets up
+        # Xcode/MSVC and caches the toolchain.
+        with:
+          graalvm: ${{ matrix.graalvm }}
+          graalvm-distribution: oracle
 
       - name: Live Activity · refresh
-        if: matrix.graalvm
         uses: davidpovarsky/github-automation/live-refresh@main
         continue-on-error: true
         with:
@@ -240,27 +288,32 @@ jobs:
           device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
-      - name: Setup GraalVM (Liberica NIK)
-        if: matrix.graalvm
-        uses: graalvm/setup-graalvm@v1
-        with:
-          java-version: '25'
-          distribution: 'liberica'
+      # The private packages (smart siddur, semantic search) are compiled when the token is there; fork and Dependabot PRs
+      # get no secrets and build the community edition (an empty variable would enable them and fail on resolution)
+      - name: Expose the private packages token
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.SEFORIM_SIDDUR_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then
+            echo "SEFORIM_SIDDUR_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+          else
+            echo "::notice::No SEFORIM_SIDDUR_TOKEN: building the community edition"
+          fi
 
+      - name: Live Activity · refresh
+        uses: davidpovarsky/github-automation/live-refresh@main
+        continue-on-error: true
+        with:
+          event: refresh
+          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
+          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
+          github_token: ${{ github.token }}
       # Build
-      - name: Live Activity · refresh
-        uses: davidpovarsky/github-automation/live-refresh@main
-        continue-on-error: true
-        with:
-          event: refresh
-          device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
-          token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
-          github_token: ${{ github.token }}
       - name: Build
         run: ./gradlew ${{ matrix.build_task }} --no-daemon
         shell: bash
 
-      # Build Rust installer for Windows
       - name: Live Activity · refresh
         if: runner.os == 'Windows'
         uses: davidpovarsky/github-automation/live-refresh@main
@@ -270,6 +323,7 @@ jobs:
           device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
+      # Build Rust installer for Windows
       - name: Install Rust toolchain
         if: runner.os == 'Windows'
         uses: dtolnay/rust-toolchain@stable
@@ -315,7 +369,6 @@ jobs:
           Move-Item "target\${{ matrix.rust_target }}\release\zayit-installer.exe" "target\${{ matrix.rust_target }}\release\$exeName"
           Write-Host "Built installer: $exeName"
 
-      # Upload Artifacts
       - name: Live Activity · refresh
         if: runner.os == 'Linux'
         uses: davidpovarsky/github-automation/live-refresh@main
@@ -325,6 +378,7 @@ jobs:
           device_id: ${{ secrets.NOTIFY_DEVICE_ID }}
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
+      # Upload Artifacts
       - name: Upload Linux .deb
         if: runner.os == 'Linux'
         uses: actions/upload-artifact@v6

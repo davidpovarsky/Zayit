@@ -55,6 +55,8 @@ import seforimapp.seforimapp.generated.resources.data_import_success
 import seforimapp.seforimapp.generated.resources.data_import_title
 import seforimapp.seforimapp.generated.resources.data_importing
 import seforimapp.seforimapp.generated.resources.data_reset_description
+import seforimapp.seforimapp.generated.resources.settings_error_reporting
+import seforimapp.seforimapp.generated.resources.settings_error_reporting_description
 import seforimapp.seforimapp.generated.resources.settings_reset_app
 import seforimapp.seforimapp.generated.resources.settings_reset_confirm_no
 import seforimapp.seforimapp.generated.resources.settings_reset_confirm_yes
@@ -77,6 +79,18 @@ fun DataSettingsScreen() {
                     .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            if (viewModel.isDriveAvailable) {
+                val driveState by viewModel.driveState.collectAsState()
+                DriveSyncCard(
+                    state = driveState,
+                    onConnect = viewModel::connectDrive,
+                    onCancelConnect = viewModel::cancelDriveConnect,
+                    onDisconnect = viewModel::disconnectDrive,
+                    onBackup = viewModel::backupToDrive,
+                    onRestore = viewModel::restoreFromDrive,
+                )
+            }
+
             DataActionCard(
                 title = Res.string.data_export_title,
                 description = Res.string.data_export_description,
@@ -104,7 +118,16 @@ fun DataSettingsScreen() {
                         // Same rationale as the export picker: keep the Tao GTK event loop free.
                         val file =
                             withContext(Dispatchers.IO) {
-                                FileKit.openFilePicker(type = FileKitType.File(extensions = listOf("db")))
+                                FileKit.openFilePicker(
+                                    type =
+                                        FileKitType.File(
+                                            extensions =
+                                                listOf(
+                                                    DataSettingsViewModel.BACKUP_EXTENSION,
+                                                    DataSettingsViewModel.LEGACY_BACKUP_EXTENSION,
+                                                ),
+                                        ),
+                                )
                             }
                         file?.let { viewModel.importFromFile(File(it.path)) }
                     }
@@ -139,6 +162,14 @@ fun DataSettingsScreen() {
             ResetCard(
                 resetDone = state.resetDone,
                 onReset = { viewModel.resetApp() },
+            )
+
+            val errorReporting by viewModel.errorReporting.collectAsState()
+            SettingCard(
+                title = Res.string.settings_error_reporting,
+                description = Res.string.settings_error_reporting_description,
+                checked = errorReporting,
+                onCheckedChange = viewModel::setErrorReporting,
             )
         }
     }
