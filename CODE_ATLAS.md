@@ -3,7 +3,7 @@
 <!-- code-atlas-live-sync-20261221 -->
 ## קטלוג חי לענף הנוכחי (`master`)
 
-- **מאגר:** `davidpovarsky/Zayit` · **ענף:** `master` · **בסיס מסונכרן:** `67795a586615` · **תאריך סנכרון:** `2026-12-21`
+- **מאגר:** `davidpovarsky/Zayit` · **ענף:** `master` · **בסיס מסונכרן:** `6fdf4e791392` · **תאריך סנכרון:** `2026-12-21`
 - **סה״כ נתיבים במעקב (אחרי ניקיון):** `743` · **תיקיות קוד:** `134`
 - **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
 - **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
