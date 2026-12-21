@@ -1,6 +1,8 @@
 name: CI - Build Check
 
 on:
+  push:
+    branches: ["upstream-sync/**"]
   pull_request:
     branches:
       - dev
@@ -179,7 +181,7 @@ jobs:
           token: ${{ secrets.NOTIFY_DEVICE_TOKEN }}
           github_token: ${{ github.token }}
       - name: Run tests with coverage
-        run: ./gradlew :SeforimApp:jvmTest :SeforimApp:koverXmlReport :SeforimApp:koverHtmlReport --no-daemon
+        run: ./gradlew :earthwidget:jvmTest :luach:jvmTest :SeforimApp:jvmTest --continue :SeforimApp:koverXmlReport :SeforimApp:koverHtmlReport --no-daemon
 
       - name: Live Activity · refresh
         if: always()
