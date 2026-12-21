@@ -1,5 +1,73 @@
 # Zayit · ספרייה למחשב
 
+<!-- code-atlas-live-sync-20261221 -->
+## קטלוג חי לענף הנוכחי (`fix/ariel-v5-website-dependencies-20261214`)
+
+- **מאגר:** `davidpovarsky/Zayit` · **ענף:** `fix/ariel-v5-website-dependencies-20261214` · **בסיס מסונכרן:** `6f82546ad718` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `774` · **תיקיות קוד:** `135`
+- **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
+- **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
+
+### עץ ברמה העליונה (fix/ariel-v5-website-dependencies-20261214)
+
+```text
+  .editorconfig
+  .github/  (9)
+  .gitignore
+  .gitmodules
+  .run/  (1)
+  AGENTS.md
+  CLAUDE.md
+  CODE_ATLAS.md
+  CONTRIBUTING.md
+  EVIDENCE_ARCHIVE.md
+  LICENSE
+  LINE_SELECTION_README.md
+  PROJECT_BOARD.md
+  README.MD
+  README_HE.md
+  SeforimApp/  (469)
+  TAB_SYSTEM_README.md
+  art/  (26)
+  build.gradle.kts
+  buildSrc/  (2)
+  cataloggen/  (3)
+  detekt.yml
+  docs/  (1)
+  earthwidget/  (29)
+  gradle/  (3)
+  gradle.properties
+  gradlew
+  gradlew.bat
+  hebrewcalendar/  (5)
+  htmlparser/  (5)
+  icons/  (66)
+  installer/  (9)
+  jewel/  (1)
+  logger/  (2)
+  navigation/  (8)
+  network/  (4)
+  pagination/  (8)
+  releasefetcher/  (6)
+  scripts/  (3)
+  settings.gradle.kts
+  texteffects/  (3)
+  website/  (91)
+```
+
+### התפלגות נתיבים (fix/ariel-v5-website-dependencies-20261214)
+
+| סוג משוער | כמות | דוגמאות |
+|---|---:|---|
+| מימוש | 327 | `SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/App.android.kt` · `SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/theme/Theme.android.kt` |
+| משאבים ונכסים | 263 | `.editorconfig` · `.gitignore` |
+| מסכים וממשק | 124 | `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AccentMarkdownView.kt` · `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AnimatedHorizontalProgressBar.kt` |
+| תיעוד | 19 | `AGENTS.md` · `CLAUDE.md` |
+| שירותים וליבה | 19 | `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightStore.kt` · `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/NoteStore.kt` |
+| בנייה וכלים | 13 | `.github/FUNDING.yml` · `.github/dependabot.yml` |
+| מודלים וחוזים | 9 | `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModels.kt` · `SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeModelsTest.kt` |
+<!-- /code-atlas-live-sync-20261221 -->
+
 [תיקיות מימוש](.github/code-atlas/MODULES.md) · [עץ מלא](.github/code-atlas/TREE.txt) · [מפתח נתיבים](.github/code-atlas/paths.tsv) · [הצהרות נבחרות](.github/code-atlas/symbols.tsv)
 
 **בחירת גרסה** · המדריך להלן מתייחס לענף ברירת המחדל `master`. לפני עריכה השוו את ענף העבודה ואת מזהה הגרסה. המפה מתעדת את מבנה הפרויקט ואינה מעניקה הרשאות כתיבה.
