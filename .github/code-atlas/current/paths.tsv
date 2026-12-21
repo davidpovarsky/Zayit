@@ -1,35 +1,48 @@
 path	size	category
 .editorconfig	1538	משאבים ונכסים
 .github/FUNDING.yml	39	בנייה וכלים
-.github/dependabot.yml	560	בנייה וכלים
-.github/workflows/ci.yaml	12879	בנייה וכלים
+.github/dependabot.yml	610	בנייה וכלים
+.github/workflows/ci.yaml	15457	בנייה וכלים
 .github/workflows/dco.yaml	1670	בנייה וכלים
-.github/workflows/deploy.yaml	17769	בנייה וכלים
+.github/workflows/deploy.yaml	26137	בנייה וכלים
 .github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
 .github/workflows/live-activity-bridge.yml	1358	בנייה וכלים
 .github/workflows/pages.yaml	3503	בנייה וכלים
-.github/workflows/update-download-count.yaml	3245	בנייה וכלים
 .gitignore	674	משאבים ונכסים
 .gitmodules	233	משאבים ונכסים
 .run/SeforimApp [run].run.xml	1556	משאבים ונכסים
 AGENTS.md	6836	תיעוד
-CLAUDE.md	12840	תיעוד
+CLAUDE.md	17125	תיעוד
 CODE_ATLAS.md	20486	תיעוד
-CONTRIBUTING.md	3093	תיעוד
-EVIDENCE_ARCHIVE.md	1744	תיעוד
-LICENSE	36318	משאבים ונכסים
+CONTRIBUTING.md	3329	תיעוד
+EVIDENCE_ARCHIVE.md	2005	תיעוד
+LICENSE	40756	משאבים ונכסים
 LINE_SELECTION_README.md	33170	תיעוד
 PROJECT_BOARD.md	1330	תיעוד
-README.MD	10582	תיעוד
-README_HE.md	11393	תיעוד
-SeforimApp/build.gradle.kts	14470	משאבים ונכסים
+README.MD	14822	תיעוד
+README_HE.md	14215	תיעוד
+SeforimApp/addons/quotelinks/disabled/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/quotelinks/InstalledQuoteLinks.kt	185	מימוש
+SeforimApp/addons/quotelinks/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/quotelinks/InstalledQuoteLinks.kt	2366	מימוש
+SeforimApp/addons/quotelinks/test/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/quotelinks/QuoteLinksAddonTest.kt	7779	בדיקות
+SeforimApp/addons/semantic/disabled/kotlin/io/github/kdroidfilter/seforimapp/features/search/semantic/InstalledSemanticSearch.kt	174	מימוש
+SeforimApp/addons/semantic/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/search/semantic/HybridSearchEngine.kt	12514	שירותים וליבה
+SeforimApp/addons/semantic/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/search/semantic/InstalledSemanticSearch.kt	656	מימוש
+SeforimApp/addons/siddur/disabled/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/InstalledSiddur.kt	145	מימוש
+SeforimApp/addons/siddur/enabled/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eSiddurScenario.kt	8277	מימוש
+SeforimApp/addons/siddur/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/InstalledSiddur.kt	833	מימוש
+SeforimApp/addons/siddur/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/SiddurScreen.kt	69184	מסכים וממשק
+SeforimApp/addons/siddur/test/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/SiddurScreenTest.kt	5351	בדיקות
+SeforimApp/build.gradle.kts	17655	משאבים ונכסים
 SeforimApp/desktopAppIcons/LinuxIcon.png	640004	משאבים ונכסים
 SeforimApp/desktopAppIcons/MacosIcon.icns	724760	משאבים ונכסים
 SeforimApp/desktopAppIcons/WindowsIcon.ico	65157	משאבים ונכסים
+SeforimApp/desktopAppIcons/appx/Square150x150Logo.png	457943	משאבים ונכסים
+SeforimApp/desktopAppIcons/appx/Wide310x150Logo.png	192262	משאבים ונכסים
 SeforimApp/detekt-baseline-commonMainSourceSet.xml	1957	משאבים ונכסים
 SeforimApp/detekt-baseline-jvmMainSourceSet.xml	30558	משאבים ונכסים
 SeforimApp/detekt-baseline-jvmTestSourceSet.xml	673	משאבים ונכסים
-SeforimApp/proguard-rules.pro	13090	משאבים ונכסים
+SeforimApp/graalvm/pgo/default.iprof	44153071	משאבים ונכסים
+SeforimApp/proguard-rules.pro	9873	משאבים ונכסים
 SeforimApp/src/androidMain/AndroidManifest.xml	808	משאבים ונכסים
 SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/App.android.kt	404	מימוש
 SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/theme/Theme.android.kt	644	מימוש
@@ -61,14 +74,17 @@ SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_dark_smal
 SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_large.jpg	999128	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_medium.jpg	281719	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/drawable/homepage_wallpaper_small.jpg	127112	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/drawable/temple_jerusalem_in_fire_large.jpg	170228	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/drawable/temple_jerusalem_in_fire_medium.jpg	71591	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/drawable/temple_jerusalem_in_fire_small.jpg	38460	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/drawable/support_app_mishkan.png	61005	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/drawable/support_app_shechita.png	65048	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/drawable/support_app_teiva.png	59210	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/drawable/zayit_logo_branch.png	13285	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/drawable/zayit_new_logo.png	686892	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/drawable/zayit_new_logo_text.png	42639	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/drawable/zayit_transparent.png	409604	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/files/ABOUT.md	3949	תיעוד
-SeforimApp/src/commonMain/composeResources/files/CONDITIONS.md	2008	תיעוד
+SeforimApp/src/commonMain/composeResources/files/ABOUT.md	4218	תיעוד
+SeforimApp/src/commonMain/composeResources/files/CONDITIONS.md	3223	תיעוד
+SeforimApp/src/commonMain/composeResources/files/temple_count.txt	2849	תיעוד
+SeforimApp/src/commonMain/composeResources/files/temple_jerusalem_in_fire.webp	4041202	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/AharoniCLM-Bold.otf	24724	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/AharoniCLM-BoldOblique.otf	30592	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/AharoniCLM-Book.otf	26324	משאבים ונכסים
@@ -93,10 +109,10 @@ SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-Bold.otf	95596	מ�
 SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-BoldOblique.otf	108376	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-Medium.otf	151340	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/FrankRuehlCLM-MediumOblique.otf	108680	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/HadasimCLM-Bold.otf	51664	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/HadasimCLM-BoldOblique.otf	54640	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/HadasimCLM-Regular.otf	47724	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/HadasimCLM-RegularOblique.otf	50996	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-Bold.otf	50424	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-BoldOblique.otf	53404	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-Regular.otf	46488	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/HadasimCLM-RegularOblique.otf	49760	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/KeterAramTsova.ttf	83648	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/KeterYG-Bold.ttf	48364	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/KeterYG-BoldOblique.ttf	49176	משאבים ונכסים
@@ -122,8 +138,8 @@ SeforimApp/src/commonMain/composeResources/font/NachlieliCLM-LightOblique.otf	74
 SeforimApp/src/commonMain/composeResources/font/OpenSans-Italic-VariableFont_wdth,wght.ttf	580280	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/OpenSans-VariableFont_wdth,wght.ttf	529700	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/RashiAmiti.ttf	34884	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/ShofarDemi-Bold.ttf	42432	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/ShofarDemi-BoldOblique.ttf	44028	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/ShofarDemi-Bold.ttf	41948	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/ShofarDemi-BoldOblique.ttf	43564	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/ShofarRegular.ttf	80464	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/ShofarRegularOblique.ttf	83348	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/SimpleCLM-Bold.ttf	367816	משאבים ונכסים
@@ -151,299 +167,670 @@ SeforimApp/src/commonMain/composeResources/font/Tinos-Regular.ttf	454852	משא�
 SeforimApp/src/commonMain/composeResources/font/YehudaCLM-Bold.otf	28888	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/YehudaCLM-Light.otf	30160	משאבים ונכסים
 SeforimApp/src/commonMain/composeResources/font/frankruhllibre.ttf	177244	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/notorashihebrew.ttf	108692	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/font/notoserifhebrew.ttf	183232	משאבים ונכסים
-SeforimApp/src/commonMain/composeResources/values/strings.xml	45344	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/notorashihebrew.ttf	108836	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/font/notoserifhebrew.ttf	183400	משאבים ונכסים
+SeforimApp/src/commonMain/composeResources/values/strings.xml	68361	משאבים ונכסים
 SeforimApp/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/catalog/CatalogPresets.kt	5910	מימוש
 SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/CategoryDisplaySettings.sq	362	משאבים ונכסים
+SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/Favorites.sq	1600	משאבים ונכסים
+SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/ShnayimMikra.sq	631	משאבים ונכסים
 SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/UserHighlights.sq	1172	משאבים ונכסים
-SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/UserNotes.sq	1468	משאבים ונכסים
-SeforimApp/src/graalvm/reachability-metadata.json	8567	משאבים ונכסים
+SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/UserNotes.sq	1541	משאבים ונכסים
+SeforimApp/src/commonMain/sqldelight/io/github/kdroidfilter/seforimapp/db/VisitHistory.sq	1625	משאבים ונכסים
+SeforimApp/src/graalvm/reachability-metadata.json	78627	משאבים ונכסים
 SeforimApp/src/jvmMain/assets/common/splash.png	500507	משאבים ונכסים
 SeforimApp/src/jvmMain/java/io/github/kdroidfilter/seforimapp/graalvm/AttributeFactorySubstitution.java	3550	מימוש
 SeforimApp/src/jvmMain/java/io/github/kdroidfilter/seforimapp/graalvm/HotspotVMOptionsSubstitution.java	1814	מימוש
-SeforimApp/src/jvmMain/java/io/github/kdroidfilter/seforimapp/graalvm/MMapDirectorySubstitution.java	2691	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSource.kt	4641	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/MainAppState.kt	1693	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightSelectionResolver.kt	4572	מימוש
+SeforimApp/src/jvmMain/java/io/github/kdroidfilter/seforimapp/graalvm/MMapDirectorySubstitution.java	2232	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsViewModel.kt	9289	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/BookErrorReport.kt	3413	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSource.kt	6455	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/MainAppState.kt	1882	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightSelectionResolver.kt	4640	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightStore.kt	5273	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/NoteStore.kt	5023	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/catalog/CatalogAccess.kt	6961	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/NoteStore.kt	5608	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/catalog/CatalogAccess.kt	7230	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/coroutines/CoroutineUtils.kt	884	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/coroutines/EfficiencyCoreDispatcher.kt	1337	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/deeplink/ContentDeepLinkHandler.kt	1921	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/deeplink/ZayitDeepLink.kt	3156	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AccentMarkdownView.kt	8294	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/deeplink/ContentDeepLinkHandler.kt	2164	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/deeplink/ZayitDeepLink.kt	3369	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2e.kt	7846	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eAuthorScenario.kt	911	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eFilamentScenario.kt	3087	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eMemoryScenario.kt	5686	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eNotesScenario.kt	1043	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2ePerf.kt	2439	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2ePinScenario.kt	1248	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eQuoteLinksScenario.kt	6341	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eReaderPerfScenario.kt	9755	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eRestoreScenario.kt	3332	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eScenario.kt	8597	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eScrollbarScenario.kt	6200	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eShiftSelectScenario.kt	16265	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eShowcaseScenario.kt	6338	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eSolarPerfScenario.kt	5714	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eTabOpenScenario.kt	5730	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eTortureScenario.kt	28962	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eWidgetsScenario.kt	769	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eWorkspaceScenario.kt	12399	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/e2e/E2eZoomScenario.kt	2274	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/favorites/FavoritesStore.kt	4924	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/history/HistoryStore.kt	6933	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/history/VisitEntryDestination.kt	796	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AccentMarkdownView.kt	10121	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ActionIcon.kt	2179	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AnimatedHorizontalProgressBar.kt	3065	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppDockMenu.kt	5758	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppJumpList.kt	6372	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppJumpList.kt	6791	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppLinuxQuicklist.kt	6414	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppNativeMenuBar.kt	11161	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppNativeMenuBar.kt	19168	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AppTextZoom.kt	1164	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/CatalogDropdown.kt	11753	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ChevronIcon.kt	1248	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/CountBadge.kt	1233	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/DesktopSwitcher.kt	16901	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/Dividers.kt	1583	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/DesktopSwitcher.kt	18561	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/Dividers.kt	1305	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/DropdownButton.kt	6155	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ExpandCollapseIcon.kt	1303	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/FindInPageBar.kt	4907	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/FavoritesPopup.kt	7867	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/FindInPageBar.kt	10765	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/HardDriveUpload.kt	2760	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/InstallerWindow.kt	7514	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/MainTitleBar.kt	4216	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ProgressBarController.kt	841	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ListPageComponents.kt	24129	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/MainTitleBar.kt	3832	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/NotesPopup.kt	5896	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/PillTextFieldStyle.kt	1177	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ProgressBarController.kt	855	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SearchToggleChip.kt	4234	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SelectableActionButtonWithTooltip.kt	9421	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SelectableActionButtonWithTooltip.kt	9448	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SelectableRow.kt	1849	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/SharedIcon.kt	1612	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TabSearchPopup.kt	20481	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TextWithLink.kt	773	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TitleBarActionButton.kt	5550	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TitleBarActionsButtonsView.kt	7851	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TitleBarActionButton.kt	5147	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TitleBarActionsButtonsView.kt	8475	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TocJumpDropdown.kt	5744	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/VerticalLateralBar.kt	6418	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/ToolsMenuButton.kt	3014	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/VerticalLateralBar.kt	5710	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/navigation/NoAnimatedComposable.kt	959	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabsContent.kt	23176	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabsView.kt	46073	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/HebrewSearch.kt	5908	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/Highlighting.kt	5418	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/Notes.kt	3110	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/ClosePinnedTabHint.kt	1863	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/PinnedTabLabel.kt	681	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabStripLayout.kt	6522	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabsContent.kt	27748	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabsView.kt	94747	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/DiacriticsMode.kt	1471	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/HebrewSearch.kt	5793	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/Highlighting.kt	4559	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/Notes.kt	3467	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/RefLinkUriHandler.kt	1775	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/AccentButtonColors.kt	3903	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/AccentColor.kt	1889	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/ClassicComponentStyling.kt	3874	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/IntUiThemes.kt	127	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/IslandsComponentStyling.kt	11293	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/ThemeStyle.kt	119	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/ThemeUtils.kt	10436	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/typography/FontCatalog.kt	21688	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/CliTerminalLauncher.kt	7433	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/ThemeUtils.kt	7663	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/typography/FontCatalog.kt	22041	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/CliTerminalLauncher.kt	7726	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/Clipboard.kt	1154	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/FormatUtils.kt	3105	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/PointerTools.kt	467	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/TouchMode.kt	1743	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/UrlOpener.kt	1626	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/WindowUtils.kt	2952	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/UrlOpener.kt	2265	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/WindowUtils.kt	4109	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/utils/WindowViewModelOwner.kt	997	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/selection/SelectionContext.kt	5280	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/settings/AppSettings.kt	21767	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/settings/CategoryDisplaySettingsStore.kt	1828	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentEvent.kt	5499	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentScreen.kt	44064	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewModel.kt	49406	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentState.kt	9230	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateManager.kt	14811	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/window/DesktopTabs.kt	4679	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/window/LayerRasterizer.kt	2084	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/window/MainAppWindow.kt	27955	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/window/TabThumbnails.kt	4095	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/window/WindowBody.kt	8415	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/selection/SelectionContext.kt	6395	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/settings/AppSettings.kt	31862	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/settings/CategoryDisplaySettingsStore.kt	2196	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/settings/Setting.kt	3269	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/shnayimmikra/ShnayimMikraStore.kt	1422	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/author/AuthorScreen.kt	22933	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentEvent.kt	7620	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentScreen.kt	45742	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewModel.kt	60460	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/quotelinks/QuoteLinksFeature.kt	1219	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/references/LineReferences.kt	10628	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/segments/CommentAnchorTargets.kt	3304	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/segments/CommentSegments.kt	2437	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentState.kt	12968	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateManager.kt	16303	שירותים וליבה
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookOpenSource.kt	339	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookTabUi.kt	2719	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/CommentatorGroup.kt	309	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/LineConnectionsSnapshot.kt	331	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/LineConnectionsSnapshot.kt	282	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/SplitDefaults.kt	922	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/StateKeys.kt	3456	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/PaneHeader.kt	4492	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/SelectionWorkarounds.kt	1807	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/SplitPanes.kt	6881	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/VerticalBars.kt	13554	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/BookContentPanel.kt	18182	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/components/CatalogRow.kt	3340	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/AsyncHtmlAnnotation.kt	4531	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BookContentView.kt	70103	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/StateKeys.kt	3729	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/PaneHeader.kt	6882	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/PaneSearch.kt	10132	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/SplitPanes.kt	6631	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/components/VerticalBars.kt	18821	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/BookContentPanel.kt	16151	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/components/CatalogRow.kt	3515	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/AsyncHtmlAnnotation.kt	5898	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BookContentView.kt	92337	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BookContentZoomInteraction.kt	219	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbView.kt	8696	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/CommentariesScrollbar.kt	7960	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/CommentatorsGrid.kt	19237	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BookSelection.kt	15984	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbActionsView.kt	22744	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbNavigator.kt	12860	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbPopup.kt	11872	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbView.kt	8693	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/CommentariesScrollbar.kt	5958	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/CommentatorsGrid.kt	20178	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ContentAwareScrollbarShell.kt	14077	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ContentScrollbar.kt	11542	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeCelestialWidgets.kt	82990	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeCelestialWidgetsViewModel.kt	1978	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeTempleCountdownWidget.kt	10899	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeView.kt	86305	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineCommentsView.kt	52744	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineTargumView.kt	44272	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ScrollbarMetrics.kt	3655	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ContentScrollbar.kt	9354	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeView.kt	85896	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineCommentsView.kt	59270	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LinePlacesView.kt	16063	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineTargumView.kt	40376	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ScrollbarMetrics.kt	6365	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/SelectionBarLogic.kt	3434	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/ShnayimMikraTargum.kt	3468	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/TargumScrollbar.kt	6543	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/booktoc/BookTocPanel.kt	11860	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/booktoc/BookTocView.kt	12265	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/categorytree/CategoryBookTreeView.kt	22116	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/categorytree/CategoryTreePanel.kt	5446	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/notes/NotesPanel.kt	23555	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/AltTocUseCase.kt	8374	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookContentUseCaseFactory.kt	2716	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CategoryDisplaySettingsUseCase.kt	3017	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentariesUseCase.kt	63822	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/ContentUseCase.kt	17420	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/NavigationUseCase.kt	6690	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookdetails/BookDetails.kt	6576	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/booktoc/BookTocPanel.kt	14938	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/booktoc/BookTocView.kt	14037	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/categorytree/CategoryBookTreeView.kt	22549	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/categorytree/CategoryTreePanel.kt	7050	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/notes/NotesPanel.kt	22818	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panes/ReaderPanes.kt	34566	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/AltTocUseCase.kt	8856	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookContentUseCaseFactory.kt	3086	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookFindMatches.kt	7570	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookTreeSearch.kt	2114	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CategoryAncestry.kt	612	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CategoryDisplaySettingsUseCase.kt	3028	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentariesUseCase.kt	58439	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/ContentUseCase.kt	18595	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/NavigationUseCase.kt	9391	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/NotesUseCase.kt	1988	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/TocUseCase.kt	6687	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabaseCleanupUseCase.kt	6311	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/PaneSearch.kt	1853	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/TocSearch.kt	6963	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/TocUseCase.kt	12361	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabaseCleanupUseCase.kt	6503	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabasePreparationUseCase.kt	2023	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabaseUpdateWindow.kt	1272	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/DatabaseUpdateWindow.kt	1254	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateDestination.kt	592	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateNavHost.kt	3069	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateProgressBarState.kt	1353	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/CompletionScreen.kt	5733	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/OfflineUpdateScreen.kt	10127	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/OnlineUpdateScreen.kt	10655	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/UpdateOptionsScreen.kt	3537	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/VersionCheckScreen.kt	4023	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/OnBoardingWindow.kt	1006	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/data/DatabaseFetcher.kt	384	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateNavHost.kt	3159	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateProgressBarState.kt	1373	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/CompletionScreen.kt	5754	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/OfflineUpdateScreen.kt	10429	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/OnlineUpdateScreen.kt	10766	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/UpdateOptionsScreen.kt	3535	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/screens/VersionCheckScreen.kt	4151	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/favorites/FavoritesScreen.kt	16792	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/history/HistoryScreen.kt	12257	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/ArrangeLayout.kt	8926	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/CellLayout.kt	7865	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/FilamentPreviews.kt	4864	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeUserLocationViewModel.kt	1965	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeWidget.kt	5786	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeWidgetsGrid.kt	29032	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeWidgetsLayout.kt	7060	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeWidgetsState.kt	10801	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/ToolWindows.kt	6446	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetCard.kt	2442	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetFrame.kt	18496	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetGallery.kt	18130	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetOptionsDialog.kt	4964	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetParts.kt	4209	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetSettings.kt	498	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/calendar/CalendarWidget.kt	2997	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/earth/EarthWidget.kt	5212	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/library/DictionaryWidget.kt	31512	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/library/LibraryWidgets.kt	16285	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LimudCycles.kt	42532	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LimudSchedules.kt	2784	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LuachData.kt	16273	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LuachWidgets.kt	34245	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/ShnayimMikraWidget.kt	17123	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/measures/MeasuresWidget.kt	19752	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/sky/SkyWidget.kt	2274	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/solarsystem/SolarSystemOptions.kt	8159	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/solarsystem/SolarSystemWidget.kt	4417	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/solarsystem/SolarSystemWindow.kt	23880	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/temple/TempleCountdownWidget.kt	24536	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/zmanim/ZmanimWidget.kt	60002	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/notes/NotesScreen.kt	5959	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/notes/OpenNotes.kt	687	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/notes/UserNotes.kt	2459	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/OnBoardingWindow.kt	1017	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/data/OnboardingProcessRepository.kt	657	שירותים וליבה
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceEvents.kt	170	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceScreen.kt	8185	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceScreen.kt	7651	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceState.kt	363	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceUseCase.kt	1705	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceUseCase.kt	1706	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceViewModel.kt	1560	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadEvents.kt	147	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadProgressDetails.kt	3404	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadScreen.kt	7812	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadState.kt	686	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadUseCase.kt	7987	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadViewModel.kt	5765	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadScreen.kt	8109	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadState.kt	801	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadUseCase.kt	6277	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadViewModel.kt	6090	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/HttpFileDownloader.kt	6015	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/BundleManifest.kt	1157	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/BundleParts.kt	5305	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractEvents.kt	223	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractScreen.kt	5684	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractScreen.kt	5784	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractState.kt	226	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractUseCase.kt	12395	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractViewModel.kt	3258	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/finish/FinishScreen.kt	3488	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/init/InitScreen.kt	2305	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/licence/LicenceScreen.kt	4341	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractUseCase.kt	12874	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractViewModel.kt	3569	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/finish/FinishScreen.kt	3507	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/init/InitScreen.kt	2405	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/licence/LicenceScreen.kt	4478	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/OnBoardingDestination.kt	1043	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/OnBoardingNavHost.kt	3809	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/ProgressBarState.kt	217	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/offline/DatabasePartsPicker.kt	2034	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/offline/OfflineFileSelectionScreen.kt	5999	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/OnBoardingNavHost.kt	3909	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/ProgressBarState.kt	216	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/offline/DatabasePartsPicker.kt	1885	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/offline/OfflineFileSelectionScreen.kt	6313	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigEvents.kt	270	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigScreen.kt	6638	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigScreen.kt	6727	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigState.kt	796	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigUseCase.kt	514	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigViewModel.kt	2496	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigViewModel.kt	2538	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationEvents.kt	216	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationScreen.kt	4636	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationScreen.kt	4736	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationState.kt	151	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/typeofinstall/TypeOfInstallationViewModel.kt	1158	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/ui/components/OnBoardingScaffold.kt	2437	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/Community.kt	142	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileEvents.kt	369	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileScreen.kt	9795	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileScreen.kt	9884	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileState.kt	317	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileUseCase.kt	270	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileViewModel.kt	2088	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/version/VersionVerificationScreen.kt	5701	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchFilter.kt	162	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeViewModel.kt	31898	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchResultScreen.kt	33781	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchResultViewModel.kt	79927	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchTabCache.kt	2037	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileViewModel.kt	2130	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/version/VersionVerificationScreen.kt	5796	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeViewModel.kt	35385	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchResultScreen.kt	60564	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchResultViewModel.kt	90361	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchTabCache.kt	1638	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/AuthorNames.kt	4668	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/BookDetailsLoader.kt	3327	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/BuildSearchTreeUseCase.kt	6008	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/CategoryNavigationUseCase.kt	3146	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ExecuteSearchUseCase.kt	2444	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/GetBreadcrumbPiecesUseCase.kt	3046	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ResultsIndexingUseCase.kt	10464	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ResultsIndexingUseCase.kt	8313	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchEntityFinder.kt	2934	מודלים וחוזים
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchKey.kt	565	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchStatePersistenceUseCase.kt	3285	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchTocUseCase.kt	8134	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindow.kt	7502	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/reference/ReferenceParser.kt	7141	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/reference/ReferenceResolver.kt	13372	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/reference/RepositoryReferenceSource.kt	2810	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/semantic/SemanticSearchFeature.kt	986	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ConditionsText.kt	1087	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindow.kt	7404	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowEvents.kt	459	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowState.kt	360	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowViewModel.kt	1224	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowState.kt	639	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowViewModel.kt	1647	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/data/DataSettingsState.kt	500	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/data/DataSettingsViewModel.kt	5805	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/data/DataSettingsViewModel.kt	6331	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateEvents.kt	361	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateSection.kt	3555	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateState.kt	933	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateViewModel.kt	4621	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsEvents.kt	490	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsState.kt	591	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsViewModel.kt	2720	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsEvents.kt	569	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsState.kt	645	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/display/DisplaySettingsViewModel.kt	2688	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsEvents.kt	504	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsState.kt	669	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsViewModel.kt	3159	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsEvents.kt	401	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsState.kt	622	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsViewModel.kt	2355	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsViewModel.kt	3204	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsEvents.kt	495	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsState.kt	703	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsViewModel.kt	2656	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/navigation/SettingsDestination.kt	620	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/navigation/SettingsNavHost.kt	2672	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/AboutSettingsScreen.kt	522	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/ConditionsSettingsScreen.kt	542	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/DataSettingsScreen.kt	10582	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/DisplaySettingsScreen.kt	14268	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/ConditionsSettingsScreen.kt	658	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/DataSettingsScreen.kt	12115	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/DisplaySettingsScreen.kt	14337	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/DriveSyncCard.kt	8748	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/FontsSettingsScreen.kt	7750	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/GeneralSettingsScreen.kt	12953	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/ProfileSettingsScreen.kt	11968	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/GeneralSettingsScreen.kt	15599	מסכים וממשק
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/ProfileSettingsScreen.kt	12025	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/SettingsComponents.kt	3080	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ui/SettingsSidebar.kt	7088	מסכים וממשק
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/update/UpdateDialog.kt	8959	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/zmanim/data/Cities.kt	11346	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabaseUtils.kt	9158	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabaseVersionManager.kt	3671	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/OpenSiddur.kt	717	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/SiddurFeature.kt	650	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/support/SupportDialog.kt	9523	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/update/UpdateDialog.kt	8861	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/zmanim/data/Cities.kt	13873	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/backup/PendingUserDataRestore.kt	2939	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/backup/UserDataBackup.kt	5600	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/crashreporting/CrashReporting.kt	4348	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/CatalogCache.kt	6738	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabasePathProvider.kt	2669	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabaseVersionManager.kt	3881	שירותים וליבה
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/PendingDbCleanup.kt	3383	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/PersistentSqliteDriver.kt	5605	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/UserSettingsDatabase.kt	497	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/desktop/DesktopManager.kt	8975	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/AppGraph.kt	2974	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/PersistentSqliteDriver.kt	6667	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/database/UserSettingsDatabase.kt	701	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/desktop/DesktopManager.kt	34843	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/desktop/DesktopSession.kt	15131	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/desktop/OpenWindow.kt	5395	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/desktop/WindowGeometry.kt	3615	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/AppGraph.kt	4569	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/AppMetroViewModelFactory.kt	883	מסכים וממשק
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/AppScope.kt	190	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/LocalAppGraph.kt	280	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/modules/AppCoreBindings.kt	8651	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/modules/OnboardingBindings.kt	2628	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/platform/PlatformInfo.kt	716	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/AcronymFrequencyCache.kt	4474	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/LuceneLookupSearchService.kt	15560	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/RepositorySnippetSourceProvider.kt	3201	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionManager.kt	9658	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModels.kt	5512	מודלים וחוזים
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/TabPersistedStateStore.kt	1365	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/AppUpdateService.kt	16087	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/DbDeltaRecoveryBootstrap.kt	2731	מימוש
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/DbDeltaUpdateService.kt	10067	שירותים וליבה
-SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/main.kt	35732	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/modules/AppCoreBindings.kt	13865	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/di/modules/OnboardingBindings.kt	3372	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/platform/PlatformInfo.kt	1994	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/AcronymFrequencyCache.kt	4618	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/LuceneLookupSearchService.kt	23306	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/RepositorySnippetSourceProvider.kt	1058	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/search/SemanticSearchEngine.kt	1454	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionManager.kt	12167	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModels.kt	10454	מודלים וחוזים
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/TabPersistedStateStore.kt	1654	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/TabThumbnailStore.kt	1946	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/AppUpdateService.kt	22557	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/DbDeltaRecoveryBootstrap.kt	2790	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/DbDeltaUpdateService.kt	10842	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/InstallInfo.kt	707	מימוש
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/update/StoreUpdates.kt	2470	שירותים וליבה
+SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/main.kt	26468	מימוש
 SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/theme/Theme.jvm.kt	1273	מימוש
+SeforimApp/src/jvmMain/resources/comment-anchors/1411.pb	1667	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1479.pb	7495	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1480.pb	4430	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1481.pb	2891	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1511.pb	4151	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1512.pb	1309	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1513.pb	1193	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1514.pb	807	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1515.pb	3574	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1516.pb	925	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1517.pb	2964	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1518.pb	5906	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1519.pb	333	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1520.pb	1999	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1521.pb	2724	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1522.pb	361	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1523.pb	7303	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1524.pb	2532	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1525.pb	450	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1526.pb	45	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1527.pb	479	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1528.pb	127	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1530.pb	143	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1531.pb	93	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1532.pb	187	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1533.pb	81	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1536.pb	409	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1538.pb	135	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1539.pb	163	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1540.pb	165	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1541.pb	71	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1542.pb	35	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1545.pb	35	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1546.pb	339	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1547.pb	510	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1548.pb	149	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1550.pb	99	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1551.pb	1579	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1553.pb	145	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1554.pb	765	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1555.pb	847	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1556.pb	135	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1557.pb	270	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1558.pb	271	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1559.pb	77	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1560.pb	35	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1561.pb	51	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1562.pb	115	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1563.pb	187	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1564.pb	93	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1566.pb	35	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1568.pb	119	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1569.pb	109	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1570.pb	203	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1571.pb	938	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1573.pb	273	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1624.pb	4219	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1625.pb	6652	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1626.pb	9189	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1627.pb	7796	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1628.pb	10869	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1630.pb	1409	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1631.pb	414	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1632.pb	243	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1633.pb	5053	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1634.pb	237	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1635.pb	31	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1636.pb	1088	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1637.pb	648	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1640.pb	123	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1641.pb	213	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1642.pb	603	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1643.pb	157	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1644.pb	741	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1646.pb	429	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1647.pb	140	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1648.pb	337	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1649.pb	441	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1650.pb	187	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1651.pb	213	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1652.pb	35	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1653.pb	61	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1654.pb	83	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1655.pb	99	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1657.pb	83	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1659.pb	846	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1692.pb	7565	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1693.pb	302	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1694.pb	2453	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1695.pb	2701	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1696.pb	13283	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1697.pb	7726	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1698.pb	3115	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1699.pb	14021	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1700.pb	8028	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1701.pb	4248	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1702.pb	9608	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1703.pb	6232	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1705.pb	938	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1706.pb	4111	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1707.pb	12421	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1708.pb	1277	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1709.pb	2723	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1710.pb	2521	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1711.pb	6103	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1712.pb	1303	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1713.pb	2641	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/1714.pb	2425	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2217.pb	26751	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2219.pb	23412	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2221.pb	82048	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2222.pb	67756	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2224.pb	47394	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2230.pb	9900	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2231.pb	62048	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2232.pb	150952	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/245.pb	44698	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/247.pb	107615	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/249.pb	3440	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/2544.pb	150699	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3062.pb	900	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3064.pb	1540	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3065.pb	1034	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3069.pb	992	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3072.pb	458	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3073.pb	836	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3074.pb	5104	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3075.pb	1704	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3076.pb	1158	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3077.pb	2770	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3078.pb	320	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3081.pb	808	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3082.pb	406	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3083.pb	2158	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3085.pb	920	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3086.pb	1284	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3087.pb	396	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3088.pb	586	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3089.pb	2448	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3090.pb	956	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3096.pb	3256	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3097.pb	1004	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3100.pb	2234	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3105.pb	2480	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3106.pb	2538	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3107.pb	2598	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3109.pb	1522	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3113.pb	2444	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3116.pb	2940	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3117.pb	1316	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3118.pb	758	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3119.pb	658	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3121.pb	622	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3124.pb	2128	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3188.pb	8986	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3200.pb	41957	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/3230.pb	8951	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/380.pb	462876	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/382.pb	504759	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/383.pb	407375	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/384.pb	226246	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/385.pb	606818	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/491.pb	42	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5077.pb	404	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5097.pb	23509	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5098.pb	439	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5105.pb	9192	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5116.pb	3274	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5120.pb	2619	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5539.pb	79921	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5696.pb	76975	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5697.pb	13571	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/5699.pb	4099	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/667.pb	823	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/668.pb	1847	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/669.pb	2065	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/670.pb	5833	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/671.pb	10441	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/672.pb	6013	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/674.pb	474	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/675.pb	672	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/676.pb	412	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/678.pb	1029	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/680.pb	792	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/681.pb	555	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/comment-anchors/7350.pb	16079	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/dockToWindow.svg	929	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/dockToWindow_dark.svg	929	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/eraser.svg	541	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/eraser_dark.svg	541	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/favorites.svg	256	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/favorites_dark.svg	256	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/heart.svg	299	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/heart_dark.svg	299	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/highlighter.svg	533	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/highlighter_dark.svg	533	משאבים ונכסים
 SeforimApp/src/jvmMain/resources/icons/lucide_text_search.svg	641	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/notes.svg	510	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/icons/notes_dark.svg	510	משאבים ונכסים
 SeforimApp/src/jvmMain/resources/icons/system_theme.svg	417	משאבים ונכסים
 SeforimApp/src/jvmMain/resources/icons/system_theme_dark.svg	417	משאבים ונכסים
+SeforimApp/src/jvmMain/resources/limud/NOTICE.txt	1667	תיעוד
+SeforimApp/src/jvmMain/resources/limud/limud.pb	57037	משאבים ונכסים
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/TestAppGraph.kt	409	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/TestAppSettings.kt	357	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/catalog/CatalogPresetsTest.kt	5724	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSourceE2ETest.kt	23875	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSourceE2ETest.kt	24113	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/CopyWithSourceTest.kt	10675	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/AnnotationStoresTest.kt	4821	שירותים וליבה
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightSelectionResolverTest.kt	5087	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightSelectionResolverTest.kt	5708	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/catalog/CatalogAccessTest.kt	4761	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/history/HistoryStoreTest.kt	1227	שירותים וליבה
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/FindFieldSyncTest.kt	824	מסכים וממשק
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/TocQuickLinkTest.kt	1694	מסכים וממשק
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/VerticalLateralBarPositionTest.kt	1488	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/PinnedTabLabelTest.kt	1245	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/tabs/TabStripLayoutTest.kt	4649	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/DiacriticsModeTest.kt	1496	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/HebrewSearchTest.kt	5627	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/text/RefLinkUriHandlerTest.kt	464	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/theme/IntUiThemesTest.kt	1616	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/typography/FontCatalogTest.kt	1956	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/selection/SelectionContextTest.kt	4768	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/window/CycledTabIndexTest.kt	952	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/selection/SelectionContextTest.kt	5062	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/settings/AppSettingsConstantsTest.kt	2446	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentEventTest.kt	5792	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentKeyboardUiTest.kt	17531	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/settings/FindInPageCommandsTest.kt	1928	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/settings/SettingTest.kt	3107	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/core/shnayimmikra/ShnayimMikraStoreTest.kt	969	שירותים וליבה
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentEventTest.kt	5820	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentKeyboardUiTest.kt	17534	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewLogicTest.kt	8270	מסכים וממשק
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewModelTest.kt	11528	מסכים וממשק
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookTocViewAutoCenterUiTest.kt	6002	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookContentViewModelTest.kt	10803	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/BookTocViewAutoCenterUiTest.kt	6005	מסכים וממשק
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/LineSelectionIntegrationTest.kt	12906	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/PostSelectLineTest.kt	14395	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/PostSelectLineTest.kt	14845	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ReaderBench.kt	9734	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/SelectionBarLogicTest.kt	7789	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ShiftClickSelectionUiTest.kt	2122	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/TestFactories.kt	2440	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateManagerPersistenceTest.kt	12444	שירותים וליבה
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/UnplacedSelectionUiTest.kt	3280	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/references/LineReferencesTest.kt	5540	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/segments/AnchorsBench.kt	8526	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/segments/CommentAnchorTargetsGen.kt	22009	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/segments/CommentSegmentsTest.kt	3810	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateManagerPersistenceTest.kt	12311	שירותים וליבה
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookContentStateTest.kt	4760	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/BookOpenSourceTest.kt	1523	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/CommentatorGroupTest.kt	2310	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/LineConnectionsSnapshotTest.kt	3049	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/LineConnectionsSnapshotTest.kt	2552	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/SelectedPassageStateTest.kt	2885	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/SplitDefaultsTest.kt	1574	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/SplitPaneInitializationTest.kt	13256	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/state/StateKeysTest.kt	5162	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbItemTest.kt	2856	מסכים וממשק
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/HomeCelestialWidgetsStateTest.kt	2529	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BookSelectionTest.kt	5638	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/BreadcrumbNavigatorTest.kt	16072	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/FreezableCenterTest.kt	2463	מסכים וממשק
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/ui/panels/bookcontent/views/LineCommentsGridLayoutTest.kt	7987	מסכים וממשק
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookContentUseCaseFactoryTest.kt	4751	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentariesUseCaseReapplyTest.kt	8202	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookFindMatchesTest.kt	5828	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/BookTreeSearchTest.kt	1667	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentariesUseCaseReapplyTest.kt	6829	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentatorGroupingIntegrationTest.kt	12070	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/CommentatorNameTest.kt	1361	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/ContentUseCaseBottomPanesTest.kt	2301	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/ContentUseCaseLineSelectionTest.kt	14517	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/PaneSearchTest.kt	3450	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/usecases/TocSearchTest.kt	4932	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateDestinationTest.kt	2339	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateProgressBarStateTest.kt	3216	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/database/update/navigation/DatabaseUpdateProgressBarStateTest.kt	2851	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/CellLayoutTest.kt	8928	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeUserLocationTest.kt	2437	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeWidgetsLayoutTest.kt	6677	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/HomeWidgetsScreenshotTest.kt	4771	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetDragTest.kt	1639	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetDragUiTest.kt	48103	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetMenuUiTest.kt	4063	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/WidgetSizesScreenshotTest.kt	9799	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/library/DictionaryWidgetTest.kt	3318	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LimudCyclesTest.kt	8421	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LimudPlacesDbTest.kt	6157	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LimudSchedulesTest.kt	906	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LimudSizeTest.kt	1977	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/LuachDataTest.kt	5275	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/luach/ShnayimMikraTest.kt	3551	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/measures/MeasuresTest.kt	3095	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/home/widgets/temple/TempleCountdownTest.kt	1902	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/OnboardingEventsTest.kt	3868	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceEventsTest.kt	607	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceStateTest.kt	2127	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceUseCaseTest.kt	2329	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/diskspace/AvailableDiskSpaceUseCaseTest.kt	2330	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadEventsTest.kt	518	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/DownloadStateTest.kt	2852	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/download/HttpFileDownloaderTest.kt	4681	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/BundlePartsTest.kt	4325	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractEventsTest.kt	564	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/extract/ExtractStateTest.kt	2201	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/OnBoardingDestinationTest.kt	3322	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/ProgressBarStateTest.kt	1605	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/navigation/ProgressBarStateTest.kt	1660	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigEventsTest.kt	1823	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigStateTest.kt	2537	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/region/RegionConfigUseCaseTest.kt	525	מימוש
@@ -453,123 +840,188 @@ SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboard
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileEventsTest.kt	2679	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileStateTest.kt	2282	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/onboarding/userprofile/UserProfileUseCaseTest.kt	493	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchFilterTest.kt	955	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeModelsTest.kt	5781	מודלים וחוזים
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchBench.kt	5513	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeModelsTest.kt	4637	מודלים וחוזים
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchShellActionsTest.kt	4685	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchTabCacheTest.kt	5232	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchUiStateTest.kt	6961	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchTabCacheTest.kt	3603	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchUiStateTest.kt	6450	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/AuthorNamesTest.kt	2983	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/AuthorScopeSearchTest.kt	4293	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/BuildSearchTreeUseCaseTest.kt	5362	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/CategoryNavigationUseCaseTest.kt	8060	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ExecuteSearchUseCaseTest.kt	5392	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/GetBreadcrumbPiecesUseCaseTest.kt	5649	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ResultsIndexingUseCaseTest.kt	10399	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/ResultsIndexingUseCaseTest.kt	8849	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchIntegrationTestBase.kt	4132	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchKeyTest.kt	483	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchStatePersistenceUseCaseTest.kt	9096	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchTocUseCaseTest.kt	12497	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsEventsTest.kt	3332	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/reference/ReferenceParserTest.kt	3582	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/reference/ReferenceResolverE2ETest.kt	3548	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/reference/ReferenceResolverTest.kt	8784	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/ConditionsTextTest.kt	875	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsEventsTest.kt	2998	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowEventsTest.kt	839	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowStateTest.kt	1078	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowViewModelTest.kt	2564	מסכים וממשק
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/SettingsWindowViewModelTest.kt	3741	מסכים וממשק
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/dbupdate/DbDeltaUpdateViewModelTest.kt	7007	מסכים וממשק
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsEventsTest.kt	3124	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/fonts/FontsSettingsStateTest.kt	2617	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsEventsTest.kt	2332	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsEventsTest.kt	2491	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/general/GeneralSettingsStateTest.kt	2133	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/settings/navigation/SettingsDestinationTest.kt	2045	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/zmanim/data/CitiesTest.kt	4487	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/zmanim/data/CitiesTest.kt	5765	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/backup/UserDataBackupTest.kt	3656	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/crashreporting/CrashReportingTest.kt	2077	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/database/DatabaseVersionManagerTest.kt	3098	שירותים וליבה
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/desktop/DesktopManagerTest.kt	6762	שירותים וליבה
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/platform/PlatformInfoTest.kt	2233	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModelsTest.kt	4730	מודלים וחוזים
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/AppUpdateServiceTest.kt	4996	שירותים וליבה
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/UpdateDecisionTest.kt	1871	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/search/BookSuggestionsE2ETest.kt	2960	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/search/TypedAsWordsOfTest.kt	1678	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModelsTest.kt	6877	מודלים וחוזים
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/session/TabThumbnailStoreTest.kt	818	שירותים וליבה
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/AppUpdateServiceTest.kt	6926	שירותים וליבה
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/StoreUpdatesTest.kt	6435	שירותים וליבה
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/UpdateDecisionTest.kt	2415	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/framework/update/UpdateFeedIntegrationTest.kt	5218	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/DesktopManagerIntegrationTest.kt	27416	שירותים וליבה
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/HebrewTextProcessingIntegrationTest.kt	15882	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/OnboardingFlowIntegrationTest.kt	13216	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/OnboardingFlowIntegrationTest.kt	13271	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SearchDomainIntegrationTest.kt	14297	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SearchHighlightingIntegrationTest.kt	18269	מימוש
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SearchHighlightingIntegrationTest.kt	18999	מימוש
 SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SessionPersistenceIntegrationTest.kt	14390	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SettingsAndDownloadStateIntegrationTest.kt	10745	מימוש
-SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/TabsViewModelIntegrationTest.kt	18906	מסכים וממשק
-TAB_SYSTEM_README.md	12343	תיעוד
-art/BOOK-SEARCH-DARK.png	200661	משאבים ונכסים
-art/BOOK-SEARCH-LIGHT.png	201884	משאבים ונכסים
-art/CLIPBOARD-DEMO-DARK.png	159543	משאבים ונכסים
-art/CLIPBOARD-DEMO-LIGHT.png	160684	משאבים ונכסים
-art/DB-SEARCH-ADVANCED-DARK.png	168829	משאבים ונכסים
-art/DB-SEARCH-ADVANCED-LIGHT.png	166857	משאבים ונכסים
-art/DB-SEARCH-SIMPLE-DARK.png	163319	משאבים ונכסים
-art/DB-SEARCH-SIMPLE-LIGHT.png	160407	משאבים ונכסים
-art/HOME-DARK.png	222997	משאבים ונכסים
-art/HOME-LIGHT.png	224061	משאבים ונכסים
+SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/integration/SettingsAndDownloadStateIntegrationTest.kt	10352	מימוש
+TAB_SYSTEM_README.md	14039	תיעוד
+UPSTREAM_FORK.md	1553	תיעוד
+art/AUTHOR-DARK.png	321585	משאבים ונכסים
+art/AUTHOR-LIGHT.png	320715	משאבים ונכסים
+art/BOOK-DETAILS-DARK.png	372833	משאבים ונכסים
+art/BOOK-DETAILS-LIGHT.png	368537	משאבים ונכסים
+art/HOME-DARK.jpg	328832	משאבים ונכסים
+art/HOME-LIGHT.jpg	337983	משאבים ונכסים
 art/HomepageWallpaper.png	8512863	משאבים ונכסים
 art/HomepageWallpaperDark.png	7064902	משאבים ונכסים
-art/INBOOK-SEARCH-DARK.png	156939	משאבים ונכסים
-art/INBOOK-SEARCH-LIGHT.png	157821	משאבים ונכסים
-art/MEKOR-DARK.png	139515	משאבים ונכסים
-art/MEKOR-LIGHT.png	140167	משאבים ונכסים
-art/PIRUSHIM-DARK.png	150031	משאבים ונכסים
-art/PIRUSHIM-LIGHT.png	150292	משאבים ונכסים
-art/PIRUSHIM-TARGUMIM-DARK.png	149282	משאבים ונכסים
-art/PIRUSHIM-TARGUMIM-LIGHT.png	150271	משאבים ונכסים
-art/TOC-BOOK-SEARCH-DARK.png	209665	משאבים ונכסים
-art/TOC-BOOK-SEARCH-LIGHT.png	211438	משאבים ונכסים
+art/MEKOR-DARK.png	380216	משאבים ונכסים
+art/MEKOR-LIGHT.png	370860	משאבים ונכסים
+art/PIRUSHIM-DARK.png	379257	משאבים ונכסים
+art/PIRUSHIM-LIGHT.png	371342	משאבים ונכסים
+art/PIRUSHIM-TARGUMIM-DARK.png	420869	משאבים ונכסים
+art/PIRUSHIM-TARGUMIM-LIGHT.png	412356	משאבים ונכסים
+art/SEARCH-DARK.png	459339	משאבים ונכסים
+art/SEARCH-LIGHT.png	462291	משאבים ונכסים
+art/SHNAYIM-MIKRA-DARK.png	313553	משאבים ונכסים
+art/SHNAYIM-MIKRA-LIGHT.png	310975	משאבים ונכסים
+art/SIDDUR-DARK.png	348875	משאבים ונכסים
+art/SIDDUR-LIGHT.png	342549	משאבים ונכסים
+art/TALMUD-DARK.png	398597	משאבים ונכסים
+art/TALMUD-LIGHT.png	392014	משאבים ונכסים
+art/TOC-DARK.png	324458	משאבים ונכסים
+art/TOC-LIGHT.png	314864	משאבים ונכסים
+art/VIDEO-EN.jpg	158896	משאבים ונכסים
+art/VIDEO-HE.jpg	130903	משאבים ונכסים
+art/WIDGETS-DARK.jpg	308556	משאבים ונכסים
+art/WIDGETS-LIGHT.jpg	324801	משאבים ונכסים
 art/ZayitNewLogo.png	750543	משאבים ונכסים
 art/button-download.png	21790	משאבים ונכסים
 art/button-koffe.png	8152	משאבים ונכסים
+art/msstore/01-home-light.png	1103442	שירותים וליבה
+art/msstore/02-talmud-commentaries-light.png	342545	שירותים וליבה
+art/msstore/03-commentaries-targum-dark.png	352607	שירותים וליבה
+art/msstore/04-search-light.png	383899	שירותים וליבה
+art/msstore/05-shnayim-mikra-light.png	285396	שירותים וליבה
+art/msstore/06-sources-light.png	332526	שירותים וליבה
+art/msstore/07-siddur-dark.png	274630	שירותים וליבה
+art/msstore/08-toc-light.png	274170	שירותים וליבה
+art/msstore/09-halacha-dark.png	317540	שירותים וליבה
+art/msstore/10-author-light.png	269566	שירותים וליבה
+art/msstore/boxart_1x1.png	671803	שירותים וליבה
+art/msstore/listing.md	10009	תיעוד
+art/msstore/poster_9x16.png	4091250	שירותים וליבה
+art/msstore/tile_300.png	90529	שירותים וליבה
 art/splash.png	500507	משאבים ונכסים
-build.gradle.kts	1627	משאבים ונכסים
-buildSrc/build.gradle.kts	91	משאבים ונכסים
-buildSrc/src/main/kotlin/io/github/kdroidfilter/buildsrc/Versioning.kt	3077	מימוש
+backup-drive/build.gradle.kts	725	משאבים ונכסים
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/DriveAccountStore.kt	3957	שירותים וליבה
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/DriveFilesApi.kt	5290	שירותים וליבה
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/DriveSyncConfig.kt	1278	מימוש
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/GoogleDriveDestination.kt	2413	מימוש
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/GoogleDriveSync.kt	16014	מימוש
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/GoogleOAuthClient.kt	4904	שירותים וליבה
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/LoopbackCodeReceiver.kt	4060	מימוש
+backup-drive/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/Pkce.kt	670	מימוש
+backup-drive/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/DriveAccountStoreTest.kt	1014	שירותים וליבה
+backup-drive/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/GoogleDriveDestinationTest.kt	3130	מימוש
+backup-drive/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/LoopbackCodeReceiverTest.kt	2526	מימוש
+backup-drive/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/backup/drive/QuitBackupTest.kt	3554	מימוש
+backup/build.gradle.kts	436	משאבים ונכסים
+backup/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/BackupDestination.kt	792	מימוש
+backup/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/BackupManager.kt	1364	שירותים וליבה
+backup/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/BackupSource.kt	909	מימוש
+backup/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/backup/Files.kt	855	מימוש
+backup/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/backup/BackupManagerTest.kt	1770	שירותים וליבה
+backup/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/backup/FilesTest.kt	987	מימוש
+build.gradle.kts	1668	משאבים ונכסים
+buildSrc/build.gradle.kts	190	משאבים ונכסים
+buildSrc/settings.gradle.kts	154	משאבים ונכסים
+buildSrc/src/main/kotlin/io/github/kdroidfilter/buildsrc/ComposePatches.kt	3193	מימוש
+buildSrc/src/main/kotlin/io/github/kdroidfilter/buildsrc/PlacedSubtreePatch.kt	5285	מימוש
+buildSrc/src/main/kotlin/io/github/kdroidfilter/buildsrc/SelectionPinPatch.kt	3964	מימוש
+buildSrc/src/main/kotlin/io/github/kdroidfilter/buildsrc/Versioning.kt	3685	מימוש
 cataloggen/build.gradle.kts	1751	משאבים ונכסים
 cataloggen/detekt-baseline.xml	615	משאבים ונכסים
 cataloggen/src/main/kotlin/io/github/kdroidfilter/seforimapp/cataloggen/Generate.kt	29434	מימוש
 detekt.yml	3737	בנייה וכלים
-earthwidget/build.gradle.kts	1007	משאבים ונכסים
-earthwidget/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/GpuSceneRendererFactory.android.kt	121	מימוש
-earthwidget/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PlatformImageBitmapFactory.android.kt	1675	מימוש
-earthwidget/src/commonMain/composeResources/drawable/earthmap.jpg	24771	משאבים ונכסים
+earthwidget/build.gradle.kts	1065	משאבים ונכסים
 earthwidget/src/commonMain/composeResources/drawable/moonmap.jpg	14241	משאבים ונכסים
-earthwidget/src/commonMain/composeResources/values/strings.xml	3129	משאבים ונכסים
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthEphemeris.kt	8925	מימוש
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingConstants.kt	8018	מימוש
+earthwidget/src/commonMain/composeResources/files/CREDITS.md	612	תיעוד
+earthwidget/src/commonMain/composeResources/files/earth.glb	963764	משאבים ונכסים
+earthwidget/src/commonMain/composeResources/files/earth_lite.glb	261684	משאבים ונכסים
+earthwidget/src/commonMain/composeResources/files/moon.glb	543092	משאבים ונכסים
+earthwidget/src/commonMain/composeResources/files/moon_lite.glb	235372	משאבים ונכסים
+earthwidget/src/commonMain/composeResources/files/stars.csv	13339	משאבים ונכסים
+earthwidget/src/commonMain/composeResources/files/sun.glb	540356	משאבים ונכסים
+earthwidget/src/commonMain/composeResources/files/sun_lite.glb	126976	משאבים ונכסים
+earthwidget/src/commonMain/composeResources/values/strings.xml	3385	משאבים ונכסים
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthEphemeris.kt	9224	מימוש
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthFilamentScene.kt	38577	מימוש
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingConstants.kt	8317	מימוש
 earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingGeometry.kt	7179	מימוש
 earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingMath.kt	3087	מימוש
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingTypes.kt	3969	מודלים וחוזים
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthTextureSphereRenderer.kt	63610	מימוש
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetRenderer.kt	7538	מימוש
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetView.kt	25065	מסכים וממשק
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthRenderingTypes.kt	3251	מודלים וחוזים
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetView.kt	22302	מסכים וממשק
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/FrameSync.kt	1654	מימוש
 earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/KiddushLevanaData.kt	1666	מימוש
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PixelBufferPool.kt	4693	מימוש
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PlatformImageBitmapFactory.kt	995	מימוש
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SkyAtmosphere.kt	10044	מימוש
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SkyScene.kt	5239	מימוש
 earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SolarPositionCalculator.kt	9553	מימוש
-earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/StarfieldCache.kt	5236	מימוש
-earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaderPipeline.kt	4025	מימוש
-earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaderRenderer.kt	30293	מימוש
-earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaders.kt	5657	מימוש
-earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetZmanimView.kt	54576	מסכים וממשק
-earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/GpuSceneRendererFactory.jvm.kt	849	מימוש
-earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/PlatformImageBitmapFactory.jvm.kt	2876	מימוש
-earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/ROZmanimCalendar.kt	13741	מימוש
-earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthShaderPipelineTest.kt	347	מימוש
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SolarSystemScene.kt	25306	מימוש
+earthwidget/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/WidgetLoader.kt	1874	מימוש
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/EarthWidgetZmanimView.kt	53285	מסכים וממשק
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/OrbitCamera.kt	9053	מימוש
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SkyShaders.kt	13178	מימוש
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SkyWidgetView.kt	28192	מסכים וממשק
+earthwidget/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SolarSystemWidgetView.kt	40674	מסכים וממשק
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/HebrewDayCacheTest.kt	1073	מימוש
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/HebrewYearEventsTest.kt	2069	מימוש
 earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/KiddushLevanaOrbitAlignmentTest.kt	933	מימוש
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/KiddushLevanaWindowTest.kt	1156	מימוש
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SceneFrameTest.kt	3853	מימוש
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SkySceneTest.kt	1349	מימוש
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SkyWidgetPreview.kt	4049	מסכים וממשק
 earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SolarPositionCalculatorTest.kt	2645	מימוש
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/SolarWidgetPreview.kt	4238	מסכים וממשק
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/TubeMeshTest.kt	6993	מימוש
+earthwidget/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/earthwidget/ZmanimTimesTest.kt	3239	מימוש
 gradle.properties	333	משאבים ונכסים
-gradle/libs.versions.toml	13381	בנייה וכלים
-gradle/wrapper/gradle-wrapper.jar	43453	משאבים ונכסים
+gradle/libs.versions.toml	14577	בנייה וכלים
+gradle/wrapper/gradle-wrapper.jar	48966	משאבים ונכסים
 gradle/wrapper/gradle-wrapper.properties	252	משאבים ונכסים
-gradlew	8692	משאבים ונכסים
-gradlew.bat	2826	משאבים ונכסים
-hebrewcalendar/build.gradle.kts	714	משאבים ונכסים
-hebrewcalendar/src/commonMain/composeResources/values/strings.xml	345	משאבים ונכסים
-hebrewcalendar/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/hebrewcalendar/HebrewCalendarPicker.kt	20275	מימוש
-hebrewcalendar/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/hebrewcalendar/HebrewCalendarTypes.kt	696	מודלים וחוזים
-hebrewcalendar/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/hebrewcalendar/HebrewCalendarUtils.kt	3518	מימוש
+gradlew	8654	משאבים ונכסים
+gradlew.bat	2896	משאבים ונכסים
 htmlparser/build.gradle.kts	721	משאבים ונכסים
-htmlparser/src/commonMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlCompose.kt	6988	מימוש
-htmlparser/src/commonMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlParser.kt	13104	מימוש
-htmlparser/src/commonTest/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlParserTest.kt	5030	מימוש
-htmlparser/src/jvmMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/SkiaHtmlImageBuilder.kt	3549	מימוש
+htmlparser/src/commonMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlCompose.kt	10692	מימוש
+htmlparser/src/commonMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlParser.kt	16091	מימוש
+htmlparser/src/commonTest/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlParserTest.kt	9347	מימוש
+htmlparser/src/jvmMain/kotlin/io/github/kdroidfilter/seforim/htmlparser/SkiaHtmlImageBuilder.kt	4370	מימוש
+htmlparser/src/jvmTest/kotlin/io/github/kdroidfilter/seforim/htmlparser/HtmlParseBench.kt	1650	מימוש
 icons/build.gradle.kts	594	משאבים ונכסים
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/AlignBottom.kt	2102	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/AlignEnd.kt	1639	מימוש
@@ -624,6 +1076,7 @@ icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/NotebookPen.
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Print.kt	3589	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/RadixFontRoman.kt	3438	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/References.kt	5215	מימוש
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Share.kt	2098	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Speed.kt	3138	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TabClose.kt	3087	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TabCloseRight.kt	3359	מימוש
@@ -634,6 +1087,7 @@ icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Telescope.kt
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/TextDiacritics.kt	2033	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Timer.kt	2894	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/Unarchive.kt	2977	מימוש
+icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/WritingHand.kt	2550	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ZoomIn.kt	2400	מימוש
 icons/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/icons/ZoomOut.kt	1991	מימוש
 installer/.gitignore	116	משאבים ונכסים
@@ -645,100 +1099,130 @@ installer/build.rs	466	מימוש
 installer/resources/app.manifest	769	משאבים ונכסים
 installer/resources/app.rc	173	משאבים ונכסים
 installer/src/main.rs	19276	מימוש
-jewel/build.gradle.kts	1242	משאבים ונכסים
+jewel/build.gradle.kts	1343	משאבים ונכסים
 logger/build.gradle.kts	374	משאבים ונכסים
 logger/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/logger/Logger.kt	3770	מימוש
+luach/build.gradle.kts	870	משאבים ונכסים
+luach/src/commonMain/composeResources/values/strings.xml	351	משאבים ונכסים
+luach/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/luach/LuachMonth.kt	15305	מימוש
+luach/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/luach/LuachPopup.kt	5158	מימוש
+luach/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/luach/CalendarMonthTest.kt	2416	מימוש
 navigation/build.gradle.kts	931	משאבים ונכסים
 navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/desktop/VirtualDesktop.kt	229	מימוש
 navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/navigation/NavigationAnimations.jvm.kt	1138	מימוש
-navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabTitleUpdateManager.kt	1448	שירותים וליבה
-navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsDestination.kt	693	מימוש
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/SearchScope.kt	969	מימוש
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabTitleUpdateManager.kt	1768	שירותים וליבה
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsDestination.kt	2502	מימוש
 navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsEvents.kt	651	מימוש
-navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsState.kt	386	מימוש
-navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsViewModel.kt	14172	מסכים וממשק
+navigation/src/commonMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsState.kt	655	מימוש
 network/build.gradle.kts	726	משאבים ונכסים
-network/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/network/HttpsConnectionFactory.kt	1617	מימוש
+network/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/network/HttpsConnectionFactory.kt	1645	מימוש
 network/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/network/KtorConfig.kt	980	מימוש
 network/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/network/TrustedRootsSSL.kt	600	מימוש
 pagination/build.gradle.kts	890	משאבים ונכסים
 pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/CommentsForLineOrTocPagingSource.kt	3143	מימוש
 pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/LineCommentsPagingSource.kt	1782	מימוש
 pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/LineTargumPagingSource.kt	2561	מימוש
-pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/LinesPagingSource.kt	6316	מימוש
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/LinesPagingSource.kt	7097	מימוש
 pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/MultiLineCommentsPagingSource.kt	1787	מימוש
 pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/MultiLineLinksPagingSource.kt	2311	מימוש
-pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/PagingDefaults.kt	1661	מימוש
-releasefetcher/build.gradle.kts	563	משאבים ונכסים
-releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/GitHubReleaseFetcher.kt	1496	מימוש
-releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Asset.kt	487	מודלים וחוזים
+pagination/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/pagination/PagingDefaults.kt	1867	מימוש
+releasefetcher/build.gradle.kts	515	משאבים ונכסים
+releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/GitHubReleaseFetcher.kt	1351	מימוש
+releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Asset.kt	623	מודלים וחוזים
 releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Author.kt	681	מודלים וחוזים
 releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Release.kt	666	מודלים וחוזים
 releasefetcher/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/releasefetcher/github/model/Uploader.kt	683	מודלים וחוזים
+scripts/fonts/fix_noto_meteg.py	3885	מימוש
+scripts/fonts/fix_paseq.py	4018	מימוש
 scripts/throttled-feed-server.py	1686	מימוש
 scripts/update-e2e-feed.sh	2232	מימוש
 scripts/validate-project-board.sh	500	מימוש
-settings.gradle.kts	1729	משאבים ונכסים
-texteffects/build.gradle.kts	356	משאבים ונכסים
+settings.gradle.kts	6799	משאבים ונכסים
+texteffects/build.gradle.kts	456	משאבים ונכסים
 texteffects/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/texteffects/TypewriterPlaceholder.kt	4315	מימוש
 texteffects/src/commonMain/kotlin/io/github/kdroidfilter/seforimapp/texteffects/TypingText.kt	3254	מימוש
+texteffects/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/texteffects/TextZoom.kt	11132	מימוש
 website/.gitignore	253	משאבים ונכסים
-website/CLAUDE.md	3283	תיעוד
+website/CLAUDE.md	4568	תיעוד
 website/README.md	2555	תיעוד
 website/eslint.config.js	616	מימוש
-website/index.html	5769	משאבים ונכסים
-website/package-lock.json	140037	משאבים ונכסים
-website/package.json	932	בנייה וכלים
+website/index.html	1122	משאבים ונכסים
+website/package-lock.json	158186	משאבים ונכסים
+website/package.json	1045	בנייה וכלים
+website/public/404.html	719	משאבים ונכסים
 website/public/apple-touch-icon.png	50887	משאבים ונכסים
-website/public/art/BOOK-SEARCH-DARK.png	200661	משאבים ונכסים
-website/public/art/BOOK-SEARCH-LIGHT.png	201884	משאבים ונכסים
-website/public/art/CLIPBOARD-DEMO-DARK.png	159543	משאבים ונכסים
-website/public/art/CLIPBOARD-DEMO-LIGHT.png	160684	משאבים ונכסים
-website/public/art/DB-SEARCH-ADVANCED-DARK.png	168829	משאבים ונכסים
-website/public/art/DB-SEARCH-ADVANCED-LIGHT.png	166857	משאבים ונכסים
-website/public/art/DB-SEARCH-SIMPLE-DARK.png	163319	משאבים ונכסים
-website/public/art/DB-SEARCH-SIMPLE-LIGHT.png	160407	משאבים ונכסים
-website/public/art/HOME-DARK.png	222997	משאבים ונכסים
-website/public/art/HOME-LIGHT.png	224061	משאבים ונכסים
-website/public/art/INBOOK-SEARCH-DARK.png	156939	משאבים ונכסים
-website/public/art/INBOOK-SEARCH-LIGHT.png	157821	משאבים ונכסים
-website/public/art/MEKOR-DARK.png	139515	משאבים ונכסים
-website/public/art/MEKOR-LIGHT.png	140167	משאבים ונכסים
-website/public/art/PIRUSHIM-DARK.png	150031	משאבים ונכסים
-website/public/art/PIRUSHIM-LIGHT.png	150292	משאבים ונכסים
-website/public/art/PIRUSHIM-TARGUMIM-DARK.png	149282	משאבים ונכסים
-website/public/art/PIRUSHIM-TARGUMIM-LIGHT.png	150271	משאבים ונכסים
-website/public/art/TOC-BOOK-SEARCH-DARK.png	209665	משאבים ונכסים
-website/public/art/TOC-BOOK-SEARCH-LIGHT.png	211438	משאבים ונכסים
+website/public/art/AUTHOR-DARK.png	321585	משאבים ונכסים
+website/public/art/AUTHOR-LIGHT.png	320715	משאבים ונכסים
+website/public/art/BOOK-DETAILS-DARK.png	372833	משאבים ונכסים
+website/public/art/BOOK-DETAILS-LIGHT.png	368537	משאבים ונכסים
+website/public/art/HOME-DARK.jpg	328832	משאבים ונכסים
+website/public/art/HOME-LIGHT.jpg	337983	משאבים ונכסים
+website/public/art/MEKOR-DARK.png	380216	משאבים ונכסים
+website/public/art/MEKOR-LIGHT.png	370860	משאבים ונכסים
+website/public/art/PIRUSHIM-DARK.png	379257	משאבים ונכסים
+website/public/art/PIRUSHIM-LIGHT.png	371342	משאבים ונכסים
+website/public/art/PIRUSHIM-TARGUMIM-DARK.png	420869	משאבים ונכסים
+website/public/art/PIRUSHIM-TARGUMIM-LIGHT.png	412356	משאבים ונכסים
+website/public/art/SEARCH-DARK.png	459339	משאבים ונכסים
+website/public/art/SEARCH-LIGHT.png	462291	משאבים ונכסים
+website/public/art/SHNAYIM-MIKRA-DARK.png	313553	משאבים ונכסים
+website/public/art/SHNAYIM-MIKRA-LIGHT.png	310975	משאבים ונכסים
+website/public/art/SIDDUR-DARK.png	348875	משאבים ונכסים
+website/public/art/SIDDUR-LIGHT.png	342549	משאבים ונכסים
+website/public/art/TALMUD-DARK.png	398597	משאבים ונכסים
+website/public/art/TALMUD-LIGHT.png	392014	משאבים ונכסים
+website/public/art/TOC-DARK.png	324458	משאבים ונכסים
+website/public/art/TOC-LIGHT.png	314864	משאבים ונכסים
+website/public/art/WIDGETS-DARK.jpg	308556	משאבים ונכסים
+website/public/art/WIDGETS-LIGHT.jpg	324801	משאבים ונכסים
 website/public/art/button-download.png	21790	משאבים ונכסים
 website/public/art/button-koffe.png	8152	משאבים ונכסים
+website/public/art/og-image.jpg	36080	משאבים ונכסים
 website/public/art/splash.png	500507	משאבים ונכסים
-website/public/download-count.json	54	משאבים ונכסים
-website/public/download/index.html	233	משאבים ונכסים
 website/public/download/launch.linux	4577	משאבים ונכסים
 website/public/download/launch.mac	3215	משאבים ונכסים
+website/public/ed2067e9e4044cedb3748de8c8d8a2a0.txt	32	תיעוד
 website/public/favicon-96x96.png	16988	משאבים ונכסים
 website/public/favicon.ico	15086	משאבים ונכסים
 website/public/favicon.svg	853716	משאבים ונכסים
 website/public/humans.txt	372	תיעוד
 website/public/icon.png	24424	משאבים ונכסים
-website/public/manifest.json	1443	משאבים ונכסים
-website/public/robots.txt	341	תיעוד
-website/public/sitemap.xml	1202	משאבים ונכסים
-website/src/App.tsx	36532	מימוש
+website/public/manifest.json	1195	משאבים ונכסים
+website/public/open.html	964	משאבים ונכסים
+website/public/privacy.html	9734	משאבים ונכסים
+website/public/robots.txt	66	תיעוד
+website/public/shechita/privacy.html	4717	משאבים ונכסים
+website/public/shechita/support.html	2972	משאבים ונכסים
+website/public/tavnit/privacy.html	4331	משאבים ונכסים
+website/public/tavnit/support.html	2928	משאבים ונכסים
+website/public/teiva/privacy.html	4555	משאבים ונכסים
+website/public/teiva/support.html	3064	משאבים ונכסים
+website/scripts/prerender.mjs	2707	מימוש
+website/src/App.tsx	40058	מימוש
+website/src/Root.tsx	1197	מימוש
 website/src/components/CrystalParticles.tsx	4213	מסכים וממשק
 website/src/components/CrystalParticlesGL.tsx	7734	מסכים וממשק
-website/src/components/ImageComparison.tsx	6268	מסכים וממשק
-website/src/components/Navigation.tsx	11993	מסכים וממשק
-website/src/contexts/ThemeContext.tsx	2303	מימוש
-website/src/hooks/useSEO.ts	3434	מימוש
-website/src/hooks/useTheme.ts	1713	מימוש
-website/src/i18n/en.json	9891	משאבים ונכסים
-website/src/i18n/he.json	12142	משאבים ונכסים
-website/src/i18n/index.ts	1217	מימוש
-website/src/index.css	18738	משאבים ונכסים
-website/src/main.tsx	810	מימוש
-website/src/pages/DownloadPage.tsx	50492	מימוש
+website/src/components/ImageComparison.tsx	7333	מסכים וממשק
+website/src/components/Navigation.tsx	14046	מסכים וממשק
+website/src/components/SiteFooter.tsx	2149	מסכים וממשק
+website/src/components/VideoEmbed.tsx	2208	מסכים וממשק
+website/src/contexts/ThemeContext.tsx	2093	מימוש
+website/src/entry-server.tsx	921	מימוש
+website/src/hooks/useDownloadCount.ts	1284	מימוש
+website/src/hooks/useSEO.ts	1442	מימוש
+website/src/i18n/en.json	10522	משאבים ונכסים
+website/src/i18n/he.json	13065	משאבים ונכסים
+website/src/i18n/index.ts	1155	מימוש
+website/src/index.css	8856	משאבים ונכסים
+website/src/main.tsx	1569	מימוש
+website/src/motion.ts	927	מימוש
+website/src/pages/DownloadPage.tsx	18850	מימוש
+website/src/seo.ts	4722	מימוש
 website/tsconfig.app.json	732	משאבים ונכסים
 website/tsconfig.json	119	משאבים ונכסים
 website/tsconfig.node.json	653	משאבים ונכסים
-website/vite.config.ts	205	מימוש
+website/vite.config.ts	765	מימוש
+widgetprocessor/build.gradle.kts	81	משאבים ונכסים
+widgetprocessor/src/main/kotlin/io/github/kdroidfilter/seforimapp/widgetprocessor/HomeWidgetProcessorProvider.kt	2582	שירותים וליבה
+widgetprocessor/src/main/resources/META-INF/services/com.google.devtools.ksp.processing.SymbolProcessorProvider	78	שירותים וליבה

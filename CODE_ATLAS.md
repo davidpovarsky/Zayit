@@ -1,18 +1,18 @@
 # Zayit · ספרייה למחשב
 
 <!-- code-atlas-live-sync-20261221 -->
-## קטלוג חי לענף הנוכחי (`master`)
+## קטלוג חי לענף הנוכחי (`upstream-sync/Zayit-20261222`)
 
-- **מאגר:** `davidpovarsky/Zayit` · **ענף:** `master` · **בסיס מסונכרן:** `6fdf4e791392` · **תאריך סנכרון:** `2026-12-21`
-- **סה״כ נתיבים במעקב (אחרי ניקיון):** `743` · **תיקיות קוד:** `134`
+- **מאגר:** `davidpovarsky/Zayit` · **ענף:** `upstream-sync/Zayit-20261222` · **בסיס מסונכרן:** `fc40c1177d54` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `1,227` · **תיקיות קוד:** `200`
 - **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
 - **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
 
-### עץ ברמה העליונה (master)
+### עץ ברמה העליונה (upstream-sync/Zayit-20261222)
 
 ```text
   .editorconfig
-  .github/  (9)
+  .github/  (8)
   .gitignore
   .gitmodules
   .run/  (1)
@@ -26,45 +26,50 @@
   PROJECT_BOARD.md
   README.MD
   README_HE.md
-  SeforimApp/  (469)
+  SeforimApp/  (869)
   TAB_SYSTEM_README.md
-  art/  (26)
+  UPSTREAM_FORK.md
+  art/  (46)
+  backup/  (7)
+  backup-drive/  (13)
   build.gradle.kts
-  buildSrc/  (2)
+  buildSrc/  (6)
   cataloggen/  (3)
   detekt.yml
-  earthwidget/  (29)
+  earthwidget/  (41)
   gradle/  (3)
   gradle.properties
   gradlew
   gradlew.bat
-  hebrewcalendar/  (5)
-  htmlparser/  (5)
-  icons/  (66)
+  htmlparser/  (6)
+  icons/  (68)
   installer/  (9)
   jewel/  (1)
   logger/  (2)
+  luach/  (5)
   navigation/  (8)
   network/  (4)
   pagination/  (8)
   releasefetcher/  (6)
-  scripts/  (3)
+  scripts/  (5)
   settings.gradle.kts
-  texteffects/  (3)
-  website/  (61)
+  texteffects/  (4)
+  website/  (80)
+  widgetprocessor/  (3)
 ```
 
-### התפלגות נתיבים (master)
+### התפלגות נתיבים (upstream-sync/Zayit-20261222)
 
 | סוג משוער | כמות | דוגמאות |
 |---|---:|---|
-| מימוש | 325 | `SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/App.android.kt` · `SeforimApp/src/androidMain/kotlin/io/github/kdroidfilter/seforimapp/theme/Theme.android.kt` |
-| משאבים ונכסים | 240 | `.editorconfig` · `.gitignore` |
-| מסכים וממשק | 120 | `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AccentMarkdownView.kt` · `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/presentation/components/AnimatedHorizontalProgressBar.kt` |
-| שירותים וליבה | 19 | `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightStore.kt` · `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/NoteStore.kt` |
-| תיעוד | 17 | `AGENTS.md` · `CLAUDE.md` |
-| בנייה וכלים | 13 | `.github/FUNDING.yml` · `.github/dependabot.yml` |
-| מודלים וחוזים | 9 | `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModels.kt` · `SeforimApp/src/jvmTest/kotlin/io/github/kdroidfilter/seforimapp/features/search/SearchHomeModelsTest.kt` |
+| מימוש | 502 | `SeforimApp/addons/quotelinks/disabled/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/quotelinks/InstalledQuoteLinks.kt` · `SeforimApp/addons/quotelinks/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/quotelinks/InstalledQuoteLinks.kt` |
+| משאבים ונכסים | 474 | `.editorconfig` · `.gitignore` |
+| מסכים וממשק | 150 | `SeforimApp/addons/siddur/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/SiddurScreen.kt` · `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforim/tabs/TabsViewModel.kt` |
+| שירותים וליבה | 55 | `SeforimApp/addons/semantic/enabled/kotlin/io/github/kdroidfilter/seforimapp/features/search/semantic/HybridSearchEngine.kt` · `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/core/annotations/HighlightStore.kt` |
+| תיעוד | 23 | `AGENTS.md` · `CLAUDE.md` |
+| בנייה וכלים | 12 | `.github/FUNDING.yml` · `.github/dependabot.yml` |
+| מודלים וחוזים | 9 | `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/features/search/domain/SearchEntityFinder.kt` · `SeforimApp/src/jvmMain/kotlin/io/github/kdroidfilter/seforimapp/framework/session/SessionModels.kt` |
+| בדיקות | 2 | `SeforimApp/addons/quotelinks/test/kotlin/io/github/kdroidfilter/seforimapp/features/bookcontent/quotelinks/QuoteLinksAddonTest.kt` · `SeforimApp/addons/siddur/test/kotlin/io/github/kdroidfilter/seforimapp/features/siddur/SiddurScreenTest.kt` |
 <!-- /code-atlas-live-sync-20261221 -->
 
 [תיקיות מימוש](.github/code-atlas/MODULES.md) · [עץ מלא](.github/code-atlas/TREE.txt) · [מפתח נתיבים](.github/code-atlas/paths.tsv) · [הצהרות נבחרות](.github/code-atlas/symbols.tsv)
