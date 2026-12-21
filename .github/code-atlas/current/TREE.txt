@@ -1,0 +1,93 @@
+# Zayit · master · 67795a5866 · 743 tracked paths (synced 2026-12-21)
+
+.editorconfig
+.github/  (9)
+  .github/workflows/  (7)
+.gitignore
+.gitmodules
+.run/  (1)
+AGENTS.md
+CLAUDE.md
+CODE_ATLAS.md
+CONTRIBUTING.md
+EVIDENCE_ARCHIVE.md
+LICENSE
+LINE_SELECTION_README.md
+PROJECT_BOARD.md
+README.MD
+README_HE.md
+SeforimApp/  (469)
+  SeforimApp/desktopAppIcons/  (3)
+  SeforimApp/src/  (461)
+    SeforimApp/src/androidMain/  (24)
+    SeforimApp/src/commonMain/  (104)
+    SeforimApp/src/graalvm/  (1)
+    SeforimApp/src/jvmMain/  (236)
+    SeforimApp/src/jvmTest/  (96)
+TAB_SYSTEM_README.md
+art/  (26)
+build.gradle.kts
+buildSrc/  (2)
+  buildSrc/src/  (1)
+    buildSrc/src/main/  (1)
+cataloggen/  (3)
+  cataloggen/src/  (1)
+    cataloggen/src/main/  (1)
+detekt.yml
+earthwidget/  (29)
+  earthwidget/src/  (28)
+    earthwidget/src/androidMain/  (2)
+    earthwidget/src/commonMain/  (16)
+    earthwidget/src/jvmMain/  (7)
+    earthwidget/src/jvmTest/  (3)
+gradle.properties
+gradle/  (3)
+  gradle/wrapper/  (2)
+gradlew
+gradlew.bat
+hebrewcalendar/  (5)
+  hebrewcalendar/src/  (4)
+    hebrewcalendar/src/commonMain/  (1)
+    hebrewcalendar/src/jvmMain/  (3)
+htmlparser/  (5)
+  htmlparser/src/  (4)
+    htmlparser/src/commonMain/  (2)
+    htmlparser/src/commonTest/  (1)
+    htmlparser/src/jvmMain/  (1)
+icons/  (66)
+  icons/src/  (65)
+    icons/src/commonMain/  (65)
+installer/  (9)
+  installer/resources/  (2)
+  installer/src/  (1)
+jewel/  (1)
+logger/  (2)
+  logger/src/  (1)
+    logger/src/commonMain/  (1)
+navigation/  (8)
+  navigation/src/  (7)
+    navigation/src/commonMain/  (7)
+network/  (4)
+  network/src/  (3)
+    network/src/jvmMain/  (3)
+pagination/  (8)
+  pagination/src/  (7)
+    pagination/src/commonMain/  (7)
+releasefetcher/  (6)
+  releasefetcher/src/  (5)
+    releasefetcher/src/jvmMain/  (5)
+scripts/  (3)
+settings.gradle.kts
+texteffects/  (3)
+  texteffects/src/  (2)
+    texteffects/src/commonMain/  (2)
+website/  (61)
+  website/public/  (36)
+    website/public/art/  (23)
+    website/public/download/  (3)
+  website/src/  (14)
+    website/src/components/  (4)
+    website/src/contexts/  (1)
+    website/src/hooks/  (2)
+    website/src/i18n/  (3)
+    website/src/pages/  (1)
