@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-14T18:53:10.790143+00:00",
+  "originalCommit": "95e94db842b26948b4af9a4abee604e0e035fe70",
+  "preservationRef": "preserve/ariel-v5-website-95e94db8",
+  "signedSameTreeCommit": "97fab440b0ebb153d67e0a6ad33208e56a1cd140",
+  "originalTree": "77d19376d05cd28f3c00f59f48d86d5c4ad41ca7",
+  "sameParent": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "checkerExecutedBodySHA256": "34dbe9c0844b26aa85745dd600a7b06d3ce3ae5dc4ae59cab5c69adc9bcae354",
+  "checkerWithAttributionSHA256": "281324d42f1654dfcd0d0a7c22684f5afdc18a2999153eea1cef26d9bd3c99f9",
+  "checkerBodyExact": true,
+  "productInputsChanged": false,
+  "newTestExecution": false,
+  "reason": "Original DCO workflow requires Signed-off-by on every contribution commit; original commit retained and same-tree signoff added."
+}

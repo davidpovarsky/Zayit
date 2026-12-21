@@ -1,0 +1,261 @@
+{
+  "files": [
+    {
+      "path": "BASELINE-VALIDATION.json",
+      "bytes": 4734,
+      "sha256": "b9258382921421ebb07043988ba8fde090f0c50de8b35d3f9e389656af9220d5"
+    },
+    {
+      "path": "COMPARISON.json",
+      "bytes": 11951,
+      "sha256": "75a90bbaa4594e12707dbe84409e5ef297cee73f59024a6d42368904e6decbbc"
+    },
+    {
+      "path": "COMPATIBLE-ATTEMPT01.json",
+      "bytes": 436,
+      "sha256": "c82fa8ed2ff1d36cef627d60f1dd335a0d8a7c7fa053c89745cc8c9b9c3911bb"
+    },
+    {
+      "path": "COMPATIBLE-UPDATE.json",
+      "bytes": 12697,
+      "sha256": "f4f349643fb54478c7b3cd816b583db7ff5188a36aaa50225746038d6120f1cf"
+    },
+    {
+      "path": "COMPATIBLE-VALIDATION.json",
+      "bytes": 2050,
+      "sha256": "a18c462ba7c23575b17ef5608317c8b3fa8f0d45c3c2c4ceff8710a81479e675"
+    },
+    {
+      "path": "DCO-SIGNOFF.json",
+      "bytes": 797,
+      "sha256": "e7c94194110ff9a61cf918d8ba79e7296c216ff2addecbe7d5a47eba575f36e5"
+    },
+    {
+      "path": "FINAL-LOCK-DELTA.json",
+      "bytes": 48422,
+      "sha256": "7d2539091eaf4f6fc152dba2eeac8bb98217e7dbb7f9e67d144b5a5d327da4b1"
+    },
+    {
+      "path": "I18NEXT-REGISTRY.json",
+      "bytes": 2191,
+      "sha256": "4ea704be8c828a306e17ca2b78a1e23182c8d8d5d96596e89c5cdf32434c605d"
+    },
+    {
+      "path": "I18NEXT-VALIDATION.json",
+      "bytes": 3150,
+      "sha256": "6ad96cbb4e38cb80dfb19d1f21c45d9a74157abd992e0f204ad09b58bcd5ad39"
+    },
+    {
+      "path": "PREVALIDATION-SETUP-FAILURE.json",
+      "bytes": 308,
+      "sha256": "21746c5dc52cf4704d69c1697445f931b1e7c70aac2d51c78d9ff88974a2e31c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5691,
+      "sha256": "10ab760f26e9ba69a2d398d69697ac8faf358b64ca51af22eab16dbd693cb3ad"
+    },
+    {
+      "path": "STAGING-NOTE.json",
+      "bytes": 532,
+      "sha256": "5f7b14ad11b448007a85a9de536525679ba57c546496512c361ba68b0ba3bbff"
+    },
+    {
+      "path": "UPDATE.json",
+      "bytes": 32691,
+      "sha256": "7a72e99bc37dfa070ccaacce3539453c9286a953f1890ea76529596597701fad"
+    },
+    {
+      "path": "baseline-audit.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "baseline-audit.stdout.json",
+      "bytes": 49023,
+      "sha256": "c0e5f5106ebea19029ee941c9050cf2e7c48455502c253a17072f242c2d47ae4"
+    },
+    {
+      "path": "baseline-frozen-install.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "baseline-frozen-install.stdout.log",
+      "bytes": 27,
+      "sha256": "ad2ba40245dab228bd50576ea905d9c619bbec2be8820425c209cb9c87f56fc2"
+    },
+    {
+      "path": "baseline-i18n.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "baseline-i18n.stdout.log",
+      "bytes": 1289,
+      "sha256": "8e92f0d1ba2f759f9b4a2055159edb723b0e194744a654bb3ae26ab238a59f26"
+    },
+    {
+      "path": "baseline-lint.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "baseline-lint.stdout.log",
+      "bytes": 55007,
+      "sha256": "201593a54257c86124ffa67890e911ad177097fb9c5a0cb83f87c7f7377864eb"
+    },
+    {
+      "path": "baseline-lock.sha256",
+      "bytes": 65,
+      "sha256": "256f85341f5079da4d3b5804e3319e7055f5ece4b056c2efcff6290e9036144b"
+    },
+    {
+      "path": "build.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "build.stdout.log",
+      "bytes": 607,
+      "sha256": "3246dc6eba7b5cef013a8f5ca927c10e05ce30d960e20cc4295db28424d7517d"
+    },
+    {
+      "path": "candidate-audit.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "candidate-audit.stdout.log",
+      "bytes": 1303,
+      "sha256": "6a86a5c4a6e7db87942a4a057b36b7346277efed33d154d7da460406ab463e03"
+    },
+    {
+      "path": "compatible-attempt02.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compatible-attempt02.stdout.json",
+      "bytes": 1554,
+      "sha256": "f1252a548ce2bfa2c7616275ecb68e08a9f3dcf811622c9eb511e9329d3e4886"
+    },
+    {
+      "path": "compatible-audit-fix.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compatible-audit-fix.stdout.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "compatible-lock-before-i18next.json",
+      "bytes": 145292,
+      "sha256": "04ab0187cc60fa83b1428c6a7b479ff1c36b8869dd398d141cee3494d798ac00"
+    },
+    {
+      "path": "frozen-install.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "frozen-install.stdout.log",
+      "bytes": 27,
+      "sha256": "1f8ec96586c7cfa6a3c41eea786b0f4802ea0d7292ee4cf46a7325be79d63e59"
+    },
+    {
+      "path": "i18next-audit.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "i18next-audit.stdout.log",
+      "bytes": 364,
+      "sha256": "b66daac07c92e9720b33c0922e729f50d5ef941f30714c746009ed0a51f6534e"
+    },
+    {
+      "path": "i18next-build.stderr.log",
+      "bytes": 342,
+      "sha256": "aa9b7207d2d2d42fbf4e013331ee76fc39b9b042505b38551893c1f60f35b63a"
+    },
+    {
+      "path": "i18next-build.stdout.log",
+      "bytes": 604,
+      "sha256": "5c395ea635c4af02fede7b862570becc6749271bea2e31e2590a67ddeae963e9"
+    },
+    {
+      "path": "i18next-compatibility.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "i18next-compatibility.stdout.log",
+      "bytes": 1289,
+      "sha256": "54b7caf182fa21c366ffcd5978416094e8fdaa8fc069772be3a1703f7d3251e5"
+    },
+    {
+      "path": "i18next-frozen-install.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "i18next-frozen-install.stdout.log",
+      "bytes": 27,
+      "sha256": "c8f63b6667b2996f2c8af0e57cfd5c5bd4b8b44bad70a79a773d29660bb75dbf"
+    },
+    {
+      "path": "i18next-lint.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "i18next-lint.stdout.log",
+      "bytes": 55272,
+      "sha256": "ef72a9ae209f9d3008c9572d577c782956739c0fc84c10b62e4f8d8f27c39221"
+    },
+    {
+      "path": "i18next-update.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "i18next-update.stdout.log",
+      "bytes": 18,
+      "sha256": "ce7bf91f54adc7390cff6bf1c2572fd00ce9cfbd0611637e273059c4710a80c9"
+    },
+    {
+      "path": "lint.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lint.stdout.log.gz",
+      "bytes": 975,
+      "sha256": "9dc4a868f51a7e150009cb0488ad39f3c778605aa426a080cadf5c307d7a1d7f"
+    },
+    {
+      "path": "npm-resolved-lock.json",
+      "bytes": 141639,
+      "sha256": "242f016c72d6a01c9ab857c563e3ef053d0e6ad984558d7c8c2bc6da42b85012"
+    },
+    {
+      "path": "scoped-minimized-lock.json",
+      "bytes": 140249,
+      "sha256": "d58ac7606f218446f0e199fbd966084973d4a0bc8f45436766f4cbc515ad4315"
+    },
+    {
+      "path": "scoped-update.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scoped-update.stdout.log",
+      "bytes": 18,
+      "sha256": "ce7bf91f54adc7390cff6bf1c2572fd00ce9cfbd0611637e273059c4710a80c9"
+    }
+  ],
+  "source_head": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "operator": "agent-6027374d897d47c5aa75e0999c9d0177"
+}

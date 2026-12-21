@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-14T20:01:14.019819+00:00",
+  "baseline_head": "398c8445a3dec1b969cece94970ba2d09e09bb31",
+  "baseline_lint_error_count": 10,
+  "original_controls": "npm run lint; npm run build; scripts/verify-i18n-compatibility.mjs unchanged",
+  "deleted_context_hook": "Unused within website source; standalone hooks/useTheme.ts preserved. ThemeProvider body and all consumers unchanged.",
+  "app_with_modal_body_exact": true,
+  "files": {
+    "src/App.tsx": {
+      "before_sha256": "c41ff9cb222246abdf2debe507279203a1f33cc33be3cb7caa9b9d4d7099ab52",
+      "after_sha256": "c0f99069a222b242408ad7b10398980814b966ffc673ecc18e423ea56c477ed2"
+    },
+    "src/contexts/ThemeContext.tsx": {
+      "before_sha256": "663c7de79b2c1cd5ad01dca1ee64a70066ac3bd302c50b3aebda866623d3cca2",
+      "after_sha256": "2cbd48373583ca86377848d045c3f3c1f04fff23958a94a104020d1a1ddb1e0e"
+    },
+    "src/main.tsx": {
+      "before_sha256": "1bcae687a957d854785b33a84652e71e903560f4f0412a7b5356e877c3c2cf63",
+      "after_sha256": "cff204f7171a7d24ff8084cbf4de435bb46ed03e4db47ee6a9784827c931ac28"
+    },
+    "src/hooks/useSEO.ts": {
+      "before_sha256": "1960a293231fbdf0f5ce13efd6fa06e15c24fcd30ce5774694c15895bb141486",
+      "after_sha256": "eacabbfb49056673fef758f538bf6c1263efac7d6ab8714704ba3dabcc09df82"
+    },
+    "src/AppWithModal.tsx": {
+      "before_sha256": null,
+      "after_sha256": "21b256ed3894ca36695fde4beef0f9039d09eb603d6b6a2814e8fc950874716b"
+    }
+  },
+  "eslint_config_sha256": "4efe97b16d1200fac0eaf07aa00930a8668b1f96a0be1891ace8c1e712ff0ccb",
+  "package_lock_sha256": "7e56c2bf74eba2f58e05b8c25f5c100bf72302a8cbc7ec6895e73257ff180d9a"
+}

@@ -1,0 +1,10 @@
+{
+  "provider_job": "job_b887a243fbe3",
+  "phase": "precommit whitespace check",
+  "status": "stopped before commit or push",
+  "diagnostic": "lint.stdout.log:103: new blank line at EOF",
+  "resolution": "Preserve the complete original output losslessly as gzip; original local file retained; source whitespace checks unchanged",
+  "original_sha256": "02ced194e190943cf6b96717455e40aad9fdcb6502f37281dd0a29657e9e34f7",
+  "gzip_sha256": "9dc4a868f51a7e150009cb0488ad39f3c778605aa426a080cadf5c307d7a1d7f",
+  "roundtrip_equal": true
+}

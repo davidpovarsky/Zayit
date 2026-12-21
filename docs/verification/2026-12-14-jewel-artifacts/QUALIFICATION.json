@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-14T19:17:20.013885+00:00",
+  "base": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "branch": "fix/ariel-v5-jewel-artifacts-20261214",
+  "changedProductFiles": [
+    "gradle/libs.versions.toml"
+  ],
+  "catalogInverseByteExact": true,
+  "catalogBeforeSHA256": "efb686d59708646202b0c37a6ffeec7a4e221c43cc0d28c707230e5d44267e6f",
+  "catalogAfterSHA256": "2f4ef3b1f250e91d8d27fccf3bd1a481ce0f8b86692bad20d3010e539a043869",
+  "independentReview": {
+    "agent": "agent-f9f5e97be4914298805813b89af55a4b",
+    "result": "CLEAR for exact catalog inverse, all seven stored POM identities/hashes and consistent Jewel links; no build or UI acceptance"
+  },
+  "gates": {
+    "artifactAvailability": "PASS",
+    "originalGradleCI": "PENDING",
+    "desktopUI": "NOT_RUN"
+  },
+  "setup": {
+    "failedJob": "job_1ab2debfbf23",
+    "cause": "no-checkout worktree index empty; before product edit",
+    "successfulJob": "job_6ad40ae23eb8"
+  }
+}

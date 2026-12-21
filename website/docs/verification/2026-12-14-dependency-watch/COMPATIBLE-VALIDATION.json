@@ -1,0 +1,69 @@
+{
+  "head": "c3bcbc521bfdafce36a5dd8bda51e876d5e7ba76",
+  "operator": "agent-6027374d897d47c5aa75e0999c9d0177",
+  "node": "v24.22.0",
+  "started_utc": "2026-12-14T18:23:58.390515+00:00",
+  "initial_available_ram_bytes": 8750321664,
+  "initial_disk_free_bytes": 52878565376,
+  "package_json_unchanged": true,
+  "candidate_lock_sha256": "04ab0187cc60fa83b1428c6a7b479ff1c36b8869dd398d141cee3494d798ac00",
+  "phases": [
+    {
+      "phase": "frozen-install",
+      "argv": [
+        "npm",
+        "ci",
+        "--ignore-scripts",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 17.409,
+      "stdout_sha256": "1f8ec96586c7cfa6a3c41eea786b0f4802ea0d7292ee4cf46a7325be79d63e59",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "phase": "candidate-audit",
+      "argv": [
+        "npm",
+        "audit",
+        "--json",
+        "--ignore-scripts"
+      ],
+      "exit": 1,
+      "elapsed_seconds": 2.888,
+      "stdout_sha256": "6a86a5c4a6e7db87942a4a057b36b7346277efed33d154d7da460406ab463e03",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "phase": "build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 19.623,
+      "stdout_sha256": "3246dc6eba7b5cef013a8f5ca927c10e05ce30d960e20cc4295db28424d7517d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "phase": "lint",
+      "argv": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exit": 1,
+      "elapsed_seconds": 12.593,
+      "stdout_sha256": "02ced194e190943cf6b96717455e40aad9fdcb6502f37281dd0a29657e9e34f7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "finished_utc": "2026-12-14T18:24:50.908131+00:00",
+  "elapsed_seconds": 52.518,
+  "lock_still_exact": true,
+  "git_tracked_diff": [
+    "website/package-lock.json"
+  ]
+}

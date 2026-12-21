@@ -1,0 +1,76 @@
+{
+  "at": "2026-12-14T19:31:18.333848+00:00",
+  "base": "ed63edd6267cdb997e4a65bc4c891775653af75b",
+  "actualFailure": "Windows nativeImageCompile InvalidPathException: byte0x08 in JBR PATH, after application Kotlin compile and uber JAR packaging",
+  "rootCause": "Original setup-nucleus graalvm input omitted; its JBR Windows branch appends a literal backspace path and its MSVC setup is skipped. Consumer subsequently provisions GraalVM separately.",
+  "change": "For Windows native-image matrix rows, invoke the original supported graalvm mode in the same pinned action; it provisions NIK/MSVC and does not run JBR. The separate NIK step applies to Linux/macOS. Windows ARM64 stays on its original JBR path.",
+  "records": {
+    ".github/workflows/ci.yaml": {
+      "beforeSHA256": "fd664f1e9573945e35424f5201f462818dd86729b2ce750c8ae77d55e3882fc7",
+      "afterSHA256": "6dea7648717732deb611777a9c04ab4d0a5cffcdeadf74562cf331cc7893e2fb",
+      "inverseByteExact": true
+    },
+    ".github/workflows/deploy.yaml": {
+      "beforeSHA256": "2bcee39935a62ed3bf9a7abd8b8458d766cded809089c59f20ff2755a8cce956",
+      "afterSHA256": "78d87ef81d081eb9a72adcec897599ac29c33569b25bc0257fc468368b142a16",
+      "inverseByteExact": true
+    },
+    "jvmLog": {
+      "bytes": 177360,
+      "sha256": "9eff9999fb8db78169a912cb4f811e726e2cac68bfbce05ea1d601a38450aa70",
+      "job": 151942864816
+    },
+    "windowsLog": {
+      "bytes": 114366,
+      "sha256": "22aa92f53b7f178122cfbce3a67144b6afd011d13fa377bfd94d530edc67819f",
+      "job": 151942865272
+    },
+    "producerLicense": {
+      "url": "https://raw.githubusercontent.com/NucleusFramework/Nucleus/789704a9b63c5b2a0ff4d6e1cd85711ab2e4286b/LICENSE",
+      "sha256": "6381573681eaf927c04185acf8a3fd73399f4e3bdd7e827ddd5adda5fc12d541",
+      "bytes": 1063
+    }
+  },
+  "gates": {
+    "priorCatalogApplicationCompileAndJVMTests": "PASS at ed63edd6",
+    "windowsPackaging": "PENDING on this correction",
+    "workflowSourceReview": "Root reviewed exact two consumer changes and inverse equality; parsed both original matrices. Independent Maya review requested and not yet recorded."
+  },
+  "scope": "Only two original workflow consumer configurations; no package/plugin pin, app source, build task, test, artifact, publish trigger, environment authorization or permission change.",
+  "priorCIReadback": {
+    "run": 49370832622,
+    "head": "ed63edd6267cdb997e4a65bc4c891775653af75b",
+    "test": {
+      "job": 151942864816,
+      "conclusion": "success"
+    },
+    "linux": {
+      "job": 151942864776,
+      "conclusion": "success"
+    },
+    "windowsARM64": {
+      "job": 151942865043,
+      "conclusion": "success"
+    },
+    "windowsX64": {
+      "job": 151942865272,
+      "conclusion": "failure"
+    },
+    "macOS": {
+      "job": 151942865509,
+      "conclusion": "cancelled",
+      "acceptance": "not claimed"
+    }
+  },
+  "publicationPreparedAt": "2026-12-14T19:36:53.150701+00:00",
+  "publicationPreparationFailure": {
+    "job": "job_91cd90a6bf98",
+    "cause": "New evidence directory was outside the worktree sparse cone; three owned source/board files staged, no commit/push occurred. Expanded the owned sparse path before retry."
+  },
+  "publicationEvidenceFormatting": {
+    "failedJob": "job_a56e8ca3ff25",
+    "cause": "Raw unified diff's blank context lines are trailing spaces when treated as newly added document text. No commit/push occurred.",
+    "preservation": "The exact raw diff is retained locally and committed as lossless gzip; no source or captured evidence bytes were trimmed.",
+    "rawSHA256": "ccdacdce14aaf6bf146cc3d9483e97758c9d447d0112ca87eee5730992aca3b1"
+  }
+}

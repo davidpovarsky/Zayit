@@ -1,0 +1,116 @@
+{
+  "started_utc": "2026-12-14T20:01:36.278067+00:00",
+  "source_head": "398c8445a3dec1b969cece94970ba2d09e09bb31",
+  "available_ram_bytes": 8673259520,
+  "disk_free_bytes": 44717862912,
+  "node": "v24.22.0",
+  "phases": [
+    {
+      "phase": "lint",
+      "argv": [
+        "npm",
+        "run",
+        "lint",
+        "--",
+        "--format",
+        "json"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 7.988,
+      "stdout_sha256": "dc744136af2e8af5e0c748f6b206ba5fbe637fc1e086019a0bc6660cdf3233ee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "error_count": 0,
+      "warning_count": 0
+    },
+    {
+      "phase": "build",
+      "argv": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 12.796,
+      "stdout_sha256": "990bd907c67d29e86a740f2c9424f4c4624db30e3273cde0187c7ac37bbea735",
+      "stderr_sha256": "ccb6bf354a0674eeb1e49df9a880a000b75240079fdb849282bb899d81eeb58c"
+    },
+    {
+      "phase": "i18n-compatibility",
+      "argv": [
+        "node",
+        "scripts/verify-i18n-compatibility.mjs",
+        "/mnt/development/projects/zayit-ariel-v5-dependencies-7f1757a3/website"
+      ],
+      "exit": 0,
+      "elapsed_seconds": 4.598,
+      "stdout_sha256": "54b7caf182fa21c366ffcd5978416094e8fdaa8fc069772be3a1703f7d3251e5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "PASS",
+        "cases": 6,
+        "assertions": 1944,
+        "outcomes": [
+          {
+            "case": "saved-he-browser-en",
+            "status": "PASS",
+            "assertions": 324
+          },
+          {
+            "case": "saved-en-browser-he",
+            "status": "PASS",
+            "assertions": 324
+          },
+          {
+            "case": "browser-he",
+            "status": "PASS",
+            "assertions": 324
+          },
+          {
+            "case": "browser-en",
+            "status": "PASS",
+            "assertions": 324
+          },
+          {
+            "case": "invalid-saved-browser-he",
+            "status": "PASS",
+            "assertions": 324
+          },
+          {
+            "case": "unsupported-browser-fallback",
+            "status": "PASS",
+            "assertions": 324
+          }
+        ],
+        "source": [
+          {
+            "path": "src/i18n/en.json",
+            "sha256": "c7b3131d6204560eaf1d7866a4c46ac4a27afb03de8ed8bbf734e93ba5752021"
+          },
+          {
+            "path": "src/i18n/he.json",
+            "sha256": "5fd8578527eef10a2ed0e66886f21af0b09d1d7cc05b04577ccb37eaa9f84fcf"
+          },
+          {
+            "path": "src/i18n/index.ts",
+            "sha256": "6991ea3389971a7e4f2073d732285ea9eb0764786e87aec93c5ff4fbe495cc11"
+          },
+          {
+            "path": "src/components/Navigation.tsx",
+            "sha256": "b1e09e9a4aac8b8b55ca996a9a36b67a6710610958adc4bf16325879e52439f0"
+          }
+        ],
+        "lock_sha256": "7e56c2bf74eba2f58e05b8c25f5c100bf72302a8cbc7ec6895e73257ff180d9a",
+        "versions": {
+          "i18next": "26.7.2",
+          "react_i18next": "16.5.3",
+          "react": "19.2.3"
+        },
+        "scope": "Whole original startup module, all 153 translations in each language, interpolation, fallback, and original Navigation through actual React SSR. Controlled browser globals; no mounted browser interaction, live network, or exploit reproduction."
+      }
+    }
+  ],
+  "finished_utc": "2026-12-14T20:02:01.683432+00:00",
+  "source_unchanged": true,
+  "eslint_config_unchanged": true,
+  "package_lock_unchanged": true
+}

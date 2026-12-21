@@ -1,0 +1,11 @@
+{
+  "provider_job": "job_9b4fefc0c7e2",
+  "provider_exit": 1,
+  "provider_seconds": 45.55,
+  "npm_exit": "not_preserved",
+  "stdout_bytes": 0,
+  "stderr_bytes": 0,
+  "stage": "npm audit fix metadata resolution",
+  "cause_evidence": "npm debug log shows GET200 metadata, including two21-second requests; bounded command ended before JSON result. Lock remains byte-exact to input; no owned processes remain.",
+  "source_changed": false
+}
