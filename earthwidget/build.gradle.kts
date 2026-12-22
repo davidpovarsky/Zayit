@@ -37,7 +37,6 @@ kotlin {
 
         jvmTest.dependencies {
             implementation(kotlin("test"))
-            implementation("com.kosherjava:zmanim:2.5.0")
         }
     }
 }
